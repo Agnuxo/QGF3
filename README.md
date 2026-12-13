@@ -3,9 +3,13 @@
 ![QGF3. Each of the three possible witness pairs, with two witnesses contributing to a release.](figures/cover.gif)
 
 **Francisco Angulo de Lafuente** · Independent researcher, Madrid, Spain · [ORCID 0009-0001-1634-7063](https://orcid.org/0009-0001-1634-7063)  
-**Research preprint** · 13 December 2026 · Edition 1.0 · No external peer review or security certification
+**Research preprint** · 13 December 2026 · Edition 2.0 · No external peer review or security certification
 
-[DOI 10.5281/zenodo.25159289](https://doi.org/10.5281/zenodo.25159289) · [Read the paper (PDF)](paper/QGF3.pdf) · [Study record](docs/evidence.md) · [Verification guide](docs/review/index.md) · [Accessible stills](figures/README.md) · [Citation](CITATION.cff)
+[DOI 10.5281/zenodo.25161290](https://doi.org/10.5281/zenodo.25161290) · [Read the paper (PDF)](paper/QGF3.pdf) · [Study record](docs/evidence.md) · [Verification guide](docs/review/index.md) · [Accessible stills](figures/README.md) · [Citation](CITATION.cff)
+
+[Editable manuscript](paper/QGF3.docx) · [Changes and signed checklist](paper/QGF3-v2-editorial-record.pdf) · [Source and integrity checks](paper/README.md) · [First edition](https://doi.org/10.5281/zenodo.25159289)
+
+**Version 2.0** adds a comparison with TACo, Shamir secret sharing, Signal PQXDH and experimental quantum position verification. It locates QGF3 within the wider project, distinguishes the QGF4 file tests and describes what the fork controls leave unresolved. The original measurements, figures, tables and disclosure are preserved.
 
 **Can a system wait for consent before generating a release key? Can it tell who consented?** The experiment supports the first claim for the measured path under honest sampling. A substitute that produces the same observations defeats the second claim. The study combines local software traces, a simulated positioning system, an exploratory conversation pilot and a separate mathematical quantum control.
 
@@ -96,6 +100,6 @@ The first command verifies the 117 source checksums and recomputes the tables. T
 
 ## Citation, authorship and reuse
 
-Cite Francisco Angulo de Lafuente (2026), *QGF3: Request-Gated Release and the Limits of Original-Observer Authentication*, research preprint, version 1.0. [DOI 10.5281/zenodo.25159289](https://doi.org/10.5281/zenodo.25159289). [Bibliography and related work](paper/QGF3.pdf#page=10) · [Source inventory](evidence/sources.csv) · [Historical material](history/README.md) · [Provenance and rights](NOTICE.md).
+Cite Francisco Angulo de Lafuente (2026), *QGF3: Request-Gated Release and the Limits of Original-Observer Authentication*, research preprint, version 2.0. [DOI 10.5281/zenodo.25161290](https://doi.org/10.5281/zenodo.25161290). [Related work](paper/QGF3.pdf#page=2) · [Bibliography](paper/QGF3.pdf#page=12) · [Source inventory](evidence/sources.csv) · [Historical material](history/README.md) · [Provenance and rights](NOTICE.md).
 
 OpenAI Codex assisted with drafting, literature retrieval, analysis checks and preparation of the graphics and videos. Narration uses synthetic voices. The author’s project supplied the research questions, designs and experimental records.

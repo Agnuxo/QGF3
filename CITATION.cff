@@ -5,7 +5,7 @@ authors:
 - family-names: Angulo de Lafuente
   given-names: Francisco
   orcid: https://orcid.org/0009-0001-1634-7063
-version: 1.0.0
+version: 2.0.0
 date-released: '2026-12-13'
 repository-code: https://gitlab.com/lareliquia.angulo/qgf3
 keywords:
@@ -22,7 +22,7 @@ preferred-citation:
     orcid: https://orcid.org/0009-0001-1634-7063
   title: 'QGF3: Request-Gated Release and the Limits of Original-Observer Authentication'
   year: 2026
-  url: https://doi.org/10.5281/zenodo.25159289
+  url: https://doi.org/10.5281/zenodo.25161290
   publisher:
     name: Zenodo
-  doi: 10.5281/zenodo.25159289
+  doi: 10.5281/zenodo.25161290
