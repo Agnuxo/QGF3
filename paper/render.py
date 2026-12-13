@@ -36,7 +36,7 @@ meta=[];allpages=[]
 def paper(source):
  raw=read(source).strip().split('\n');key=source.stem;name,field,title,keywords,ab=raw[:5]
  pages=('\n'.join(raw[5:])).split('@@')
- tmp=io.BytesIO();cv=Canvas(tmp,pagesize=A4,invariant=True);cv.setTitle(title);cv.setAuthor(auth);cv.setSubject(ab);cv.setKeywords(keywords)
+ tmp=io.BytesIO();cv=Canvas(tmp,pagesize=A4,invariant=False);cv.setTitle(title);cv.setAuthor(auth);cv.setSubject(ab);cv.setKeywords(keywords)
  images=[];toc=[];pnum=0
  def rule(y,color=line,width=.65):
   cv.setLineWidth(width);cv.setStrokeColor(HexColor(color));cv.line(left,H-y,right,H-y)
@@ -56,7 +56,7 @@ def paper(source):
    para(title,'bold',20.8,25.6,blue,10)
    para(auth+'     ·     Independent Researcher, Madrid, Spain','head',11.9,14,ink,2)
    if draw:cv.linkURL('https://orcid.org/0009-0001-1634-7063',(left,H-y-14,left+156,H-y+2),relative=0)
-   para('ORCID  0009-0001-1634-7063     /     13 December 2026     /     Version 1','sans',10.3,12.5,teal,12)
+   para('ORCID  0009-0001-1634-7063     /     13 December 2026     /     Version 2.0','sans',10.3,12.5,teal,12)
    if draw:rule(y)
    y+=10
    para('ABSTRACT','head',10.2,12.5,teal,3)
@@ -118,6 +118,13 @@ def paper(source):
  doc=fitz.open(stream=tmp.getvalue(),filetype='pdf');doc.set_toc(toc)
  for i,file,box in images:
   with fitz.open(file+'.pdf') as pic:doc[i].show_pdf_page(box,pic,0)
+ from datetime import datetime
+ now=datetime.now().astimezone()
+ off=now.strftime('%z')
+ stamp=now.strftime('D:%Y%m%d%H%M%S')+off[:3]+"'"+off[3:]+"'"
+ doc.set_metadata(dict(title=title,author=auth,subject=ab,keywords=keywords,
+     creator='QGF3 research preprint, version 2.0',producer='ReportLab and PyMuPDF',
+     creationDate=stamp,modDate=stamp))
  path=w/'paper'/(key+'.pdf');doc.save(path,garbage=4,deflate=True);doc.close()
  meta.append(dict(short=name,field=field,title=title,keywords=keywords,abstract=ab,disclosure=discl,file=str(path),pages=len(pages),sha256=sha(path),md5=hashlib.md5(path.read_bytes()).hexdigest()))
 paper(w/'paper/QGF3.paper')

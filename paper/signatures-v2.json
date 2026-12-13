@@ -1,0 +1,53 @@
+{
+  "scheme": "Ed25519",
+  "scope": "Technical integrity check by OpenAI Codex. The one-time Ed25519 key is self-issued. Its signatures bind these statements to the files. They provide no independent identity attestation, author signature or peer review.",
+  "public_key": "dtk0NvD+toUdUJBqyp2H2R/ZvB2JXHCM2UtX8g7AtJ8=",
+  "manifest": {
+    "version": "2.0",
+    "signed_at": "2026-12-13T18:17:01+01:00",
+    "technical_verifier": "OpenAI Codex",
+    "public_key_sha256": "6da411d4cab612dd890f49624c5ce9e4015c01a38492736bbaee2184bb1ad4db",
+    "files": {
+      "../figures/bell.pdf": "efb178dd8190be6416e14dc0c35e485e691b39f2824ca127576bba30b7e2a6f6",
+      "../figures/bell.png": "b83162c89818ef7af87f2a0161e0423b17aeb2aee0e70e954947b34d7a80b481",
+      "../figures/continuity.pdf": "de026282225e71f864e38f79edda56d62e9cde174cb8ae75145e8e1f26a05036",
+      "../figures/continuity.png": "59571e6c7b03b69239ace4d8ff0e4fe7f2b3f7e293fd765949d27a1e9fa0d684",
+      "../figures/controls.pdf": "1f18d3735495bfd5c83ca8c1b8ea194b74e7ef41333152882a1ff74920e4bdf2",
+      "../figures/controls.png": "d92b8758b3ae9a5662a5d9dcca8e3d087ed0b21902f3fd4fca1ca871fc2e7d88",
+      "../figures/geometry.pdf": "a23c6111fd87ab081e6fbec30b9edea45cda458759175b90e26c52bdfa3d4d30",
+      "../figures/geometry.png": "119d117e82f472a4f89e99170594c6c6a78a419aee480c777a207cee1b27eabb",
+      "../figures/order.pdf": "4942aa1a113912cd117f20d9116a2cb46328c46f7dea48a61e8ec2f4c41aae29",
+      "../figures/order.png": "129932b0dce8ab86676a37f4d4ff311978adf35a028efb08cc7e078f35d8fc47",
+      "../figures/presence.pdf": "6f1bac550fdfaf38465e6126cd3664c5baa830dd0875751e9dc7671d01faca08",
+      "../figures/presence.png": "a502b75894a070159a2cf2e87d3ce6bc8b9fc39605a88e7ba7e43575d43e4e90",
+      "../figures/timings.pdf": "f306d936d98bfa1fd6f5298c371a25d5ea2c0f338fca08cc2e3dcb807f7b31b8",
+      "../figures/timings.png": "98df569eaf2f1a544685ac231f0c83f863dcc094b401910e0708755ba113dc42",
+      "../LICENSE": "afa3de7e3edd0ad130afc2f31d1f8dbc0a4bda40899f7ecce9c032310e4701c5",
+      "../NOTICE.md": "ec460ab71de0f47fc76e908a4e5a6def379d1de951b350d937f816dc79a684a6",
+      "audit-v2.json": "fdd34d35f44fb65df58f8e4d6feeb4b1fa9eaaeac109ed1e36f100829ee28f45",
+      "CHANGELOG-v2.md": "0e08ab0b346cdaf515029ac10b40fa85ac758a642416557eb408f67a68fd4a44",
+      "changes-v2.diff": "eb528007ea98a4d8a3a2fb4b23be4b6f056041918f150512f59a1f2790ac01c0",
+      "CHECKLIST-v2.md": "c3ff2485c7a987e1b3e7c74f433c9362f17bf0fe9ddfb0cbe5941b99025301ab",
+      "editable.cjs": "c1a39824f82c90f846fcb39228fe8e673d2f49d16f670c335901fa45a27d99e0",
+      "QGF3-v2-editorial-record.pdf": "ed8102a445d267fed5f534f2d2b334c3de4d09e0a15fa532a05d595b9f777a2f",
+      "QGF3.docx": "6c7979fc4d7de2fbe9a90fe18f491a4ac1bf5f9569b21905814c687b1a132bea",
+      "QGF3.paper": "1ba4964762bf7fbfccc52b59cdf838774b22287f72458a003c491869c9ac476a",
+      "QGF3.pdf": "2720fe3bf15ec8a5e52ce06fcf4a5f1d70c6402d4649e8cf427b176e69706f68",
+      "README.md": "bbd9e9ae37ac791b24fef684e7ec48584541325b110326c922e6c1997a1b1617",
+      "references-v2.csv": "d4634b709454c606df2871147f19359a84b2be55e90846ec57ad33a38cfd96b1",
+      "render.py": "6de78e19b74a884afa9eaced17493dcf5570ade8d520e8974d8a035293f8117d",
+      "verify-v2.py": "937704cf5d2b8efe7f242c088f2a628795edd9dff7a1f2a7c067ae709bb632b6",
+      "../requirements-figures.txt": "19dee2873f557fd232c568579eee4e1746c7affcc53af985ccccab6f92aff63d"
+    }
+  },
+  "manifest_signature": "QR9Iqc+35VlBlS6C61YizGobFilhgFh3rF26gZpdOyDEPYBQ91m6gbQiYWpwP1UHOOwTnQ2CX4BmuoztX6ZgBw==",
+  "items": [
+    "baUmctR08V7mo5/4cU+Nw+HxQoITtfdeYpQOacs4lAjdq1mlLmxqQwSqqBVYSatyWLg1q7HP55zYtMmqtPb1DQ==",
+    "3wzcGe2FcS9Gz/Tx3q3dkyLx/yqG9z8YLK1YcJHySs2Mg33c/UsPi5/Ir+4GPEwbZIACWg8+6n2NsqrbjLpFCA==",
+    "PSbNcGvx4r2ViCvDgROMilcxSOypEuptczMOnbaGTXs+a839tsQ8t5kgIQ8B7zxKGhrkQ2FNwD9NDmP3QV2WAw==",
+    "e7orqJbM4hLzrWq7nkEA7Vhu3pmT64dIgmdXGzMwnRuTjnpKzOthFn75iHHBlShbOeRJjcbKXTyvzHItnNSWAA==",
+    "Ws1+M2yV4EuTqUTyzvJRFDYA8GrVUmKnqM8N5qRViYKTjv5wwlWW0+7IxnpZAwEcpp5bBZ90vahfhluL1IuuCA==",
+    "4O7UThJ2q9XdE+/FOTo+TafFxsNVcagp7HY2tO44dYx1F0R45pAoW4VatkzktiPh0YfTX/TU7qbRHFP263TwAQ==",
+    "LabZVHEjSX2wtd2RMgR5nmma9fxRCO8vNXI4NDqBt0Ot0+XnXv8HtboTxGc3GQw1zXS6V/4g2k2zYA6QRwpgBw=="
+  ]
+}

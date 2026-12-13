@@ -1,0 +1,83 @@
+{
+  "checked_at": "2026-12-13T18:14:52+01:00",
+  "edition": "2.0",
+  "prior_version": "10.5281/zenodo.25159289",
+  "date_in_pdf": "D:20261213181320+01'00'",
+  "page_count": 14,
+  "word_pagination": "14 pages on Windows using Word 2007. All 14 section starts match the print edition.",
+  "word_ooxml": "passed",
+  "author": "Francisco Angulo de Lafuente",
+  "unchanged": [
+    "first five manuscript fields including abstract",
+    "seven vector diagrams, stills, animations and captions",
+    "three table source records",
+    "four displayed expressions",
+    "disclosure",
+    "license and rights notice",
+    "measurement files, model scripts, analysis and results"
+  ],
+  "source_text_fragments_compared_to_both_outputs": 229,
+  "reference_count": 29,
+  "landing_http_blocked_but_registered_in_crossref": [
+    7,
+    8,
+    9,
+    11,
+    14
+  ],
+  "anonymous_v1_check": {
+    "url": "https://gitlab.com/lareliquia.angulo/qgf3",
+    "visibility": "public",
+    "sha": "76b9f2cba1643b158ae30024669805259c8c0c1b",
+    "tag": "v1.0.0",
+    "tracked": 169,
+    "files_hashed": 168,
+    "source_checksums": 117,
+    "passed": [
+      "PASS summary.json",
+      "PASS blocks.csv",
+      "PASS geometry.csv",
+      "PASS vertices reproduced both archived outputs",
+      "PASS coverage reproduced both archived outputs",
+      "PASS shifted reproduced both archived outputs",
+      "PASS geometry reproduced both archived outputs",
+      "PASS quantum reproduced both archived outputs"
+    ]
+  },
+  "qgf4": {
+    "url": "https://gitlab.com/lareliquia.angulo/quantum-ghost/-/tree/v1.0.0/history/Quantum-Ghost-QGF4",
+    "commit": "bd5865250da625fa6b3d22a4c7de903862f9fd8a",
+    "checksums": {
+      "evidence/pilot/pilot.json": "b92c475bede35ffd4306e0e9db1e9277134d59f8fd4fde8fd150bbb924a6b99a",
+      "evidence/revision/residual.json": "76c476bdbc6b70e64f5af64c61cdcb6303c3b934942a5a92e86a9d592c225ac7",
+      "evidence/final/residual.json": "58a86b76c21d444e003b2ea4177827545195134adc10ab63c23755f9577c2ad6",
+      "evidence/final/accounting.json": "ab524693401077bba9370bca373d62bfdae2dfcadeacec763f1753f6da8db601",
+      "evidence/final/checks.json": "80b48e18496ae9d279e2d8efbbb0edfd4baf9521fdbd79a150bbe2d7f27f92f8",
+      "evidence/final/late.json": "84affe3b114e526cef9d2c45f4b15597cd83a8f41fe9546ba1603c1dd3b087e5",
+      "evidence/final/scope.json": "8c367c846dc9b578265be2a39e7d051194e9156ba21ebfc10ca59270f808f2b8",
+      "evidence/final-replay/residual.json": "58a86b76c21d444e003b2ea4177827545195134adc10ab63c23755f9577c2ad6",
+      "evidence/final-replay/accounting.json": "ab524693401077bba9370bca373d62bfdae2dfcadeacec763f1753f6da8db601",
+      "evidence/final-replay/checks.json": "b84ad63bac04a77f5228f1074f739d5ccdb2232a76c1ae12b0d7bfec8f7fd65d",
+      "evidence/final-replay/late.json": "84affe3b114e526cef9d2c45f4b15597cd83a8f41fe9546ba1603c1dd3b087e5",
+      "evidence/final-replay/scope.json": "8c367c846dc9b578265be2a39e7d051194e9156ba21ebfc10ca59270f808f2b8"
+    }
+  },
+  "figure_pages": [
+    1,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "figure_files": {
+    "bell.pdf": "efb178dd8190be6416e14dc0c35e485e691b39f2824ca127576bba30b7e2a6f6",
+    "continuity.pdf": "de026282225e71f864e38f79edda56d62e9cde174cb8ae75145e8e1f26a05036",
+    "controls.pdf": "1f18d3735495bfd5c83ca8c1b8ea194b74e7ef41333152882a1ff74920e4bdf2",
+    "geometry.pdf": "a23c6111fd87ab081e6fbec30b9edea45cda458759175b90e26c52bdfa3d4d30",
+    "order.pdf": "4942aa1a113912cd117f20d9116a2cb46328c46f7dea48a61e8ec2f4c41aae29",
+    "presence.pdf": "6f1bac550fdfaf38465e6126cd3664c5baa830dd0875751e9dc7671d01faca08",
+    "timings.pdf": "f306d936d98bfa1fd6f5298c371a25d5ea2c0f338fca08cc2e3dcb807f7b31b8"
+  }
+}

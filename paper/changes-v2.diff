@@ -1,0 +1,139 @@
+--- v1.0.0/paper/QGF3.paper
++++ v2.0.0/paper/QGF3.paper
+@@ -9,10 +9,33 @@
+ The distinction matters for a fixed ciphertext. Someone must retain sufficient state for eventual recovery. A newly issued key can be necessary to the authorized procedure while the combined custody state already suffices to recover the object. Throughout this study, an opening means that the designated recipient verified and recovered the object in a software fixture.
+ @@
++# 1.1    Related work
++Four comparisons separate the decision to release an object from the evidence that supports it. The comparison concerns design and threat models. None of the systems below was benchmarked against QGF3.
++~ Conditional decryption with TACo
++Threshold Access Control (TACo) is the closest conceptual comparison [13]. A producer encrypts content under a public key established by distributed key generation and attaches access conditions. Nodes check those conditions independently. Once enough decryption fragments are available, the recipient can decrypt. Both systems therefore place a policy decision between possession of ciphertext and authorized recovery. Neither makes a policy verdict equivalent to identifying a human being.
++The distinction is the role of the material released. TACo nodes contribute to threshold decryption under a previously established key. In QGF3 the selected witnesses sample inputs for a request key after approval. That key protects a factor held by the requester. The object also has a persistent recovery relation. QGF3 measures the order of those events under one administrative owner. The experiments cannot establish the properties of a network of independently operated nodes or a performance advantage over TACo.
++~ Threshold custody and Shamir secret sharing
++In Shamir’s threshold scheme, a dealer encodes a secret in a polynomial over a finite field [14]. Any qualified subset of shares permits reconstruction. Fewer than the threshold reveal no information about the secret under the scheme’s assumptions. QGF3 shares the idea of a qualified subset. It stores a separate recovery capsule for each permitted pair and later combines fresh witness inputs. Selecting two of three witnesses is an access rule. That count alone supplies neither Shamir interpolation nor its perfect-secrecy guarantee. The pre-request custody control in Section 2 makes the distinction observable.
++~ Session establishment in Signal PQXDH
++Kret and Schmidt’s PQXDH combines elliptic-curve Diffie–Hellman material with a post-quantum encapsulation secret [15]. Published prekeys allow a sender to initiate a session while the recipient is offline. QGF3 also combines classical and post-quantum inputs. Its question concerns a sealed object and a later request that requires live approvals. PQXDH does not provide that object-release policy. Conversely, these experiments establish no Signal compatibility or equivalent messaging guarantees. Both designs require a basis for trusting the binding between credentials and the intended participant.
++~ Physical position in the experiment of Kavuri and colleagues
++Kavuri and colleagues use a loophole-free Bell test across a quantum network to constrain position with untrusted quantum devices [16,28]. Their experimental security model assumes weakly entangled adversaries before each trial. Both studies ask which observations can exclude a distant origin. The QGF3 presence model (P1) uses simulated timing bounds. Section 8 calculates a trusted joint projection separately. Neither is a Bell-inequality experiment or a device-independent location certificate. Locating a resource still leaves the identity of its holder as a separate question. The resource assumptions also matter when comparing with the unbounded-entanglement result in [4].
++@@
++# 1.2    Where QGF3 fits in the project
++~ From a recoverable object to a request-bound key
++The earlier Quantum Ghost Key study concerned a phase bit in a register model [29]. The software line developed an experimental release procedure, tested interoperability and retirement, and examined dual approval and recovery [21–23]. QGF1 diversified the cryptographic components [24]. QGF2 grouped approvals and supplied the measured comparator [1]. QGF3 asks when the release contribution is created [25,27]. The baseline, object custody and late contribution are distinct throughout this article.
++The QGF3 profile combines ML-KEM-768 and HQC-192 with X25519 for key establishment. ML-KEM is lattice-based, HQC is code-based and X25519 is a classical elliptic-curve operation [2,18,19]. The signature checks require both lattice-based ML-DSA-65 and hash-based SLH-DSA-SHA2-192f [3,17]. HQC denotes the experimental provider implementation. Both language paths share that provider. Implementation diversity is therefore partial. These choices do not establish independent failure probabilities or a proof for the composition.
++~ A separate host experiment in QGF4
++QGF4 compared file publication with its own QG22 control [26]. A forced exit after synchronization left no final filename, yet a private staging file still contained all 23 bytes of the synthetic plaintext. At an earlier interruption the staging file contained zero bytes. In a separate cleanup failure after linking, two names referred to the same plaintext. Preventing publication does not ensure erasure.
++The pilot published when the simulated wall clock reached expiry as synchronization returned. The revised path refused. An intermediate implementation missed a transient one-second regression. The final host refused all four targeted backward wall-clock readings. It still assumed a trustworthy monotonic clock. The study established neither atomic deadline enforcement nor resilience to power loss. Restoring both SQLite request stores allowed a second authorization and a second file. Restoring either store alone did not. These findings do not alter the QGF3 timings.
++~ Future work on continuity and competing histories
++A fork leaves competing histories that a protected verifier may compare. In each QGF3 series, all three mismatched continuations failed before approval. The three matched requests invoked approval once each. Restoring the ledger and active lease allowed repeated consumption in all three controls. These were ledger events. A second full delivery from that branch was not demonstrated [27].
++The continuity pilot (S1) sampled two sites over four turns (Section 7). When the original endpoint advanced first, the one stale continuation failed. All three equivalent midpoint substitutes succeeded when the external evidence accepted them. A relay or a handover that preserves the full observable law remains indistinguishable by Section 5. This is a conditional limit. The pilot supplies no measured relay rate or independent fork detector validation. A future study should score detected competing histories separately from silent handovers and relays, with independent clocks and protected records.
++@@
+ # 2    Model and scope of the claim
+ ~ 2.1    What survives sealing?
+-The motivating thought experiment asks whether two parties, A and B, can bring a third quantity C into existence by interacting. Here A is the enrolled requester and B the recipient. The object stays fixed. The quantity that changes with each request is the key used to convey a necessary factor from A to B. The two quantities play different roles in the experiment.
+-Let S₀ denote the state held immediately after sealing. It includes a fixed envelope, factors held by A and B, and witness custody material for the three allowed pairs. Both endpoints must approve. A request R binds the participants, sealed object, session, witness pair and fresh return context. After approval, the selected witnesses independently sample 32 bytes each. A and B derive the same request key from their two protected contributions and the authenticated context.
++The motivating thought experiment asks whether two parties, A and B, can bring a third quantity C into existence by interacting. A seals the object for B. A has a separately enrolled observer signing identity O. The object stays fixed. The quantity that changes with each request is the key used to convey a necessary factor from A to B. The two quantities play different roles in the experiment.
++Let S₀ denote the state held immediately after sealing. It includes a fixed envelope, factors held by A and B, and witness custody material for the three allowed pairs. The operator T verifies O’s signed request and issues a permit. A and B must each approve. A request R binds the participants, sealed object, session, witness pair and fresh return context. After approval, the selected witnesses independently sample 32 bytes each. A and B derive the same request key from their two protected contributions and the authenticated context.
+ = C(R) = HKDF(drawᵢ ‖ drawⱼ, context of R),     {i, j} ∈ {{1, 2}, {1, 3}, {2, 3}}.
+-This notation suppresses encoding and domain separation. It describes a dependency in the prototype. A uses C(R) to protect its factor. B must authenticate that factor to continue along the designated path. The observation of interest is the following order in each successful trace.
++The prototype uses HKDF with SHA-384 [20]. The notation omits encoding and domain separation. It describes a dependency in the prototype. A uses C(R) to protect its factor. B must authenticate that factor to continue along the designated path. The observation of interest is the following order in each successful trace.
+ = request verified < permit issued < both witness draws < A derives C < B derives C < B opens.
+ ~ 2.2    What would falsify the interpretation?
+@@ -26,5 +49,5 @@
+ ~ 3.1    Evidence and controls
+ The comparator is the frozen QGF2 research.5 reference [1]. One approval and one refusal for each witness pair produced six control traces. All began with the split of C. The three denials stopped delivery. Thus the delivery bit alone would have hidden the very behavior that the ordering hypothesis concerns.
+-Each amended QGF3 series contains 15 instrumented paths. For each of three pairs an approved request and an equivalent software requester both produced openings. All six chronologies satisfied the order in Section 2. Silence and explicit refusal produced no witness draw. A changed request also failed to open. These observations refer to recorded events. They cannot exclude an uninstrumented source of randomness.
++Each amended QGF3 series contains 15 instrumented paths. The enrolled observer and a substitute holding copies of O’s two signing keys each obtained an opening for every pair under ordinary policy. Both paths retained the permit and endpoint approvals. All six chronologies satisfied the order in Section 2. Silence and explicit refusal produced no witness draw. A changed request also failed to open. These observations refer to recorded events. They cannot exclude an uninstrumented source of randomness. With a separate virtual user-verification requirement, the copy received zero of three permits with verification disabled and three of three with it enabled [27].
+ ! figures/controls|Figure 2. Boundary cases and input interventions, shown once per design. The initial cutoff row is historical. The amended outcomes recur in both series. A filled symbol denotes the indicated success, which is an undesirable outcome in the first and last rows.
+ ~ 3.2    Why preserve a superseded result?
+@@ -37,5 +60,5 @@
+ ~ 4.1    Matched local contrasts
+ Each series has twelve blocks after one warm-up per arm. The two arms within a block share a payload digest and witness pair. Execution order alternates, starting with QGF2. For block i indexed from zero, the pair cycles through 12, 13 and 23. Payload size selects entry (i + floor(i/3)) mod 3 of (1, 1,063, 4,092) bytes. The local Windows runs used Python 3.13.7 and Node.js 22.18.0. The repeat used an isolated dependency environment on the same research system.
+-Elapsed time spans the first handshake to authenticated return. It excludes enrollment, the imposed rest period, human response, travel and network provisioning. We estimate the median of within-block differences dᵢ = t₃ᵢ − t₂ᵢ. To reproduce the recorded percentile intervals, we draw 12 blocks with replacement 10,000 times using Python’s Random(7313), then take sorted median ranks 250 and 9,750, indexed from one [10].
++Elapsed time spans the first handshake to authenticated return. The release timer starts at the consent callback in QGF2 and at the proposal in QGF3. Total elapsed time excludes enrollment, the imposed rest period, human response, travel and network provisioning. We estimate the median of within-block differences dᵢ = t₃ᵢ − t₂ᵢ. To reproduce the recorded percentile intervals, we draw 12 blocks with replacement 10,000 times using Python’s Random(7313), then take sorted median ranks 250 and 9,750, indexed from one [10].
+ |Series|Blocks|QGF2 (ms)|QGF3 (ms)|Paired Δ (ms)|95% interval (ms)/ /Primary|12|864.40|1,243.45|+400.51|331.93 to 453.01/ /Local repeat|12|869.74|1,278.54|+406.99|377.75 to 459.12
+ % Table 2. The two arm columns are marginal medians. Their difference need not equal the median of paired differences. Resampling describes variation in this small schedule under block exchangeability.
+@@ -80,5 +103,5 @@
+ Consider the Bell state |Φ⁺⟩ = (|00⟩ + |11⟩)/√2, its density operator ρ and the projector Π onto that state [12]. For any trace-preserving quantum channel Λ acting only on A, the reduced state at B satisfies
+ = Tr_A [(Λ ⊗ I)(ρ)] = Tr_A ρ = I/2.
+-For an arbitrary observable at B, move the channel to its adjoint inside the trace. The identity on A remains fixed because the channel is trace preserving. Thus all expectations at B are unchanged. Conditioning on a selected local outcome can change the corresponding ensemble, but identifying the selection requires communicating that outcome.
++For an arbitrary observable at B, move the channel to its adjoint inside the trace. The identity on A remains fixed because the channel is trace preserving. Thus all expectations at B are unchanged. Conditioning on A’s result can change the ensemble at B. If both measure in the computational basis, B can infer A’s random bit from the perfect correlation. A cannot use this to send a chosen bit. The unconditioned marginal at B remains uniform [12].
+ The joint probability Tr(Πρ) is a different observable. Dephasing removes off-diagonal terms and leaves equal weights on |00⟩ and |11⟩. The archived replacement resets A to |0⟩, giving diagonal entries (1/2, 1/2, 0, 0). For comparison, a maximally mixed replacement gives I/4. Both yield 1/4 under Π and preserve B’s marginal, despite their different purities of 1/2 and 1/4. An intact transfer changes the holder while leaving the density operator unchanged.
+ ! figures/bell|Figure 7. Exact rational calculations, with ideal preparation and a trusted joint measurement. The fourth case resets A to zero. The second changes possession alone. No hardware was used.
+@@ -95,6 +118,6 @@
+ Randomizing block order and repeating on independent hardware would help separate implementation overhead from scheduling. The intervals in Table 2 cannot describe a population of devices. Likewise, the simulated spatial samples say little about actual multipath or clock drift. The evidence supports further controlled research. It provides no basis for production certification or claims of resistance against every quantum adversary.
+ ~ 9.3    Data and software availability
+-The accompanying QGF3 edition identifies 117 source files by SHA-256. It includes the earlier manuscript, experiment plans, initial and amended outcomes, source records for both local series and the pilot, selected symbolic models, and five offline numerical experiments. The two original package inventories distinguish common files from additions. The historical packages and their installed dependencies are not required for the analysis.
+-@ Data, analysis, article source and figures    •    Francisco Angulo de Lafuente (2026).|gitlab.com/lareliquia.angulo/qgf3
++The public GitLab snapshot [27] is fixed at v1.0.0 (76b9f2c). An anonymous checkout verified 169 tracked files, all 168 manifest entries and 117 source digests. It includes the earlier manuscript, experiment plans, initial and amended outcomes, source records for both local series and the pilot, selected symbolic models, and five offline numerical experiments. The two original package inventories distinguish common files from additions. The historical packages and their installed dependencies are not required for the analysis.
++The MIT license covers the software and its associated technical documentation. Separate rights in the manuscript, figures and films remain as stated in NOTICE.md.
+ The standard-library analysis verifies source digests, event order, selected controls, paired timing summaries, spatial counts and exact Bell probabilities. A second script regenerates the numerical model results and compares them with both archived series. The local timing and transaction logs are historical observations. Recomputing statistics on them does not constitute a new execution of the underlying service.
+ ~ Authorship and disclosure
+@@ -102,6 +125,6 @@
+ DISC
+ @@
+-# References
+-@ [1] Angulo de Lafuente, F. (2026). Quantum Ghost Live. Research release v1.0.0-research.5. GitLab. QGF2 reference implementation.|gitlab.com/lareliquia.angulo/quantum-ghost-live/-/releases/v1.0.0-research.5
++# References    /    Foundations and methods
++@ [1] Angulo de Lafuente, F. (2026). Quantum Ghost Live. QGF2 grouped signatures and delivery costs. GitLab, v1.0.0-research.5.|gitlab.com/lareliquia.angulo/quantum-ghost-live/-/releases/v1.0.0-research.5
+ @ [2] National Institute of Standards and Technology (2024). Module-Lattice-Based Key-Encapsulation Mechanism Standard. FIPS 203.|doi.org/10.6028/NIST.FIPS.203
+ @ [3] National Institute of Standards and Technology (2024). Module-Lattice-Based Digital Signature Standard. FIPS 204.|doi.org/10.6028/NIST.FIPS.204
+@@ -114,6 +137,29 @@
+ @ [10] Efron, B., and Tibshirani, R. (1986). Bootstrap Methods for Standard Errors, Confidence Intervals, and Other Measures of Statistical Accuracy. Statistical Science 1(1), 54–75.|doi.org/10.1214/ss/1177013815
+ @ [11] Clopper, C. J., and Pearson, E. S. (1934). The Use of Confidence or Fiducial Limits Illustrated in the Case of the Binomial. Biometrika 26(4), 404–413.|doi.org/10.1093/biomet/26.4.404
+-@ [12] Nielsen, M. A., and Chuang, I. L. (2010). Quantum Computation and Quantum Information. 10th Anniversary Edition. Cambridge University Press.|doi.org/10.1017/CBO9780511976667
++@ [12] Nielsen, M. A., and Chuang, I. L. (2010). Quantum Computation and Quantum Information. 10th Anniversary Edition. Cambridge University Press. Online edition, 2012.|doi.org/10.1017/CBO9780511976667
++@@
++# References    /    Protocols and primitives
++@ [13] NuCypher (2026). Threshold Access Control (TACo). Protocol Architecture. Developer documentation, snapshot d489deb, 2 June.|github.com/nucypher/taco-docs/blob/d489debc58d93c0c5c2d28b8a62b215697ae9e55/reference/architecture/protocol-architecture.md
++@ [14] Shamir, A. (1979). How to share a secret. Communications of the ACM 22(11), 612–613.|doi.org/10.1145/359168.359176
++@ [15] Kret, E., and Schmidt, R. (2023). The PQXDH Key Agreement Protocol. Signal, revision 3, 24 May. Updated 23 January 2024.|signal.org/docs/specifications/pqxdh/
++@ [16] Kavuri, G. A., Zhang, Y., Gookin, A. R., Patra, S., Bienfang, J. C., Fu, H., Alnawakhtha, Y., Reddy, D. V., Mazurek, M. D., Abellán, C., Amaya, W., Mitchell, M. W., Miller, C. A., Mirin, R. P., Stevens, M. J., Glancy, S., Knill, E., and Shalm, L. K. (2026). Quantum position verification with remote untrusted devices. Nature 659(8142), 933–939.|doi.org/10.1038/s41586-026-11247-3
++@ [17] National Institute of Standards and Technology (2024). Stateless Hash-Based Digital Signature Standard. FIPS 205.|doi.org/10.6028/NIST.FIPS.205
++@ [18] Alagic, G., Bros, M., Ciadoux, P., Cooper, D., Dang, Q., Dang, T., Kelsey, J., Lichtinger, J., Liu, Y.-K., Miller, C., Moody, D., Peralta, R., Perlner, R., Robinson, A., Silberg, H., Smith-Tone, D., and Waller, N. (2025). Status Report on the Fourth Round of the NIST Post-Quantum Cryptography Standardization Process. NIST IR 8545.|doi.org/10.6028/NIST.IR.8545
++@ [19] Langley, A., Hamburg, M., and Turner, S. (2016). Elliptic Curves for Security. IRTF, RFC 7748, January.|www.rfc-editor.org/rfc/rfc7748
++@ [20] Krawczyk, H., and Eronen, P. (2010). HMAC-based Extract-and-Expand Key Derivation Function (HKDF). IETF, RFC 5869, May.|www.rfc-editor.org/rfc/rfc5869
++~ Comparing the evidence
++The protocol documents specify intended behavior. The standards describe individual primitives. Reference [16] reports a physical experiment. Only the archived QGF3 records and the controls described in Sections 3–8 enter the numerical results here. The other systems provide context for interpreting those results.
++@@
++# References    /    Research record and open texts
++@ [21] Angulo de Lafuente, F. (2026). Quantum Ghost Live. Public research edition. GitLab, v1.0.0-research.1.|gitlab.com/lareliquia.angulo/quantum-ghost-live/-/releases/v1.0.0-research.1
++@ [22] Angulo de Lafuente, F. (2026). Quantum Ghost Live. QGL2 interoperability and retirement study. GitLab, v1.0.0-research.2.|gitlab.com/lareliquia.angulo/quantum-ghost-live/-/releases/v1.0.0-research.2
++@ [23] Angulo de Lafuente, F. (2026). Quantum Ghost Live. Dual approval and recovery experiments. GitLab, v1.0.0-research.3.|gitlab.com/lareliquia.angulo/quantum-ghost-live/-/releases/v1.0.0-research.3
++@ [24] Angulo de Lafuente, F. (2026). Quantum Ghost Live. Multi-family release and disclosure experiments. GitLab, v1.0.0-research.4.|gitlab.com/lareliquia.angulo/quantum-ghost-live/-/releases/v1.0.0-research.4
++@ [25] Angulo de Lafuente, F. (2026). QGF3: Request-Gated Release and the Limits of Original-Observer Authentication. Preprint, version 1.0. Zenodo, 13 December.|doi.org/10.5281/zenodo.25159289
++@ [26] Angulo de Lafuente, F. (2026). QGF4. Can two file records constrain repeated release? Report and experimental records in Quantum Ghost, v1.0.0. GitLab.|gitlab.com/lareliquia.angulo/quantum-ghost/-/tree/v1.0.0/history/Quantum-Ghost-QGF4
++@ [27] Angulo de Lafuente, F. (2026). QGF3 research edition and reproducibility materials. Software, evidence, analysis and article source. GitLab, v1.0.0, commit 76b9f2c.|gitlab.com/lareliquia.angulo/qgf3/-/tree/v1.0.0
++@ [28] Kavuri, G. A., Zhang, Y., Gookin, A. R., Patra, S., Bienfang, J. C., Fu, H., Alnawakhtha, Y., Reddy, D. V., Mazurek, M. D., Abellán, C., Amaya, W., Mitchell, M. W., Nam, S. W., Miller, C. A., Mirin, R. P., Stevens, M. J., Glancy, S., Knill, E., and Shalm, L. K. (2026). Quantum Position Verification with Remote Untrusted Devices. arXiv:2601.16892, version 2, 8 August. Open manuscript of [16].|arxiv.org/abs/2601.16892
++@ [29] Angulo de Lafuente, F. (2026). When Does a Travelling Qubit Carry an Indispensable Share of a Phase Bit? Zenodo.|doi.org/10.5281/zenodo.25152623
+ ~ Reading the research record
+-The original article draft and evidence ledger are preserved as dated inputs. The seven numbered figures, order-stratified and leave-one-block-out analyses, and interpolation in Section 8 belong to this edition. The full machine-readable event rows and conditions accompany the aggregated plots. The reproduction notes distinguish the checks against archived measurements from the regenerated numerical controls.
+-% © 2026 Francisco Angulo de Lafuente   /   Research preprint, version 1.0   /   ORCID 0009-0001-1634-7063
++The original draft and evidence ledger remain dated inputs. The seven figures, order and leave-one-block-out analyses, and interpolation in Section 8 first appeared in [25]. Version 2 preserves these measurements and adds a comparison with related work and a project history. The reproduction notes distinguish archived measurements from regenerated controls.
++% © 2026 Francisco Angulo de Lafuente   /   Research preprint, version 2.0   /   ORCID 0009-0001-1634-7063
+--- v1.0.0/paper/render.py
++++ v2.0.0/paper/render.py
+@@ -37,5 +37,5 @@
+  raw=read(source).strip().split('\n');key=source.stem;name,field,title,keywords,ab=raw[:5]
+  pages=('\n'.join(raw[5:])).split('@@')
+- tmp=io.BytesIO();cv=Canvas(tmp,pagesize=A4,invariant=True);cv.setTitle(title);cv.setAuthor(auth);cv.setSubject(ab);cv.setKeywords(keywords)
++ tmp=io.BytesIO();cv=Canvas(tmp,pagesize=A4,invariant=False);cv.setTitle(title);cv.setAuthor(auth);cv.setSubject(ab);cv.setKeywords(keywords)
+  images=[];toc=[];pnum=0
+  def rule(y,color=line,width=.65):
+@@ -57,5 +57,5 @@
+    para(auth+'     ·     Independent Researcher, Madrid, Spain','head',11.9,14,ink,2)
+    if draw:cv.linkURL('https://orcid.org/0009-0001-1634-7063',(left,H-y-14,left+156,H-y+2),relative=0)
+-   para('ORCID  0009-0001-1634-7063     /     13 December 2026     /     Version 1','sans',10.3,12.5,teal,12)
++   para('ORCID  0009-0001-1634-7063     /     13 December 2026     /     Version 2.0','sans',10.3,12.5,teal,12)
+    if draw:rule(y)
+    y+=10
+@@ -119,4 +119,11 @@
+  for i,file,box in images:
+   with fitz.open(file+'.pdf') as pic:doc[i].show_pdf_page(box,pic,0)
++ from datetime import datetime
++ now=datetime.now().astimezone()
++ off=now.strftime('%z')
++ stamp=now.strftime('D:%Y%m%d%H%M%S')+off[:3]+"'"+off[3:]+"'"
++ doc.set_metadata(dict(title=title,author=auth,subject=ab,keywords=keywords,
++     creator='QGF3 research preprint, version 2.0',producer='ReportLab and PyMuPDF',
++     creationDate=stamp,modDate=stamp))
+  path=w/'paper'/(key+'.pdf');doc.save(path,garbage=4,deflate=True);doc.close()
+  meta.append(dict(short=name,field=field,title=title,keywords=keywords,abstract=ab,disclosure=discl,file=str(path),pages=len(pages),sha256=sha(path),md5=hashlib.md5(path.read_bytes()).hexdigest()))
