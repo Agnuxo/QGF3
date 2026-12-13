@@ -1,0 +1,74 @@
+"""Reproduce the observer experiment with dependencies installed externally.
+Francisco Angulo de Lafuente · https://orcid.org/0009-0001-1634-7063 · MIT
+"""
+
+from pathlib import Path
+from concurrent.futures import ThreadPoolExecutor
+import argparse, sys, os, subprocess, hashlib, json
+
+HERE = Path(__file__).resolve().parent
+
+
+def run(out, tool):
+    if out.is_relative_to(HERE.parent) or "QGF_LIBCRYPTO" not in os.environ:
+        raise ValueError("Choose a fresh external output and set QGF_LIBCRYPTO")
+    out.mkdir(parents=True)
+    env = {**os.environ, "QGF_PYTHON": sys.executable, "PYTHONDONTWRITEBYTECODE": "1"}
+
+    def execute(name, *cmd, stdout=None):
+        p = subprocess.run(cmd, cwd=HERE, env=env, capture_output=True, timeout=1800)
+        if p.returncode:
+            print(name, "failed", p.returncode, flush=True)
+            raise RuntimeError((name, p.stderr.decode(errors="replace")[-950:]))
+        log = out / (stdout or name + ".txt")
+        log.write_bytes(p.stdout.replace(b"\r\n", b"\n"))
+        print("PASS", name, flush=True)
+
+    def py(name, script, *args, stdout=None):
+        execute(name, sys.executable, "-B", script + ".py", *args, stdout=stdout)
+
+    py("python-vector", "vectors")
+    execute("node-vector", "node", "vectors.mjs")
+    py("python-release", "release_vectors")
+    execute("node-release", "node", "release_vectors.mjs")
+    py("paired", "benchmark", out / "paired.json")
+    py("order2", "observer_order", HERE.parent / "performance", stdout="order2.json")
+    py("proof", "symbolic", tool, out / "proof.json")
+    py("platform", "capability", out / "platform.json")
+
+    def work(n):
+        if n == "regressions":
+            py(n, n)
+        else:
+            py(n, "exercise" if n == "interop" else n, out / (n + ".json"))
+
+    with ThreadPoolExecutor(4) as pool:
+        list(
+            pool.map(
+                work,
+                (
+                    "interop",
+                    "causal",
+                    "controls",
+                    "peer",
+                    "boundaries",
+                    "regressions",
+                    "user_gate",
+                ),
+            )
+        )
+    files = {
+        p.name: hashlib.sha256(p.read_bytes()).hexdigest()
+        for p in HERE.iterdir()
+        if p.suffix in (".py", ".mjs", ".cjs", ".pv", ".json") and p.name != "verify.py"
+    }
+    (out / "code.json").write_text(json.dumps(files, indent=2, sort_keys=True))
+    print("PASS observer reproduction", flush=True)
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("out", type=Path)
+    ap.add_argument("--proverif", default="proverif")
+    opts = ap.parse_args()
+    run(opts.out.resolve(), opts.proverif)

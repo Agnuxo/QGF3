@@ -1,0 +1,201 @@
+{
+  "controls": {
+    "infeasible_v1": true,
+    "infeasible_v2": false,
+    "two_fault_counts": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "compared": 1200,
+    "contained": 264,
+    "rejected": 936
+  },
+  "sweeps": [
+    {
+      "seed": 902711,
+      "rows": [
+        {
+          "stratum": "inner",
+          "n": 10000,
+          "accepted": {
+            "honest": [
+              9193,
+              9994,
+              10000
+            ],
+            "shortest": [
+              9303,
+              9868,
+              132
+            ],
+            "substitution": [
+              8703,
+              9254,
+              9296
+            ]
+          }
+        },
+        {
+          "stratum": "shell",
+          "n": 10000,
+          "accepted": {
+            "honest": [
+              221,
+              1672,
+              6030
+            ],
+            "shortest": [
+              410,
+              1274,
+              1
+            ],
+            "substitution": [
+              166,
+              855,
+              3887
+            ]
+          }
+        },
+        {
+          "stratum": "near",
+          "n": 10000,
+          "accepted": {
+            "honest": [
+              0,
+              0,
+              0
+            ],
+            "shortest": [
+              0,
+              0,
+              0
+            ],
+            "substitution": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "stratum": "far",
+          "n": 10000,
+          "accepted": {
+            "honest": [
+              0,
+              0,
+              0
+            ],
+            "shortest": [
+              0,
+              0,
+              0
+            ],
+            "substitution": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "seed": 902712,
+      "rows": [
+        {
+          "stratum": "inner",
+          "n": 10000,
+          "accepted": {
+            "honest": [
+              9181,
+              9999,
+              10000
+            ],
+            "shortest": [
+              9292,
+              9880,
+              136
+            ],
+            "substitution": [
+              8689,
+              9287,
+              9318
+            ]
+          }
+        },
+        {
+          "stratum": "shell",
+          "n": 10000,
+          "accepted": {
+            "honest": [
+              198,
+              1713,
+              6033
+            ],
+            "shortest": [
+              408,
+              1234,
+              3
+            ],
+            "substitution": [
+              148,
+              850,
+              3922
+            ]
+          }
+        },
+        {
+          "stratum": "near",
+          "n": 10000,
+          "accepted": {
+            "honest": [
+              0,
+              0,
+              0
+            ],
+            "shortest": [
+              0,
+              0,
+              0
+            ],
+            "substitution": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "stratum": "far",
+          "n": 10000,
+          "accepted": {
+            "honest": [
+              0,
+              0,
+              0
+            ],
+            "shortest": [
+              0,
+              0,
+              0
+            ],
+            "substitution": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

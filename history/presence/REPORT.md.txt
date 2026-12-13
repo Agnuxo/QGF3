@@ -1,0 +1,120 @@
+# Who can materialize C?
+
+Francisco Angulo de Lafuente · https://orcid.org/0009-0001-1634-7063 · MIT
+
+**QGF3-P1 v2 · Research report · 13 December 2026**
+
+In two executions of the reference protocol, a copied observer signer with working virtual user verification failed to trigger C from a simulated remote site in all six attempts. A co-located copy passed when the independent inspector falsely attested a match in all six attempts. The useful result is a cryptographic requirement for independent, fresh evidence, with a precise boundary on what that evidence can establish. No human, physical radio, 5G link or photon was tested.
+
+The investigation used the [original plan](PLAN.md), a [shifted-bound follow-up](FOLLOWUP.md) and a [new plan for version 2](V2-PLAN.md). These are local dated commits, not externally registered experiments. The mathematical proposals below are engineering constructions for this study. No priority claim is made.
+
+## What “original” can mean
+
+Let T be everything the relying party observes, including internal replies to its own randomized challenges. For any possibly randomized acceptance rule f with 0 <= f <= 1,
+
+~~~text
+|P(accept | original) - P(accept | substitute)| <= TV(P_original(T), P_substitute(T)).
+~~~
+
+This follows by integrating f against the difference of the two observable distributions. Equal capabilities, including equal access to every new physical check, give identical conditional responses after each history. Couple both experiments to the same verifier coins and induct on the rounds. The transcript laws coincide. If the original succeeds with probability p, an indistinguishable substitute does too. More precision cannot resolve identical observations. A fresh challenge forces a fresh response and prevents verbatim replay but cannot distinguish two holders of equivalent signing power.
+
+A PIN is a knowledge factor. A ping is a round-trip measurement. Both interpretations were considered. [WebAuthn's discussion of user verification](https://www.w3.org/TR/webauthn-3/#user-verification) explicitly allows circumstances where several people can satisfy the authenticator. [NIST SP 800-63B-4](https://pages.nist.gov/800-63-4/sp800-63b.html) distinguishes non-exportable authentication keys and verifier requirements. A legitimate biometric or PIN result alone is insufficient to identify one natural person with certainty.
+
+This extension changes the observations available to the verifier. An independent enrollment and live consent authority must identify the original person and supervise the instrument. A trusted terminal and local radios must attest to a single exchange. Both external locks on A's wrapped factor must open. A copied signer cannot create those independent signatures under the cryptographic assumptions. We implemented and tested the verification path. Issuing a physically truthful inspection remains an external task. Under full compromise including both locks and all base roles, the plaintext is recoverable without a request.
+
+## Registered protocol tests
+
+Each column is a separate execution with new ephemeral keys. The replica used a newly created Python 3.13 environment and copied source tree on the same host. The baseline uses the archived QGF3 policy without the P1 additions. Both signing families were reconstructed as independent software key objects. A new valid device assertion was obtained using the same virtual device even for the adversarial flows. This grants its capability directly. No PIN was read or reconstructed. The prior [observer report](../observer/REPORT.md) covers the original fixed-suite, Python/JavaScript and QGF2 comparisons. P1 is a Python host policy with a virtual CTAP2 fixture. Its new evidence layer has no independent wire implementation.
+
+| v2 test | Primary opens | Replica opens | Interpreted condition |
+|---|---:|---:|---|
+| QGF3 control with copied O | 6/6 | 6/6 | Base policy permits the copy |
+| Original at center | 6/6 | 6/6 | Positive test-only inspection and measurements |
+| Original at 2.5 m along x | 3/3 | 3/3 | New vertex certificate succeeds |
+| Copy at (15, 10, 0) m | 0/3 | 0/3 | Valid UV and positive inspector, honest synthetic ranges |
+| Copy at center, negative inspection | 0/3 | 0/3 | Location and UV pass |
+| Copy at center, fooled inspector | 3/3 | 3/3 | Same physical capabilities |
+| No radio, no UV, no request, missing station | 0/12 | 0/12 | Three quorums for each failure |
+| Mixed devices, absent or wrong terminal, infeasible radii | 0/4 | 0/4 | Mandatory binding and geometric consistency |
+| Distributed replies and false endorsements | 1/1 | 1/1 | Common-device and supervision assumptions removed |
+| Concurrent delivery | 1/8 calls | 1/8 calls | Seven worker calls and the journal owner at a barrier |
+| Revoked after permit, before admission | 0/1 | 0/1 | No fresh witness draw |
+
+Each v2 run contains six timed P1 successes and 40 additional transactions. Of the latter, 32 denied and eight opened, including the three fooled-inspector controls and the distributed control. Earlier failures and controls are retained below. Each negative transaction had zero witness draws, zero C derivations and zero releases. The post-permit revocation consumed a permit. The remaining negatives issued none. Signatures, control bytes, request context, field/model domains, freshness, endpoint roles, enrollment substitutions and all eight station positions received 58 additional evidence-level rejection checks per run. These are deterministic cases, not statistical error rates. The [event traces](results/p1-v2.json) record ordered offsets in nanoseconds relative to preparation without keys or plaintext.
+
+**Custody intervention.** The QGF3 layer alone could previously recover from complete pre-request custody. We disclosed the base roles in the sealed synthetic instance and tested each subset of the two additional key stores across all three witness pairs. For missing shares we substituted zeros. Nine incomplete recoveries failed and all three full recoveries succeeded before a request. Separately, changing either AES-GCM key blocked the normal release before a witness draw. A uniformly random 60-byte XOR share alone has a distribution independent of the wrapped input. The zero-substitution tests are regression checks. Confidentiality additionally depends on authenticated encryption, secrecy of the complementary key and trusted setup.
+
+## The time-of-flight proposal
+
+With B and a putative physical C on one line, A = (2, 5) m and A' = (2, -5) m have identical ranges to both and differ by 10 m. Measuring BC adds a constant. Three coplanar references in space likewise give a height reflection. Even a fourth well-placed reference, while useful for localization, does not identify a person. The experiment also solves eight synthetic satellite-style pseudoranges for x, y, z and a 21 microsecond receiver bias with sub-micrometre numerical residual error in the noiseless position. That residual checks arithmetic only.
+
+[ESA's positioning equations](https://gssc.esa.int/navipedia/index.php/Code_Based_Positioning_%28SPS%29) model a receiver clock bias. [3GPP TS 38.305 §8.10, Multi-RTT](https://www.etsi.org/deliver/etsi_ts/138300_138399/138305/19.01.00_60/ts_138305v190100p.pdf#page=132) uses timing measurements from the terminal and multiple transmission/reception points. [ETH researchers' rapid exchange work](https://www.syssec.ethz.ch/publications/2015-06-22-uwb-rapid-bit-exchange-system-for-distance-bounding-20-500-11850-103351/) illustrates the additional physical layer needed for adversarial ranging. The protocol is a local bounded-region experiment and makes no 5G conformance claim.
+
+We used the [SI speed of light](https://www.nist.gov/pml/special-publication-330/sp-330-section-2) and the [integer bound and derivation](CONTRACT.md). In the reference cube, the ideal center round trip is 115.550 ns after upward rounding to picoseconds. The first fixed bound permits at most 122.249 ns per anchor, only 6.699 ns of common extra delay at the center. This simple timing threshold is specific to the first rule. The v2 rule uses all ranges jointly.
+
+| Local authenticated UDP echo | Primary | Replica |
+|---|---:|---:|
+| Pairs with randomized order | 500 | 500 |
+| Baseline median | 83.65 us | 87.60 us |
+| Baseline 95th percentile | 217.60 us | 220.70 us |
+| Median paired increase with requested 1 ms wait | 1,155.80 us | 1,740.20 us |
+| Baseline within first-rule budget | 0/500 | 0/500 |
+
+All traffic stayed on IPv4 loopback. Naively applying c times RTT over two to the primary median yields 12.54 km on a single host. The timestamps include thread scheduling, UDP handling and HMAC. The discrepancy directly falsifies an application-level distance interpretation on this setup. No physical separation was inferred.
+
+## Spatial results
+
+The first campaign used six strata of 10,000 points each and two seeds. The inexpensive maximum-radius rule tested in that sweep admitted 9,147 and 9,194 noisy inner draws, then only 241 and 240 in the 1–3 m shell. At exactly 3 m all trial points failed. The follow-up with two new seeds compared paired estimates including pairwise consistency. The shifted rule improved shell acceptance by 15.23 and 14.78 percentage points, meeting the prespecified 10-point follow-up threshold. An impossible eight-sphere configuration motivated an explicit common-point check in v2.
+
+Final held-out comparison on seeds 902711 and 902712. Each row has 20,000 points. Directions are isotropic and radii uniform in each stratum, not uniform in volume. All three columns use the same draws. The synthetic rate error is uniform within 20 ppm. Add independent uniform errors from -1 to 1 ns and a nonnegative delay from 0 to 2 ns. The movement and survey budgets act as margins. These parameters have no field calibration.
+
+| Radius in metres | First rule | Shifted | v2 |
+|---|---:|---:|---:|
+| 0–1 | 18,374 | 19,993 | 20,000 |
+| 1–3 | 419 | 3,385 | 12,063 |
+| 3.000001–3.1 | 0 | 0 | 0 |
+| 3.1–50 | 0 | 0 | 0 |
+
+**Zero exterior admissions among 40,000 sampled positions** under the stipulated model. The same positions with either of two single-fault perturbations produced zero exterior admissions too. These correlated variants do not multiply the independent sample size. For one fixed 10,000-draw stratum and rule, zero observations give a one-sided 95% binomial upper limit of 1 - 0.05^(1/10000), approximately 0.030%. This is neither a universal attack probability nor an estimate for real radio measurements. The mathematical containment proof is conditional on the distance bounds themselves.
+
+Version 2 rejects 39.685% of the noisy honest shell. A deliberately short single faulty interval reduced honest inner acceptance to 268/20,000. Strong availability with a faulty radio is absent. An independent Cramer's-rule enumerator agreed on 1,200 vertex cases. The initial checker perturbed odd indices in its alternating faulty subset. A supplementary 1,600-case check balanced all indices and agreed again, with 0/800 exterior admissions. The absolute position solved in each example is a possible mathematical witness. It need not coincide with the real device.
+
+## What the quantum alternative changes
+
+A useful formalization of the proposed link between A and C is a Bell state |Phi+> = (|00> + |11>)/sqrt(2). The reduced state at C is I/2. For every trace-preserving local operation E on A, tracing A out of (E tensor I)(rho) leaves the same state at C. In the Kraus form the sum of K_dagger K is identity. An outcome selected by A changes a conditional ensemble, but C needs classical information to know the selection. See [IBM Quantum on reduced states](https://quantum.cloud.ibm.com/learning/en/courses/general-formulation-of-quantum-information/density-matrices/multiple-systems) and [channel representations](https://quantum.cloud.ibm.com/learning/en/courses/general-formulation-of-quantum-information/quantum-channels/representations-of-channels).
+
+A universal perfect cloner would preserve the inner product of |0> and |+> at 1/sqrt(2), while two copies require 1/2. The contradiction is the [no-cloning result of Wootters and Zurek](https://www.nature.com/articles/299802a0). This restricts copying an unknown state. A stolen or transferred original quantum token remains usable. A known public state can be freshly prepared, but preparing both halves locally does not reproduce correlations with a protected verifier half.
+
+[quantum.py](quantum.py) computes full density matrices for the examples. The C marginal remained I/2 to within 1e-14. An ideal joint Bell projector accepts an intact pair with probability 1, a transferred intact pair with 1, a dephased pair with 1/2 and an independently replaced half with 1/4. The overlap of a product state with a Bell state is at most 1/2 in squared magnitude by Cauchy–Schwarz. Convexity extends the bound to separable states. For an optional illustrative 220/256 threshold, an independent replacement model gives about 1.20e-93 under independent trials. With visibility 0.9 and detection efficiency 0.9, the idealized original passes only about 14.2% of the time. This comparison assumes a trusted joint measurement and one half stored in advance. It certifies a correlation resource under the model. The classical C used for release remains separately derived on demand.
+
+We enumerated 16 deterministic local CHSH strategies. At most three of four uniformly random inputs win under causal isolation. For 3,277 wins out of 4,096 precommitted trials, the one-sided local bound is about 2.03e-14 under a conditional per-round ceiling of 3/4. At 90% independent detection per side, assigning bit zero on a miss, the illustrative ideal apparatus passes only 4.09% of runs. No loss postselection. As a numerical check the 196/245 simple-binomial calculation gives 0.03908 for [Hensen et al.](https://arxiv.org/pdf/1508.05949#page=6). This calculation does not reproduce a complete experimental analysis. A Bell statistic alone establishes neither identity nor location.
+
+### Independent geometry calculation
+
+[Kavuri et al.](https://arxiv.org/pdf/2601.16892#page=41) combine causal geometry with a dedicated quantum verification experiment, subject to resource and experimental assumptions. We used the rounded trigger and response times 1291.0, 1429.1, 2340.3 and 2207.7 ns and a 195.1 m separation. The area and volume calculations use 100,000 midpoint slices of sphere and ellipsoid cross sections. Using the main-text mapping of cross delays, the classical union divided by the quantum intersection gives 4.0214 for area and 4.5232 for volume. The reported values are 4.02 ± 0.03 and 4.53 ± 0.05. Swapping the two constraint labels as a sensitivity check gives 4.0345 and 4.5576.
+
+**Unresolved length discrepancy.** With the union specified on [supplement page 45](https://arxiv.org/pdf/2601.16892#page=45), the axial ratio is 273.9953/78.8953 = 3.4729 compared with 4.48 ± 0.02 in Table IV. Counting the shared interval twice gives 4.4729. This identifies a convention to clarify. It does not establish a publication error. The ideal comparison gives 2.4729, consistent with 2.47 ± 0.02. The raw experiment and its evidence factors were not replicated. The linked [NIST dataset](https://doi.org/10.18434/mds2-4322) could not be retrieved here.
+
+The standard finite-message setting admits [attacks with enough preshared entanglement](https://arxiv.org/abs/1009.2490). A [recent theoretical construction](https://arxiv.org/abs/2609.39234) changes the time model and studies finite adversarial resources. Its ideal timing hypotheses cannot be imported into software RTT measurements. Neither result identifies the human operating a prover.
+
+## Paired cost and formal checks
+
+The six pairs per series used the same 1,024-byte payload, one trial per quorum in each order. The elapsed measurement includes setup of the individual operation, encrypted handshakes, sealing, synthetic approval and delivery. Stored timing includes no actual human delay or radio exchange. The P1 path includes the virtual device and the extra signatures. Runs share the machine with other activity, including overlapping checks. They are descriptive.
+
+| Series | QGF3 median | P1 v2 median | Median paired change |
+|---|---:|---:|---:|
+| Primary | 2,736.35 ms | 3,377.73 ms | +568.82 ms |
+| Replica | 3,552.82 ms | 3,632.40 ms | +630.46 ms |
+
+Five of six paired changes were positive in each series. The median of differences generally differs from the difference of medians. The QGF3 logical unicast counter was 1,252,754 bytes per success. Signed P1 v2 bodies plus their dual signatures added 391,069 bytes when counted once each. The combined 1,643,823 bytes omit UV, custody transport, routing copies of evidence and the physical exchange. These are encoded sizes, not a packet capture. The archived v1 series used 351,691 bytes of evidence. Its paired medians changed sign between runs (+257.66 ms and -35.94 ms), illustrating noise.
+
+[ProVerif 2.05](https://bblanche.gitlabpages.inria.fr/proverif/) checked ten one-session variants with six queries each. The verifier grants the attacker the observer and UV signing capabilities, abstracts each other signature as ideal, and models three necessary external endorsements. The main model confirms injective event order relative to the signed decisions and permit, symbolic object secrecy and a reachable success path. Removing each endorsement blocks progress. Giving away that authority's signing key restores reachability and breaks the corresponding correspondence. Disclosing one escrow key retains secrecy in this abstraction. Both break it. See [model](presence.pv) and [raw query answers](results/symbolic.json). The model represents the extra envelope as two necessary factors. It assumes correct external judgments and abstracts the underlying QGF3 exchange, group membership, clocks, AES, XOR sharing and journal implementation. It cannot certify hardware, people, secure erasure or computational security.
+
+## Observations and next experiment
+
+- The successful two-fault subset at 3.1 m involved adjacent corners 0 and 1. Without extra delay their two substituted readings pass the v1 maximum-radius test but fail the pairwise tests against 7 and 6 respectively. Adding nonnegative delay to shorter observations makes that subset pass both versions. None of the other 27 subsets passed. All four opposite-corner substitutions pass the undelayed pairwise filter and fail the v1 maximum-radius test. [Boundary evidence](results/boundaries.json) separates the checks. The theorem tolerates one faulty anchor. Excess early timing error can also invalidate it.
+- Eight different responders, each at the reflection of the origin through its own reference, reproduce the center ranges while every responder is 34.64 m from the origin. A matching terminal identifier alone cannot exclude this world. With a trusted single terminal the mixed identifier and bad terminal signature were blocked. With false terminal and inspection endorsements the split control succeeded.
+- The first event checker required a receiver event absent from the parent. The replacement checks each witness's explicit verification. A first contention fixture sent all deliveries to worker threads and had no winner because the parent journal is bound to its owner thread. The adapter now explicitly enforces ownership before touching state. An eight-way barrier includes that owner. This is serialized local admission, without multiprocess consensus.
+- Supplemental clock tests fixed the verifier at issue + 2 ms. Each radio and the inspector in turn supplied a freshly signed timestamp at issue + 3 ms, then one nanosecond later. Nine exact-boundary controls passed and all nine future cases failed per series. The 10 ms acquisition window held throughout. These are separate from the 58 rejection checks.
+- The Windows probe reported WebAuthn API v2, no available platform user verification, no opened platform storage provider and no TPM version. No personal enrollment was attempted. The user-verification tests used a virtual CTAP2 authenticator. Fresh package installation and a second execution on the same host are internal replication only.
+- The next field experiment needs independently surveyed reference stations with calibrated rapid challenge hardware, a commissioned isolated terminal, independent human re-verification and protected key services. Predefine clearance and false-admission targets, measure worst-case early/late errors under motion and multipath, and run a blinded subject-substitution study with consent and privacy review. Reject all requests in the absence of that evidence. The 1 ns budget and 3 m radius are experimental inputs, not equipment specifications established here.

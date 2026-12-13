@@ -1,0 +1,71 @@
+(* Francisco Angulo de Lafuente. MIT. Observer release for one fixed pair and transaction.
+   Protected returns abstract the authenticated channels, fresh encapsulations and witness votes.
+   z commits the entire session, approved context and authenticated return endpoints.
+   Active network, one disclosed observer signing family, no trusted storage rollback. *)
+free net:channel.
+type sk.
+type pk.
+fun pub(sk):pk.
+fun sign(bitstring,sk):bitstring.
+reduc forall x:bitstring,k:sk; verify(sign(x,k),pub(k))=x.
+fun box(bitstring,bitstring,bitstring):bitstring.
+reduc forall x:bitstring,k:bitstring,s:bitstring; unbox(box(x,k,s),k,s)=x.
+fun gate(bitstring,bitstring,bitstring):bitstring.
+fun factors(bitstring,bitstring,bitstring,bitstring):bitstring.
+fun hash(bitstring):bitstring.
+free ask,second,toA,toB:bitstring.
+free message:bitstring [private].
+event request(bitstring).
+event left(bitstring,bitstring).
+event right(bitstring,bitstring).
+event materialized(bitstring,bitstring,bitstring).
+event opened(bitstring,bitstring,bitstring).
+event success().
+query z:bitstring,l:bitstring,r:bitstring; inj-event(opened(z,l,r)) ==> inj-event(request(z)).
+query z:bitstring,l:bitstring,r:bitstring; inj-event(materialized(z,l,r)) ==> inj-event(left(z,l)).
+query z:bitstring,l:bitstring,r:bitstring; inj-event(materialized(z,l,r)) ==> inj-event(right(z,r)).
+query z:bitstring,l:bitstring,r:bitstring; inj-event(opened(z,l,r)) ==> inj-event(materialized(z,l,r)).
+query attacker(message).
+query event(success()).
+
+let leftW(z:bitstring,pk1:pk,pk2:pk,ka:bitstring,kb:bitstring,x:bitstring)=
+ in(net,(s1:bitstring,s2:bitstring));
+ if verify(s1,pk1)=z then
+ if verify(s2,pk2)=(second,hash((z,s1))) then
+ new w:bitstring;
+ event left(z,w);
+ out(net,(box(w,ka,(z,toA)),box((w,x),kb,(z,toB)))).
+
+let rightW(z:bitstring,pk1:pk,pk2:pk,ka:bitstring,kb:bitstring,x:bitstring)=
+ in(net,(s1:bitstring,s2:bitstring));
+ if verify(s1,pk1)=z then
+ if verify(s2,pk2)=(second,hash((z,s1))) then
+ new w:bitstring;
+ event right(z,w);
+ out(net,(box(w,ka,(z,toA)),box((w,x),kb,(z,toB)))).
+
+process
+ new a:sk; new b:sk; new z:bitstring;
+ new u:bitstring;new v:bitstring;new x:bitstring;new y:bitstring;
+ new al:bitstring;new ar:bitstring;new bl:bitstring;new br:bitstring;
+ new g:bitstring;
+ let cap=box(g,factors(u,v,x,y),z) in
+ let env=box(message,g,z) in
+ out(net,(z,cap,env,a,pub(a),pub(b)));
+ (
+ (in(net,=ask);event request(z);let s=sign(z,a) in out(net,(s,sign((second,hash((z,s))),b))))
+ | leftW(z,pub(a),pub(b),al,bl,x)
+ | rightW(z,pub(a),pub(b),ar,br,y)
+ | (in(net,(la:bitstring,ra:bitstring));
+    let l=unbox(la,al,(z,toA)) in
+    let r=unbox(ra,ar,(z,toA)) in
+    event materialized(z,l,r);
+    out(net,box(u,gate(z,l,r),z)))
+ | (in(net,(lb:bitstring,rb:bitstring,locked:bitstring));
+    let (l2:bitstring,x2:bitstring)=unbox(lb,bl,(z,toB)) in
+    let (r2:bitstring,y2:bitstring)=unbox(rb,br,(z,toB)) in
+    let uu=unbox(locked,gate(z,l2,r2),z) in
+    let gg=unbox(cap,factors(uu,v,x2,y2),z) in
+    let plain=unbox(env,gg,z) in
+    if plain=message then event opened(z,l2,r2);event success())
+ )

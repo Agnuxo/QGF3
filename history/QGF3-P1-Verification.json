@@ -1,0 +1,108 @@
+{
+  "profile": "QGF3-P1/v2",
+  "author": "Francisco Angulo de Lafuente",
+  "orcid": "0009-0001-1634-7063",
+  "license": "MIT",
+  "release": "Local research only",
+  "commit": "da0b33255b53adb10cb3c6f05cb7b73420ebe374",
+  "parent": "4be65d37f85fe0048c6499e833ff451889f54492",
+  "changed_paths": 46,
+  "zip_sha256": "b6d7afe3e0d7ba120a406bac7590e945b031e7660c4e4b0dc07207d953b943c9",
+  "pdf_sha256": "96d8f2b4a8ba41049631c2751dcb8a7724cec774b9ecbaecd04b989254511f4d",
+  "archive_files": 542,
+  "archive_crc": true,
+  "byte_comparison": true,
+  "plan_commits": [
+    "a50f103b0b1df88d603973b544ced162101d9c04",
+    "2251355fa07b42b7ad96e09778328129f059c3d6",
+    "d5696307faae857a4cf9ec687c9085aca3e57d56"
+  ],
+  "checks": {
+    "all digests and historical audit": {
+      "exit_code": 0,
+      "output_sha256": "434f6687c72e0d29f329e2a9d4817d796193f504c0b1c01e889e13bcf63af01b"
+    },
+    "QGF3 historical and QGF2 replay": {
+      "exit_code": 0,
+      "output_sha256": "fad4bb00dcccc57de74d10d4786f3c21c01aae751ff8941f68583ac61fce4903"
+    },
+    "QGF2 paired evidence": {
+      "exit_code": 0,
+      "output_sha256": "9f6fcccfe573d9b6581343eb935d2f794b9eb1c50452a216902b49c7f5d3dd91"
+    },
+    "P1 event checks and fresh calculations": {
+      "exit_code": 0,
+      "output_sha256": "9ba44176584393b64081d86e4de1a0cc869e2cb539e2fa927c4c8a5af4c73421"
+    },
+    "P1 ten models": {
+      "exit_code": 0,
+      "output_sha256": "819f6a25c1aa908e0d4d0714f8427b28942934b3c662dbc448997dd07b50ac06"
+    },
+    "P1 signed boundary probes": {
+      "exit_code": 0,
+      "output_sha256": "dc2b91388b042e263d3b6864765fcc658cfae42af6526ace355354611f6c27d2"
+    },
+    "P1 baseline membership and injected responses": {
+      "exit_code": 0,
+      "output_sha256": "fb9fa2c2199d60cc264b4e66f307a0b0fb3be7c03c7050349cf50c76b49a2904"
+    }
+  },
+  "summary": {
+    "results": {
+      "v1": {
+        "transactions": 32,
+        "opened": 4,
+        "timed_pairs": 6,
+        "rejected_evidence": 56,
+        "control_ms": 2387.45695,
+        "presence_ms": 2667.41195,
+        "paired_ms": 257.66470000000004
+      },
+      "v2": {
+        "transactions": 40,
+        "opened": 8,
+        "timed_pairs": 6,
+        "rejected_evidence": 58,
+        "control_ms": 2736.3495000000003,
+        "presence_ms": 3377.7326000000003,
+        "paired_ms": 568.82185
+      }
+    },
+    "replication": {
+      "v1": {
+        "transactions": 32,
+        "opened": 4,
+        "timed_pairs": 6,
+        "rejected_evidence": 56,
+        "control_ms": 2678.9199,
+        "presence_ms": 2833.0245,
+        "paired_ms": -35.93814999999995
+      },
+      "v2": {
+        "transactions": 40,
+        "opened": 8,
+        "timed_pairs": 6,
+        "rejected_evidence": 58,
+        "control_ms": 3552.8191500000003,
+        "presence_ms": 3632.3967000000002,
+        "paired_ms": 630.4602
+      }
+    },
+    "parent_files": 496,
+    "negative_checks": 12,
+    "signed_clock_edges": 18,
+    "vertex_checks": 2800,
+    "physical_identity_verified": false,
+    "exterior_admits": 0,
+    "exterior_positions": 40000,
+    "fresh_science": true
+  },
+  "hardware_trials": false,
+  "identity_proven": false,
+  "claims": [
+    "Virtual authenticators and synthetic physical evidence.",
+    "No physical person, radio or quantum execution verified.",
+    "Complete disclosure or false independent endorsements defeat exclusivity.",
+    "The hashes are unsigned. The two executions used the same computer."
+  ]
+}

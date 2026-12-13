@@ -1,0 +1,1562 @@
+{
+  "model": true,
+  "physical": false,
+  "rows": [
+    {
+      "block": 0,
+      "pair": "12",
+      "arms": {
+        "P1": {
+          "pair": "12",
+          "profile": "P1",
+          "elapsed_ms": 4416.4672,
+          "release_ms": 1315.6464,
+          "base_bytes": 1252754,
+          "evidence_and_session": 391069,
+          "logical_bytes": 1643823,
+          "exchanges": [],
+          "events": [
+            [
+              "sealed",
+              520859600
+            ],
+            [
+              "rest",
+              521847500
+            ],
+            [
+              "P1 locked rest",
+              522003200
+            ],
+            [
+              "observer request verified",
+              602450300
+            ],
+            [
+              "P1 UV verified",
+              616035600
+            ],
+            [
+              "P1 capture issued",
+              616218600
+            ],
+            [
+              "P1 ranges, terminal and live verdict verified",
+              1001375000
+            ],
+            [
+              "P1 locks consumed",
+              1120956700
+            ],
+            [
+              "permit issued",
+              1182544000
+            ],
+            [
+              "P1 delivery admitted",
+              1182814800
+            ],
+            [
+              "A verified request",
+              1188749000
+            ],
+            [
+              "1 verified A+B",
+              1573414000
+            ],
+            [
+              "1 drew secret",
+              1573448800
+            ],
+            [
+              "2 verified A+B",
+              1583696200
+            ],
+            [
+              "2 drew secret",
+              1583725600
+            ],
+            [
+              "A derived C",
+              1776921600
+            ],
+            [
+              "A locked U",
+              1776980500
+            ],
+            [
+              "B derived C",
+              1821599300
+            ],
+            [
+              "B authenticated U",
+              1821665800
+            ],
+            [
+              "B opened",
+              1837460000
+            ],
+            [
+              "retired",
+              1837582800
+            ]
+          ],
+          "opened": true
+        },
+        "S1": {
+          "pair": "12",
+          "profile": "S1",
+          "elapsed_ms": 10208.9226,
+          "release_ms": 2025.6447,
+          "base_bytes": 1252754,
+          "evidence_and_session": 5672475,
+          "logical_bytes": 6925229,
+          "exchanges": [
+            {
+              "event": "genesis",
+              "index": 1,
+              "offset_ns": 586318400,
+              "encoded_bytes": 962443
+            },
+            {
+              "event": "turn",
+              "index": 2,
+              "offset_ns": 3507353200,
+              "encoded_bytes": 962443
+            },
+            {
+              "event": "turn",
+              "index": 3,
+              "offset_ns": 4616879600,
+              "encoded_bytes": 962443
+            },
+            {
+              "event": "turn",
+              "index": 4,
+              "offset_ns": 5790839900,
+              "encoded_bytes": 962443
+            },
+            {
+              "event": "turn",
+              "index": 5,
+              "offset_ns": 7109918100,
+              "encoded_bytes": 962443
+            },
+            {
+              "event": "close",
+              "index": 5,
+              "offset_ns": 8277277900,
+              "encoded_bytes": 860260
+            }
+          ],
+          "events": [
+            [
+              "sealed",
+              472543400
+            ],
+            [
+              "rest",
+              473503500
+            ],
+            [
+              "S1 locked rest",
+              473690500
+            ],
+            [
+              "S1 turn committed",
+              1585961300
+            ],
+            [
+              "S1 turn committed",
+              2756465100
+            ],
+            [
+              "S1 turn committed",
+              4073483000
+            ],
+            [
+              "S1 turn committed",
+              5316451600
+            ],
+            [
+              "observer request verified",
+              5397961500
+            ],
+            [
+              "P1 UV verified",
+              5410510500
+            ],
+            [
+              "P1 capture issued",
+              5410677100
+            ],
+            [
+              "P1 ranges, terminal and live verdict verified",
+              6107234400
+            ],
+            [
+              "P1 locks consumed",
+              6229421600
+            ],
+            [
+              "S1 B lock consumed",
+              6589975100
+            ],
+            [
+              "permit issued",
+              6651877600
+            ],
+            [
+              "P1 delivery admitted",
+              6652149600
+            ],
+            [
+              "A verified request",
+              6658068200
+            ],
+            [
+              "1 verified A+B",
+              7076205500
+            ],
+            [
+              "1 drew secret",
+              7076251500
+            ],
+            [
+              "2 verified A+B",
+              7086434800
+            ],
+            [
+              "2 drew secret",
+              7086473300
+            ],
+            [
+              "A derived C",
+              7278367700
+            ],
+            [
+              "A locked U",
+              7278441000
+            ],
+            [
+              "B derived C",
+              7320884500
+            ],
+            [
+              "B authenticated U",
+              7320935600
+            ],
+            [
+              "B opened",
+              7341945000
+            ],
+            [
+              "retired",
+              7342052100
+            ]
+          ],
+          "opened": true
+        }
+      },
+      "elapsed_difference_ms": 5792.4554,
+      "release_difference_ms": 709.9983
+    },
+    {
+      "block": 0,
+      "pair": "13",
+      "arms": {
+        "P1": {
+          "pair": "13",
+          "profile": "P1",
+          "elapsed_ms": 3148.7272,
+          "release_ms": 1312.1514,
+          "base_bytes": 1252754,
+          "evidence_and_session": 391069,
+          "logical_bytes": 1643823,
+          "exchanges": [],
+          "events": [
+            [
+              "sealed",
+              519098300
+            ],
+            [
+              "rest",
+              520003400
+            ],
+            [
+              "P1 locked rest",
+              520154100
+            ],
+            [
+              "observer request verified",
+              599836900
+            ],
+            [
+              "P1 UV verified",
+              612621700
+            ],
+            [
+              "P1 capture issued",
+              612786600
+            ],
+            [
+              "P1 ranges, terminal and live verdict verified",
+              954250100
+            ],
+            [
+              "P1 locks consumed",
+              1075364400
+            ],
+            [
+              "permit issued",
+              1137021800
+            ],
+            [
+              "P1 delivery admitted",
+              1137278300
+            ],
+            [
+              "A verified request",
+              1143225700
+            ],
+            [
+              "3 verified A+B",
+              1556732200
+            ],
+            [
+              "3 drew secret",
+              1556748400
+            ],
+            [
+              "1 verified A+B",
+              1572398500
+            ],
+            [
+              "1 drew secret",
+              1572419900
+            ],
+            [
+              "A derived C",
+              1766521700
+            ],
+            [
+              "A locked U",
+              1766566100
+            ],
+            [
+              "B derived C",
+              1817355200
+            ],
+            [
+              "B authenticated U",
+              1817410000
+            ],
+            [
+              "B opened",
+              1832137800
+            ],
+            [
+              "retired",
+              1832245000
+            ]
+          ],
+          "opened": true
+        },
+        "S1": {
+          "pair": "13",
+          "profile": "S1",
+          "elapsed_ms": 9705.9562,
+          "release_ms": 2033.7357,
+          "base_bytes": 1252754,
+          "evidence_and_session": 5672475,
+          "logical_bytes": 6925229,
+          "exchanges": [
+            {
+              "event": "genesis",
+              "index": 1,
+              "offset_ns": 376354500,
+              "encoded_bytes": 962443
+            },
+            {
+              "event": "turn",
+              "index": 2,
+              "offset_ns": 3041040500,
+              "encoded_bytes": 962443
+            },
+            {
+              "event": "turn",
+              "index": 3,
+              "offset_ns": 4327692100,
+              "encoded_bytes": 962443
+            },
+            {
+              "event": "turn",
+              "index": 4,
+              "offset_ns": 5515141100,
+              "encoded_bytes": 962443
+            },
+            {
+              "event": "turn",
+              "index": 5,
+              "offset_ns": 6674777500,
+              "encoded_bytes": 962443
+            },
+            {
+              "event": "close",
+              "index": 5,
+              "offset_ns": 7770021900,
+              "encoded_bytes": 860260
+            }
+          ],
+          "events": [
+            [
+              "sealed",
+              516399100
+            ],
+            [
+              "rest",
+              517449000
+            ],
+            [
+              "S1 locked rest",
+              517632500
+            ],
+            [
+              "S1 turn committed",
+              1802696100
+            ],
+            [
+              "S1 turn committed",
+              2989071900
+            ],
+            [
+              "S1 turn committed",
+              4150653500
+            ],
+            [
+              "S1 turn committed",
+              5314250000
+            ],
+            [
+              "observer request verified",
+              5397761500
+            ],
+            [
+              "P1 UV verified",
+              5412093600
+            ],
+            [
+              "P1 capture issued",
+              5412260500
+            ],
+            [
+              "P1 ranges, terminal and live verdict verified",
+              6083076200
+            ],
+            [
+              "P1 locks consumed",
+              6203194800
+            ],
+            [
+              "S1 B lock consumed",
+              6623851100
+            ],
+            [
+              "permit issued",
+              6685212100
+            ],
+            [
+              "P1 delivery admitted",
+              6685471800
+            ],
+            [
+              "A verified request",
+              6691526300
+            ],
+            [
+              "1 verified A+B",
+              7098832500
+            ],
+            [
+              "1 drew secret",
+              7098868100
+            ],
+            [
+              "3 verified A+B",
+              7109469900
+            ],
+            [
+              "3 drew secret",
+              7109505800
+            ],
+            [
+              "A derived C",
+              7289684600
+            ],
+            [
+              "A locked U",
+              7289745700
+            ],
+            [
+              "B derived C",
+              7332600800
+            ],
+            [
+              "B authenticated U",
+              7332659600
+            ],
+            [
+              "B opened",
+              7347839800
+            ],
+            [
+              "retired",
+              7347943700
+            ]
+          ],
+          "opened": true
+        }
+      },
+      "elapsed_difference_ms": 6557.229000000001,
+      "release_difference_ms": 721.5843
+    },
+    {
+      "block": 0,
+      "pair": "23",
+      "arms": {
+        "P1": {
+          "pair": "23",
+          "profile": "P1",
+          "elapsed_ms": 2579.1435,
+          "release_ms": 1336.5864,
+          "base_bytes": 1252754,
+          "evidence_and_session": 391069,
+          "logical_bytes": 1643823,
+          "exchanges": [],
+          "events": [
+            [
+              "sealed",
+              508047500
+            ],
+            [
+              "rest",
+              509036200
+            ],
+            [
+              "P1 locked rest",
+              509179000
+            ],
+            [
+              "observer request verified",
+              588728500
+            ],
+            [
+              "P1 UV verified",
+              602087500
+            ],
+            [
+              "P1 capture issued",
+              602280700
+            ],
+            [
+              "P1 ranges, terminal and live verdict verified",
+              993397900
+            ],
+            [
+              "P1 locks consumed",
+              1112370900
+            ],
+            [
+              "permit issued",
+              1171499500
+            ],
+            [
+              "P1 delivery admitted",
+              1171756500
+            ],
+            [
+              "A verified request",
+              1177645100
+            ],
+            [
+              "3 verified A+B",
+              1583922100
+            ],
+            [
+              "3 drew secret",
+              1583959400
+            ],
+            [
+              "2 verified A+B",
+              1594612800
+            ],
+            [
+              "2 drew secret",
+              1594658300
+            ],
+            [
+              "A derived C",
+              1786965300
+            ],
+            [
+              "A locked U",
+              1787009000
+            ],
+            [
+              "B derived C",
+              1829122300
+            ],
+            [
+              "B authenticated U",
+              1829166300
+            ],
+            [
+              "B opened",
+              1845617000
+            ],
+            [
+              "retired",
+              1845722800
+            ]
+          ],
+          "opened": true
+        },
+        "S1": {
+          "pair": "23",
+          "profile": "S1",
+          "elapsed_ms": 11083.319,
+          "release_ms": 2527.8053,
+          "base_bytes": 1252754,
+          "evidence_and_session": 5672475,
+          "logical_bytes": 6925229,
+          "exchanges": [
+            {
+              "event": "genesis",
+              "index": 1,
+              "offset_ns": 299340100,
+              "encoded_bytes": 962443
+            },
+            {
+              "event": "turn",
+              "index": 2,
+              "offset_ns": 3205484700,
+              "encoded_bytes": 962443
+            },
+            {
+              "event": "turn",
+              "index": 3,
+              "offset_ns": 4497408000,
+              "encoded_bytes": 962443
+            },
+            {
+              "event": "turn",
+              "index": 4,
+              "offset_ns": 5694964000,
+              "encoded_bytes": 962443
+            },
+            {
+              "event": "turn",
+              "index": 5,
+              "offset_ns": 7253570100,
+              "encoded_bytes": 962443
+            },
+            {
+              "event": "close",
+              "index": 5,
+              "offset_ns": 8653350100,
+              "encoded_bytes": 860260
+            }
+          ],
+          "events": [
+            [
+              "sealed",
+              487073400
+            ],
+            [
+              "rest",
+              488014400
+            ],
+            [
+              "S1 locked rest",
+              488172600
+            ],
+            [
+              "S1 turn committed",
+              1783958100
+            ],
+            [
+              "S1 turn committed",
+              2974535600
+            ],
+            [
+              "S1 turn committed",
+              4521904700
+            ],
+            [
+              "S1 turn committed",
+              6016121600
+            ],
+            [
+              "observer request verified",
+              6100934900
+            ],
+            [
+              "P1 UV verified",
+              6113988600
+            ],
+            [
+              "P1 capture issued",
+              6114153400
+            ],
+            [
+              "P1 ranges, terminal and live verdict verified",
+              6850444000
+            ],
+            [
+              "P1 locks consumed",
+              6995873800
+            ],
+            [
+              "S1 B lock consumed",
+              7622918400
+            ],
+            [
+              "permit issued",
+              7684795100
+            ],
+            [
+              "P1 delivery admitted",
+              7685061700
+            ],
+            [
+              "A verified request",
+              7691606700
+            ],
+            [
+              "3 verified A+B",
+              8276090000
+            ],
+            [
+              "3 drew secret",
+              8276129000
+            ],
+            [
+              "2 verified A+B",
+              8285912300
+            ],
+            [
+              "2 drew secret",
+              8285937200
+            ],
+            [
+              "A derived C",
+              8460526100
+            ],
+            [
+              "A locked U",
+              8460586900
+            ],
+            [
+              "B derived C",
+              8518046500
+            ],
+            [
+              "B authenticated U",
+              8518092000
+            ],
+            [
+              "B opened",
+              8543781200
+            ],
+            [
+              "retired",
+              8543884700
+            ]
+          ],
+          "opened": true
+        }
+      },
+      "elapsed_difference_ms": 8504.1755,
+      "release_difference_ms": 1191.2189
+    },
+    {
+      "block": 1,
+      "pair": "12",
+      "arms": {
+        "S1": {
+          "pair": "12",
+          "profile": "S1",
+          "elapsed_ms": 10363.3465,
+          "release_ms": 1956.2119,
+          "base_bytes": 1252754,
+          "evidence_and_session": 5672475,
+          "logical_bytes": 6925229,
+          "exchanges": [
+            {
+              "event": "genesis",
+              "index": 1,
+              "offset_ns": 414505300,
+              "encoded_bytes": 962443
+            },
+            {
+              "event": "turn",
+              "index": 2,
+              "offset_ns": 3502494300,
+              "encoded_bytes": 962443
+            },
+            {
+              "event": "turn",
+              "index": 3,
+              "offset_ns": 4888429700,
+              "encoded_bytes": 962443
+            },
+            {
+              "event": "turn",
+              "index": 4,
+              "offset_ns": 6193911300,
+              "encoded_bytes": 962443
+            },
+            {
+              "event": "turn",
+              "index": 5,
+              "offset_ns": 7359843800,
+              "encoded_bytes": 962443
+            },
+            {
+              "event": "close",
+              "index": 5,
+              "offset_ns": 8499772500,
+              "encoded_bytes": 860260
+            }
+          ],
+          "events": [
+            [
+              "sealed",
+              492045600
+            ],
+            [
+              "rest",
+              493097300
+            ],
+            [
+              "S1 locked rest",
+              493271500
+            ],
+            [
+              "S1 turn committed",
+              1905263600
+            ],
+            [
+              "S1 turn committed",
+              3198563700
+            ],
+            [
+              "S1 turn committed",
+              4380364600
+            ],
+            [
+              "S1 turn committed",
+              5594369000
+            ],
+            [
+              "observer request verified",
+              5674021800
+            ],
+            [
+              "P1 UV verified",
+              5687032000
+            ],
+            [
+              "P1 capture issued",
+              5687205500
+            ],
+            [
+              "P1 ranges, terminal and live verdict verified",
+              6389348900
+            ],
+            [
+              "P1 locks consumed",
+              6512319500
+            ],
+            [
+              "S1 B lock consumed",
+              6882205600
+            ],
+            [
+              "permit issued",
+              6944246400
+            ],
+            [
+              "P1 delivery admitted",
+              6944499200
+            ],
+            [
+              "A verified request",
+              6950695000
+            ],
+            [
+              "2 verified A+B",
+              7291149100
+            ],
+            [
+              "2 drew secret",
+              7291182800
+            ],
+            [
+              "1 verified A+B",
+              7308289300
+            ],
+            [
+              "1 drew secret",
+              7308328600
+            ],
+            [
+              "A derived C",
+              7493702600
+            ],
+            [
+              "A locked U",
+              7493764100
+            ],
+            [
+              "B derived C",
+              7535434200
+            ],
+            [
+              "B authenticated U",
+              7535479100
+            ],
+            [
+              "B opened",
+              7550405900
+            ],
+            [
+              "retired",
+              7550519000
+            ]
+          ],
+          "opened": true
+        },
+        "P1": {
+          "pair": "12",
+          "profile": "P1",
+          "elapsed_ms": 2711.2416,
+          "release_ms": 1179.6928,
+          "base_bytes": 1252754,
+          "evidence_and_session": 391069,
+          "logical_bytes": 1643823,
+          "exchanges": [],
+          "events": [
+            [
+              "sealed",
+              568829300
+            ],
+            [
+              "rest",
+              569809000
+            ],
+            [
+              "P1 locked rest",
+              569951200
+            ],
+            [
+              "observer request verified",
+              647893900
+            ],
+            [
+              "P1 UV verified",
+              660888200
+            ],
+            [
+              "P1 capture issued",
+              661079600
+            ],
+            [
+              "P1 ranges, terminal and live verdict verified",
+              1042645000
+            ],
+            [
+              "P1 locks consumed",
+              1163931200
+            ],
+            [
+              "permit issued",
+              1224259400
+            ],
+            [
+              "P1 delivery admitted",
+              1224495300
+            ],
+            [
+              "A verified request",
+              1230157400
+            ],
+            [
+              "1 verified A+B",
+              1495879600
+            ],
+            [
+              "1 drew secret",
+              1495900100
+            ],
+            [
+              "2 verified A+B",
+              1521160900
+            ],
+            [
+              "2 drew secret",
+              1521187300
+            ],
+            [
+              "A derived C",
+              1692001300
+            ],
+            [
+              "A locked U",
+              1692046600
+            ],
+            [
+              "B derived C",
+              1734237700
+            ],
+            [
+              "B authenticated U",
+              1734288900
+            ],
+            [
+              "B opened",
+              1749505100
+            ],
+            [
+              "retired",
+              1749601900
+            ]
+          ],
+          "opened": true
+        }
+      },
+      "elapsed_difference_ms": 7652.1049,
+      "release_difference_ms": 776.5191
+    },
+    {
+      "block": 1,
+      "pair": "13",
+      "arms": {
+        "S1": {
+          "pair": "13",
+          "profile": "S1",
+          "elapsed_ms": 9263.164,
+          "release_ms": 2027.8164,
+          "base_bytes": 1252754,
+          "evidence_and_session": 5672475,
+          "logical_bytes": 6925229,
+          "exchanges": [
+            {
+              "event": "genesis",
+              "index": 1,
+              "offset_ns": 381689200,
+              "encoded_bytes": 962443
+            },
+            {
+              "event": "turn",
+              "index": 2,
+              "offset_ns": 2698134200,
+              "encoded_bytes": 962443
+            },
+            {
+              "event": "turn",
+              "index": 3,
+              "offset_ns": 3830964800,
+              "encoded_bytes": 962443
+            },
+            {
+              "event": "turn",
+              "index": 4,
+              "offset_ns": 5013637000,
+              "encoded_bytes": 962443
+            },
+            {
+              "event": "turn",
+              "index": 5,
+              "offset_ns": 6221930300,
+              "encoded_bytes": 962443
+            },
+            {
+              "event": "close",
+              "index": 5,
+              "offset_ns": 7327276100,
+              "encoded_bytes": 860260
+            }
+          ],
+          "events": [
+            [
+              "sealed",
+              487205800
+            ],
+            [
+              "rest",
+              488141300
+            ],
+            [
+              "S1 locked rest",
+              488295800
+            ],
+            [
+              "S1 turn committed",
+              1615368200
+            ],
+            [
+              "S1 turn committed",
+              2802350100
+            ],
+            [
+              "S1 turn committed",
+              4014067900
+            ],
+            [
+              "S1 turn committed",
+              5190148100
+            ],
+            [
+              "observer request verified",
+              5269406000
+            ],
+            [
+              "P1 UV verified",
+              5282110700
+            ],
+            [
+              "P1 capture issued",
+              5282305400
+            ],
+            [
+              "P1 ranges, terminal and live verdict verified",
+              5948795700
+            ],
+            [
+              "P1 locks consumed",
+              6070416900
+            ],
+            [
+              "S1 B lock consumed",
+              6474526400
+            ],
+            [
+              "permit issued",
+              6536080900
+            ],
+            [
+              "P1 delivery admitted",
+              6536341000
+            ],
+            [
+              "A verified request",
+              6542500900
+            ],
+            [
+              "1 verified A+B",
+              6963998500
+            ],
+            [
+              "1 drew secret",
+              6964040400
+            ],
+            [
+              "3 verified A+B",
+              6974185300
+            ],
+            [
+              "3 drew secret",
+              6974223900
+            ],
+            [
+              "A derived C",
+              7158821900
+            ],
+            [
+              "A locked U",
+              7158885200
+            ],
+            [
+              "B derived C",
+              7201933300
+            ],
+            [
+              "B authenticated U",
+              7201991100
+            ],
+            [
+              "B opened",
+              7217787800
+            ],
+            [
+              "retired",
+              7217903900
+            ]
+          ],
+          "opened": true
+        },
+        "P1": {
+          "pair": "13",
+          "profile": "P1",
+          "elapsed_ms": 2513.5265,
+          "release_ms": 1277.9545,
+          "base_bytes": 1252754,
+          "evidence_and_session": 391069,
+          "logical_bytes": 1643823,
+          "exchanges": [],
+          "events": [
+            [
+              "sealed",
+              521221300
+            ],
+            [
+              "rest",
+              522153500
+            ],
+            [
+              "P1 locked rest",
+              522292000
+            ],
+            [
+              "observer request verified",
+              600399600
+            ],
+            [
+              "P1 UV verified",
+              612686000
+            ],
+            [
+              "P1 capture issued",
+              612875200
+            ],
+            [
+              "P1 ranges, terminal and live verdict verified",
+              951958300
+            ],
+            [
+              "P1 locks consumed",
+              1075823900
+            ],
+            [
+              "permit issued",
+              1135691400
+            ],
+            [
+              "P1 delivery admitted",
+              1135943500
+            ],
+            [
+              "A verified request",
+              1142004500
+            ],
+            [
+              "1 verified A+B",
+              1518253000
+            ],
+            [
+              "1 drew secret",
+              1518276800
+            ],
+            [
+              "3 verified A+B",
+              1542827000
+            ],
+            [
+              "3 drew secret",
+              1542848600
+            ],
+            [
+              "A derived C",
+              1728737700
+            ],
+            [
+              "A locked U",
+              1728819200
+            ],
+            [
+              "B derived C",
+              1784556800
+            ],
+            [
+              "B authenticated U",
+              1784605000
+            ],
+            [
+              "B opened",
+              1800102000
+            ],
+            [
+              "retired",
+              1800201700
+            ]
+          ],
+          "opened": true
+        }
+      },
+      "elapsed_difference_ms": 6749.637500000001,
+      "release_difference_ms": 749.8618999999999
+    },
+    {
+      "block": 1,
+      "pair": "23",
+      "arms": {
+        "S1": {
+          "pair": "23",
+          "profile": "S1",
+          "elapsed_ms": 9667.219,
+          "release_ms": 2069.2566,
+          "base_bytes": 1252754,
+          "evidence_and_session": 5672475,
+          "logical_bytes": 6925229,
+          "exchanges": [
+            {
+              "event": "genesis",
+              "index": 1,
+              "offset_ns": 278921200,
+              "encoded_bytes": 962443
+            },
+            {
+              "event": "turn",
+              "index": 2,
+              "offset_ns": 2972213100,
+              "encoded_bytes": 962443
+            },
+            {
+              "event": "turn",
+              "index": 3,
+              "offset_ns": 4097234000,
+              "encoded_bytes": 962443
+            },
+            {
+              "event": "turn",
+              "index": 4,
+              "offset_ns": 5331698900,
+              "encoded_bytes": 962443
+            },
+            {
+              "event": "turn",
+              "index": 5,
+              "offset_ns": 6581400100,
+              "encoded_bytes": 962443
+            },
+            {
+              "event": "close",
+              "index": 5,
+              "offset_ns": 7694209100,
+              "encoded_bytes": 860260
+            }
+          ],
+          "events": [
+            [
+              "sealed",
+              510365700
+            ],
+            [
+              "rest",
+              511366800
+            ],
+            [
+              "S1 locked rest",
+              511536600
+            ],
+            [
+              "S1 turn committed",
+              1645080700
+            ],
+            [
+              "S1 turn committed",
+              2878997100
+            ],
+            [
+              "S1 turn committed",
+              4133908300
+            ],
+            [
+              "S1 turn committed",
+              5311735700
+            ],
+            [
+              "observer request verified",
+              5394436500
+            ],
+            [
+              "P1 UV verified",
+              5407997100
+            ],
+            [
+              "P1 capture issued",
+              5408198600
+            ],
+            [
+              "P1 ranges, terminal and live verdict verified",
+              6110568500
+            ],
+            [
+              "P1 locks consumed",
+              6234525200
+            ],
+            [
+              "S1 B lock consumed",
+              6698285500
+            ],
+            [
+              "permit issued",
+              6760227000
+            ],
+            [
+              "P1 delivery admitted",
+              6760486800
+            ],
+            [
+              "A verified request",
+              6766452000
+            ],
+            [
+              "2 verified A+B",
+              7138454500
+            ],
+            [
+              "2 drew secret",
+              7138494200
+            ],
+            [
+              "3 verified A+B",
+              7158880300
+            ],
+            [
+              "3 drew secret",
+              7158917400
+            ],
+            [
+              "A derived C",
+              7323821400
+            ],
+            [
+              "A locked U",
+              7323892000
+            ],
+            [
+              "B derived C",
+              7365781600
+            ],
+            [
+              "B authenticated U",
+              7365832600
+            ],
+            [
+              "B opened",
+              7380844700
+            ],
+            [
+              "retired",
+              7380946300
+            ]
+          ],
+          "opened": true
+        },
+        "P1": {
+          "pair": "23",
+          "profile": "P1",
+          "elapsed_ms": 2976.2343,
+          "release_ms": 1255.0725,
+          "base_bytes": 1252754,
+          "evidence_and_session": 391069,
+          "logical_bytes": 1643823,
+          "exchanges": [],
+          "events": [
+            [
+              "sealed",
+              563289100
+            ],
+            [
+              "rest",
+              564260600
+            ],
+            [
+              "P1 locked rest",
+              564402900
+            ],
+            [
+              "observer request verified",
+              644602300
+            ],
+            [
+              "P1 UV verified",
+              657389300
+            ],
+            [
+              "P1 capture issued",
+              657557300
+            ],
+            [
+              "P1 ranges, terminal and live verdict verified",
+              996811100
+            ],
+            [
+              "P1 locks consumed",
+              1134253600
+            ],
+            [
+              "permit issued",
+              1196829000
+            ],
+            [
+              "P1 delivery admitted",
+              1197085900
+            ],
+            [
+              "A verified request",
+              1203386100
+            ],
+            [
+              "2 verified A+B",
+              1564987200
+            ],
+            [
+              "2 drew secret",
+              1565010700
+            ],
+            [
+              "3 verified A+B",
+              1590288800
+            ],
+            [
+              "3 drew secret",
+              1590315800
+            ],
+            [
+              "A derived C",
+              1760933100
+            ],
+            [
+              "A locked U",
+              1761002600
+            ],
+            [
+              "B derived C",
+              1803986300
+            ],
+            [
+              "B authenticated U",
+              1804046100
+            ],
+            [
+              "B opened",
+              1819320600
+            ],
+            [
+              "retired",
+              1819428800
+            ]
+          ],
+          "opened": true
+        }
+      },
+      "elapsed_difference_ms": 6690.984699999999,
+      "release_difference_ms": 814.1841000000002
+    }
+  ],
+  "median_elapsed_ms": 6720.3111,
+  "median_release_ms": 763.1904999999999
+}

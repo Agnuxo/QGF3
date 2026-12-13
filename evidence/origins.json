@@ -1,0 +1,16 @@
+{
+  "control": "1d4e4d0061ab5dd15f9691211abc556937ad7ee7",
+  "observer": "4be65d37f85fe0048c6499e833ff451889f54492",
+  "presence": "da0b33255b53adb10cb3c6f05cb7b73420ebe374",
+  "pilot_plan": "05ce4f8c02b3b6e756d4372bf4d0800b35856712",
+  "archives": {
+    "Quantum-Ghost-Live-QGF3.zip": "f9e1be51130c4a854a9889769dfebef51649b1d560b4ec81ef93cc319945902f",
+    "Quantum-Ghost-QGF3-P1.zip": "b6d7afe3e0d7ba120a406bac7590e945b031e7660c4e4b0dc07207d953b943c9"
+  },
+  "common_files": 497,
+  "changed_paths": [
+    "SHA256SUMS.txt"
+  ],
+  "author": "Francisco Angulo de Lafuente",
+  "orcid": "https://orcid.org/0009-0001-1634-7063"
+}

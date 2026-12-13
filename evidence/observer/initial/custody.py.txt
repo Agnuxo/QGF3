@@ -1,0 +1,159 @@
+"""Paired adversary controls against disposable actors.
+Francisco Angulo de Lafuente · https://orcid.org/0009-0001-1634-7063 · MIT
+"""
+
+from contextlib import ExitStack
+from pathlib import Path
+import tempfile, sys, json, threading, sqlite3
+from cryptography.hazmat.primitives.asymmetric import mldsa
+from user_gate import Simulator, UserGate, websafe_decode
+from enrolled import Operation, Lab, sign_request
+from parties import need, Identity, Party, Session
+from policy import Journal
+from controls import refused
+
+
+def clone_observer(original):
+    k = mldsa.MLDSA65PrivateKey.from_seed_bytes(
+        original.primary.private_bytes_raw()[:32]
+    )
+    return Identity(k, (original.public[1952:], bytes(bytearray(original.second))))
+
+
+class VerifiedPolicy:
+    """The fixed policy authority needs an independent assertion for this exact permit."""
+
+    def __init__(self, key, gate, ask):
+        self.public = key.public
+        self._key = key
+        self.gate = gate
+        self.ask = ask
+        self.issued = 0
+
+    def _sign(self, statement):
+        need(statement.startswith(b"QGF3/allow") and len(statement) == 114)
+        options = self.gate.begin(statement)
+        response = self.ask(options)
+        need(self.gate.finish(statement, response))
+        self.issued += 1
+        return self._key._sign(statement)
+
+
+def virtual(lab, stack):
+    device = Simulator()
+    stack.callback(device.close)
+    gate = UserGate("approval.test", "https://approval.test")
+    gate.enroll_end(device.ask("create", gate.enroll_begin()))
+
+    def query(options):
+        response = device.ask("noUV" if deny else "get", options)
+        flags = websafe_decode(response["response"]["authenticatorData"])[32]
+        need(flags & 1 and bool(flags & 4) == (not deny))
+        return response
+
+    host = lab.operator = VerifiedPolicy(lab.operator, gate, query)
+    forged = clone_observer(lab.observer)
+    results = []
+    for pair in ("12", "13", "23"):
+        for deny in (True, False):
+            with ExitStack() as st:
+                op = Operation(lab, st)
+                data = bytes(range(100))
+                op.prepare(pair, data=data)
+                proposal = op.propose()
+                signed = sign_request(forged, proposal, op.expected)
+                before = host.issued
+                if deny:
+                    refused(op.authorize, signed)
+                    need(
+                        host.issued == before and op.phase == "dead" and not op.approved
+                    )
+                else:
+                    op.authorize(signed)
+                    op.deliver()
+                    need(host.issued == before + 1 and op.result == data)
+                results.append(
+                    dict(
+                        pair=pair,
+                        cloned_observer=True,
+                        virtual_uv=not deny,
+                        permits=host.issued - before,
+                        opened=hasattr(op, "result"),
+                    )
+                )
+    return results
+
+
+def fork(a):
+    # A fixture-level copy at rest. No serialization or copying from external processes.
+    clone = Party.__new__(Party)
+    clone.__dict__.update(vars(a))
+    clone._lock = threading.Lock()
+    clone.returns = {}
+    clone.secret = {k: bytearray(v) for k, v in a.secret.items()}
+    clone.links = {}
+    for role, link in a.links.items():
+        cp = Session.__new__(Session)
+        cp.__dict__.update(vars(link))
+        cp._lock = threading.Lock()
+        cp._keys = link._keys.copy()
+        clone.links[role] = cp
+    return clone
+
+
+def branches(lab, tmp):
+    results = []
+    for pair in ("12", "13", "23"):
+        with ExitStack() as st:
+            op = Operation(lab, st)
+            op.prepare(pair, data=b"disposable")
+            a = op.roles["A"]
+            other = fork(a)
+            st.callback(other.abort)
+            statement = op.propose()
+            signed = sign_request(lab.observer, statement, op.expected)
+            twin = other.arm(op.proof, op.acks)
+            need(other.ctx == a.ctx and other.digest == a.digest and twin != op.z)
+
+            def unexpected(*args):
+                raise AssertionError("A fork requested approval")
+
+            refused(other.sender, signed, unexpected)
+            # Copy the local ledger before spending. A normal reopen must fail.
+            path = tmp / ("copy" + pair + ".sqlite")
+            db = lab.db["A"]
+            dest = sqlite3.connect(path)
+            db.db.backup(dest)
+            dest.close()
+            copied = Journal(path, db.issuer, db.policy, db.observer)
+            st.callback(copied.close)
+            refused(copied.spend, op.e.domain)
+            lease = db.active
+            op.authorize(signed)
+            op.deliver()
+            need(op.result == b"disposable")
+            refused(db.spend, op.e.domain)
+            # Deliberately violate custody by also cloning the live lease.
+            copied.active = lease
+            copied.spend(op.e.domain)
+            results.append(
+                dict(
+                    pair=pair,
+                    same_prior=True,
+                    fork_rejected=True,
+                    original_opened=True,
+                    duplicate_spend_rejected=True,
+                    reopened_lease_rejected=True,
+                    rolled_back_ledger_accepted=True,
+                )
+            )
+    return results
+
+
+if __name__ == "__main__":
+    with tempfile.TemporaryDirectory() as tmp, ExitStack() as st:
+        lab = Lab(Path(tmp), st)
+        result = dict(forks=branches(lab, Path(tmp)), policy=virtual(lab, st))
+    with Path(sys.argv[1]).open("x") as f:
+        json.dump(result, f, indent=2)
+    print("PASS 3 fork pairs and 6 virtual policy paths")

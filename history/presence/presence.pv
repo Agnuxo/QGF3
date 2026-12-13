@@ -1,0 +1,59 @@
+(* Francisco Angulo de Lafuente · https://orcid.org/0009-0001-1634-7063 · MIT
+   One registered target. The observer credential and its UV capability are public.
+   Each external signature represents one honest dual-signature verification.
+   Independent external roots and an honest serial policy are premises.
+   Geometric and human judgements remain opaque events. *)
+free net:channel.
+type sk.
+type pk.
+fun pub(sk):pk.
+fun sign(bitstring,sk):bitstring.
+reduc forall x:bitstring,k:sk; verify(sign(x,k),pub(k))=x.
+fun box(bitstring,bitstring,bitstring):bitstring.
+reduc forall x:bitstring,k:bitstring,z:bitstring; unbox(box(x,k,z),k,z)=x.
+fun combine(bitstring,bitstring):bitstring.
+fun derive(bitstring,bitstring,bitstring):bitstring.
+free ask,uv,area,device,seen:bitstring.
+free object:bitstring [private].
+event site(bitstring).
+event terminal(bitstring).
+event supervisor(bitstring).
+event permit(bitstring).
+event materialized(bitstring).
+event success().
+query z:bitstring; inj-event(materialized(z)) ==> inj-event(site(z)).
+query z:bitstring; inj-event(materialized(z)) ==> inj-event(terminal(z)).
+query z:bitstring; inj-event(materialized(z)) ==> inj-event(supervisor(z)).
+query z:bitstring; inj-event(materialized(z)) ==> inj-event(permit(z)).
+query attacker(object).
+query event(success()).
+
+process
+ new o:sk; new auth:sk; new radio:sk; new unit:sk; new person:sk;
+ new z:bitstring; new ad:bitstring;
+ new k:bitstring;new l:bitstring;new u:bitstring;new v:bitstring;
+ let a=box(u,k,ad) in
+ let b=box(v,l,ad) in
+ let env=box(object,combine(u,v),ad) in
+ out(net,(o,auth,z,ad,a,b,env,pub(radio),pub(unit),pub(person)));
+ (
+  (event site(z); out(net,sign((area,z),radio)))
+  | (event terminal(z); out(net,sign((device,z),unit)))
+  | (event supervisor(z); out(net,sign((seen,z),person)))
+  | (in(net,(s:bitstring,t:bitstring,r:bitstring,d:bitstring,i:bitstring));
+     if verify(s,pub(o))=(ask,z) then
+     if verify(t,pub(auth))=(uv,z) then
+     if verify(r,pub(radio))=(area,z) then
+     if verify(d,pub(unit))=(device,z) then
+     if verify(i,pub(person))=(seen,z) then
+     let left=unbox(a,k,ad) in
+     let right=unbox(b,l,ad) in
+     event permit(z);
+     new w1:bitstring; new w2:bitstring;
+     let c=derive(z,w1,w2) in
+     event materialized(z);
+     let wrapped=box(left,c,z) in
+     let restored=unbox(wrapped,c,z) in
+     let p=unbox(env,combine(restored,right),ad) in
+     if p=object then event success())
+ )

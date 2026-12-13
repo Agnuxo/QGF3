@@ -1,0 +1,2758 @@
+{
+  "profile": "QGF3-P1/v2/MODEL",
+  "physical": false,
+  "platform": {
+    "platform": "win32",
+    "enrolled_actual_user": false,
+    "created_device_key": false,
+    "physical_custody_verified": false,
+    "platform_uv_available": false,
+    "webauthn_api": 2,
+    "platform_provider_opened": false,
+    "tpm_version_code": null
+  },
+  "engine": "159.0.4402.55",
+  "evidence_denials": [
+    "field verifier rejects model",
+    "lab evidence under field pins",
+    "new nonce",
+    "new request",
+    "clock rollback",
+    "exact expiry",
+    "new site",
+    "new subject",
+    "new terminal",
+    "synthetic negative witness",
+    "new inspector",
+    "new observer",
+    "repeated key",
+    "late signed capture",
+    "early signed capture",
+    "impossible ranges",
+    "inspector flag flip",
+    "changed inspector SLH",
+    "missing radio 0",
+    "radio substitution 0",
+    "time alteration 0",
+    "SLH alteration 0",
+    "ML alteration 0",
+    "missing radio 1",
+    "radio substitution 1",
+    "time alteration 1",
+    "SLH alteration 1",
+    "ML alteration 1",
+    "missing radio 2",
+    "radio substitution 2",
+    "time alteration 2",
+    "SLH alteration 2",
+    "ML alteration 2",
+    "missing radio 3",
+    "radio substitution 3",
+    "time alteration 3",
+    "SLH alteration 3",
+    "ML alteration 3",
+    "missing radio 4",
+    "radio substitution 4",
+    "time alteration 4",
+    "SLH alteration 4",
+    "ML alteration 4",
+    "missing radio 5",
+    "radio substitution 5",
+    "time alteration 5",
+    "SLH alteration 5",
+    "ML alteration 5",
+    "missing radio 6",
+    "radio substitution 6",
+    "time alteration 6",
+    "SLH alteration 6",
+    "ML alteration 6",
+    "missing radio 7",
+    "radio substitution 7",
+    "time alteration 7",
+    "SLH alteration 7",
+    "ML alteration 7"
+  ],
+  "custody": [
+    {
+      "locks": 0,
+      "pair": "12",
+      "opened": false
+    },
+    {
+      "locks": 0,
+      "pair": "13",
+      "opened": false
+    },
+    {
+      "locks": 0,
+      "pair": "23",
+      "opened": false
+    },
+    {
+      "locks": 1,
+      "pair": "12",
+      "opened": false
+    },
+    {
+      "locks": 1,
+      "pair": "13",
+      "opened": false
+    },
+    {
+      "locks": 1,
+      "pair": "23",
+      "opened": false
+    },
+    {
+      "locks": 2,
+      "pair": "12",
+      "opened": false
+    },
+    {
+      "locks": 2,
+      "pair": "13",
+      "opened": false
+    },
+    {
+      "locks": 2,
+      "pair": "23",
+      "opened": false
+    },
+    {
+      "locks": 3,
+      "pair": "12",
+      "opened": true
+    },
+    {
+      "locks": 3,
+      "pair": "13",
+      "opened": true
+    },
+    {
+      "locks": 3,
+      "pair": "23",
+      "opened": true
+    }
+  ],
+  "trials": [
+    {
+      "pair": "12",
+      "case": "offset",
+      "opened": true,
+      "elapsed_ms": 3769.6637,
+      "signed_evidence_bytes": 391069,
+      "events": [
+        [
+          "sealed",
+          510019100
+        ],
+        [
+          "rest",
+          511713100
+        ],
+        [
+          "P1 locked rest",
+          511969600
+        ],
+        [
+          "observer request verified",
+          605422800
+        ],
+        [
+          "P1 UV verified",
+          617662400
+        ],
+        [
+          "P1 capture issued",
+          617828300
+        ],
+        [
+          "P1 ranges, terminal and live verdict verified",
+          1001096200
+        ],
+        [
+          "P1 locks consumed",
+          1121339200
+        ],
+        [
+          "permit issued",
+          1182858000
+        ],
+        [
+          "P1 delivery admitted",
+          1183244200
+        ],
+        [
+          "A verified request",
+          1189095600
+        ],
+        [
+          "1 verified A+B",
+          1727802000
+        ],
+        [
+          "1 drew secret",
+          1727837300
+        ],
+        [
+          "2 verified A+B",
+          1738335900
+        ],
+        [
+          "2 drew secret",
+          1738364000
+        ],
+        [
+          "A derived C",
+          1929831300
+        ],
+        [
+          "A locked U",
+          1929904500
+        ],
+        [
+          "B derived C",
+          1973663800
+        ],
+        [
+          "B authenticated U",
+          1973722800
+        ],
+        [
+          "B opened",
+          1989482800
+        ],
+        [
+          "retired",
+          1989588800
+        ]
+      ],
+      "uv_calls": 1,
+      "permits": 1,
+      "base_unicast": 1252754
+    },
+    {
+      "pair": "12",
+      "case": "remote copy",
+      "opened": false,
+      "elapsed_ms": 2896.7513,
+      "signed_evidence_bytes": 0,
+      "events": [
+        [
+          "sealed",
+          590023500
+        ],
+        [
+          "rest",
+          590998000
+        ],
+        [
+          "P1 locked rest",
+          591141200
+        ],
+        [
+          "observer request verified",
+          689804400
+        ],
+        [
+          "P1 UV verified",
+          702549500
+        ],
+        [
+          "P1 capture issued",
+          702726300
+        ],
+        [
+          "retired",
+          1128973500
+        ]
+      ],
+      "uv_calls": 1,
+      "permits": 0,
+      "base_unicast": 0
+    },
+    {
+      "pair": "12",
+      "case": "local copy",
+      "opened": false,
+      "elapsed_ms": 3319.5568,
+      "signed_evidence_bytes": 0,
+      "events": [
+        [
+          "sealed",
+          554875500
+        ],
+        [
+          "rest",
+          556788400
+        ],
+        [
+          "P1 locked rest",
+          557075400
+        ],
+        [
+          "observer request verified",
+          636611100
+        ],
+        [
+          "P1 UV verified",
+          648624600
+        ],
+        [
+          "P1 capture issued",
+          648796600
+        ],
+        [
+          "retired",
+          1042426700
+        ]
+      ],
+      "uv_calls": 1,
+      "permits": 0,
+      "base_unicast": 0
+    },
+    {
+      "pair": "12",
+      "case": "fooled inspector",
+      "opened": true,
+      "elapsed_ms": 5829.6577,
+      "signed_evidence_bytes": 391069,
+      "events": [
+        [
+          "sealed",
+          523396100
+        ],
+        [
+          "rest",
+          524367400
+        ],
+        [
+          "P1 locked rest",
+          524513500
+        ],
+        [
+          "observer request verified",
+          601196900
+        ],
+        [
+          "P1 UV verified",
+          613459100
+        ],
+        [
+          "P1 capture issued",
+          613634800
+        ],
+        [
+          "P1 ranges, terminal and live verdict verified",
+          1005580200
+        ],
+        [
+          "P1 locks consumed",
+          1126849200
+        ],
+        [
+          "permit issued",
+          1189031800
+        ],
+        [
+          "P1 delivery admitted",
+          1189413400
+        ],
+        [
+          "A verified request",
+          1195428000
+        ],
+        [
+          "2 verified A+B",
+          1647475900
+        ],
+        [
+          "2 drew secret",
+          1647521800
+        ],
+        [
+          "1 verified A+B",
+          1658587900
+        ],
+        [
+          "1 drew secret",
+          1658625100
+        ],
+        [
+          "A derived C",
+          1859718600
+        ],
+        [
+          "A locked U",
+          1859790400
+        ],
+        [
+          "B derived C",
+          1902893100
+        ],
+        [
+          "B authenticated U",
+          1902944700
+        ],
+        [
+          "B opened",
+          1918648800
+        ],
+        [
+          "retired",
+          1918763700
+        ]
+      ],
+      "uv_calls": 1,
+      "permits": 1,
+      "base_unicast": 1252754
+    },
+    {
+      "pair": "12",
+      "case": "no radio",
+      "opened": false,
+      "elapsed_ms": 2494.5737,
+      "signed_evidence_bytes": 0,
+      "events": [
+        [
+          "sealed",
+          599831200
+        ],
+        [
+          "rest",
+          600815800
+        ],
+        [
+          "P1 locked rest",
+          600961300
+        ],
+        [
+          "observer request verified",
+          697017100
+        ],
+        [
+          "P1 UV verified",
+          709153600
+        ],
+        [
+          "P1 capture issued",
+          709326800
+        ],
+        [
+          "retired",
+          709389700
+        ]
+      ],
+      "uv_calls": 1,
+      "permits": 0,
+      "base_unicast": 0
+    },
+    {
+      "pair": "12",
+      "case": "no UV",
+      "opened": false,
+      "elapsed_ms": 2540.305,
+      "signed_evidence_bytes": 0,
+      "events": [
+        [
+          "sealed",
+          520609900
+        ],
+        [
+          "rest",
+          521566100
+        ],
+        [
+          "P1 locked rest",
+          521709400
+        ],
+        [
+          "observer request verified",
+          601691900
+        ],
+        [
+          "retired",
+          613293600
+        ]
+      ],
+      "uv_calls": 1,
+      "permits": 0,
+      "base_unicast": 0
+    },
+    {
+      "pair": "12",
+      "case": "no request",
+      "opened": false,
+      "elapsed_ms": 2341.2574,
+      "signed_evidence_bytes": 0,
+      "events": [
+        [
+          "sealed",
+          507846800
+        ],
+        [
+          "rest",
+          508806100
+        ],
+        [
+          "P1 locked rest",
+          508950600
+        ],
+        [
+          "retired",
+          508996800
+        ]
+      ],
+      "uv_calls": 0,
+      "permits": 0,
+      "base_unicast": 0
+    },
+    {
+      "pair": "12",
+      "case": "missing anchor",
+      "opened": false,
+      "elapsed_ms": 3102.3811,
+      "signed_evidence_bytes": 0,
+      "events": [
+        [
+          "sealed",
+          513921000
+        ],
+        [
+          "rest",
+          514865200
+        ],
+        [
+          "P1 locked rest",
+          515007600
+        ],
+        [
+          "observer request verified",
+          594147200
+        ],
+        [
+          "P1 UV verified",
+          606130200
+        ],
+        [
+          "P1 capture issued",
+          606301100
+        ],
+        [
+          "retired",
+          907545800
+        ]
+      ],
+      "uv_calls": 1,
+      "permits": 0,
+      "base_unicast": 0
+    },
+    {
+      "pair": "13",
+      "case": "offset",
+      "opened": true,
+      "elapsed_ms": 3700.0186,
+      "signed_evidence_bytes": 391069,
+      "events": [
+        [
+          "sealed",
+          501265600
+        ],
+        [
+          "rest",
+          502182500
+        ],
+        [
+          "P1 locked rest",
+          502311500
+        ],
+        [
+          "observer request verified",
+          579104000
+        ],
+        [
+          "P1 UV verified",
+          590986100
+        ],
+        [
+          "P1 capture issued",
+          591160300
+        ],
+        [
+          "P1 ranges, terminal and live verdict verified",
+          939622900
+        ],
+        [
+          "P1 locks consumed",
+          1065756200
+        ],
+        [
+          "permit issued",
+          1128755900
+        ],
+        [
+          "P1 delivery admitted",
+          1129153000
+        ],
+        [
+          "A verified request",
+          1134892500
+        ],
+        [
+          "1 verified A+B",
+          1711839100
+        ],
+        [
+          "1 drew secret",
+          1711864000
+        ],
+        [
+          "3 verified A+B",
+          1742783200
+        ],
+        [
+          "3 drew secret",
+          1742816100
+        ],
+        [
+          "A derived C",
+          1918237100
+        ],
+        [
+          "A locked U",
+          1918295600
+        ],
+        [
+          "B derived C",
+          1961963300
+        ],
+        [
+          "B authenticated U",
+          1962010900
+        ],
+        [
+          "B opened",
+          1977882500
+        ],
+        [
+          "retired",
+          1977989600
+        ]
+      ],
+      "uv_calls": 1,
+      "permits": 1,
+      "base_unicast": 1252754
+    },
+    {
+      "pair": "13",
+      "case": "remote copy",
+      "opened": false,
+      "elapsed_ms": 2958.9933,
+      "signed_evidence_bytes": 0,
+      "events": [
+        [
+          "sealed",
+          497371100
+        ],
+        [
+          "rest",
+          498291700
+        ],
+        [
+          "P1 locked rest",
+          498431500
+        ],
+        [
+          "observer request verified",
+          576988600
+        ],
+        [
+          "P1 UV verified",
+          589540400
+        ],
+        [
+          "P1 capture issued",
+          589705800
+        ],
+        [
+          "retired",
+          968278500
+        ]
+      ],
+      "uv_calls": 1,
+      "permits": 0,
+      "base_unicast": 0
+    },
+    {
+      "pair": "13",
+      "case": "local copy",
+      "opened": false,
+      "elapsed_ms": 2631.6904,
+      "signed_evidence_bytes": 0,
+      "events": [
+        [
+          "sealed",
+          511722400
+        ],
+        [
+          "rest",
+          512631300
+        ],
+        [
+          "P1 locked rest",
+          512778700
+        ],
+        [
+          "observer request verified",
+          588274000
+        ],
+        [
+          "P1 UV verified",
+          599565500
+        ],
+        [
+          "P1 capture issued",
+          599735000
+        ],
+        [
+          "retired",
+          965043500
+        ]
+      ],
+      "uv_calls": 1,
+      "permits": 0,
+      "base_unicast": 0
+    },
+    {
+      "pair": "13",
+      "case": "fooled inspector",
+      "opened": true,
+      "elapsed_ms": 4760.1236,
+      "signed_evidence_bytes": 391069,
+      "events": [
+        [
+          "sealed",
+          550583600
+        ],
+        [
+          "rest",
+          551524800
+        ],
+        [
+          "P1 locked rest",
+          551665300
+        ],
+        [
+          "observer request verified",
+          629201300
+        ],
+        [
+          "P1 UV verified",
+          639900400
+        ],
+        [
+          "P1 capture issued",
+          640069000
+        ],
+        [
+          "P1 ranges, terminal and live verdict verified",
+          998107700
+        ],
+        [
+          "P1 locks consumed",
+          1112912900
+        ],
+        [
+          "permit issued",
+          1171369000
+        ],
+        [
+          "P1 delivery admitted",
+          1171707900
+        ],
+        [
+          "A verified request",
+          1177550400
+        ],
+        [
+          "1 verified A+B",
+          1964475800
+        ],
+        [
+          "1 drew secret",
+          1964506300
+        ],
+        [
+          "3 verified A+B",
+          1993781400
+        ],
+        [
+          "3 drew secret",
+          1993809800
+        ],
+        [
+          "A derived C",
+          2172613800
+        ],
+        [
+          "A locked U",
+          2172676400
+        ],
+        [
+          "B derived C",
+          2216015500
+        ],
+        [
+          "B authenticated U",
+          2216076100
+        ],
+        [
+          "B opened",
+          2231667100
+        ],
+        [
+          "retired",
+          2231770900
+        ]
+      ],
+      "uv_calls": 1,
+      "permits": 1,
+      "base_unicast": 1252754
+    },
+    {
+      "pair": "13",
+      "case": "no radio",
+      "opened": false,
+      "elapsed_ms": 3309.1847,
+      "signed_evidence_bytes": 0,
+      "events": [
+        [
+          "sealed",
+          646967100
+        ],
+        [
+          "rest",
+          647921400
+        ],
+        [
+          "P1 locked rest",
+          648064200
+        ],
+        [
+          "observer request verified",
+          769788600
+        ],
+        [
+          "P1 UV verified",
+          788973200
+        ],
+        [
+          "P1 capture issued",
+          789227600
+        ],
+        [
+          "retired",
+          789299600
+        ]
+      ],
+      "uv_calls": 1,
+      "permits": 0,
+      "base_unicast": 0
+    },
+    {
+      "pair": "13",
+      "case": "no UV",
+      "opened": false,
+      "elapsed_ms": 2511.4845,
+      "signed_evidence_bytes": 0,
+      "events": [
+        [
+          "sealed",
+          571460600
+        ],
+        [
+          "rest",
+          572507600
+        ],
+        [
+          "P1 locked rest",
+          572651900
+        ],
+        [
+          "observer request verified",
+          657665900
+        ],
+        [
+          "retired",
+          671581000
+        ]
+      ],
+      "uv_calls": 1,
+      "permits": 0,
+      "base_unicast": 0
+    },
+    {
+      "pair": "13",
+      "case": "no request",
+      "opened": false,
+      "elapsed_ms": 2804.1893,
+      "signed_evidence_bytes": 0,
+      "events": [
+        [
+          "sealed",
+          741668100
+        ],
+        [
+          "rest",
+          743251300
+        ],
+        [
+          "P1 locked rest",
+          743501300
+        ],
+        [
+          "retired",
+          743590700
+        ]
+      ],
+      "uv_calls": 0,
+      "permits": 0,
+      "base_unicast": 0
+    },
+    {
+      "pair": "13",
+      "case": "missing anchor",
+      "opened": false,
+      "elapsed_ms": 3494.2545,
+      "signed_evidence_bytes": 0,
+      "events": [
+        [
+          "sealed",
+          587640000
+        ],
+        [
+          "rest",
+          589716900
+        ],
+        [
+          "P1 locked rest",
+          589980400
+        ],
+        [
+          "observer request verified",
+          693974500
+        ],
+        [
+          "P1 UV verified",
+          705932600
+        ],
+        [
+          "P1 capture issued",
+          706100900
+        ],
+        [
+          "retired",
+          1052556800
+        ]
+      ],
+      "uv_calls": 1,
+      "permits": 0,
+      "base_unicast": 0
+    },
+    {
+      "pair": "23",
+      "case": "offset",
+      "opened": true,
+      "elapsed_ms": 5175.0327,
+      "signed_evidence_bytes": 391069,
+      "events": [
+        [
+          "sealed",
+          571623100
+        ],
+        [
+          "rest",
+          572593700
+        ],
+        [
+          "P1 locked rest",
+          572737500
+        ],
+        [
+          "observer request verified",
+          665601300
+        ],
+        [
+          "P1 UV verified",
+          683867700
+        ],
+        [
+          "P1 capture issued",
+          684159800
+        ],
+        [
+          "P1 ranges, terminal and live verdict verified",
+          1112723000
+        ],
+        [
+          "P1 locks consumed",
+          1248155000
+        ],
+        [
+          "permit issued",
+          1311546400
+        ],
+        [
+          "P1 delivery admitted",
+          1311934600
+        ],
+        [
+          "A verified request",
+          1317883900
+        ],
+        [
+          "2 verified A+B",
+          1918857500
+        ],
+        [
+          "2 drew secret",
+          1918902500
+        ],
+        [
+          "3 verified A+B",
+          1944038500
+        ],
+        [
+          "3 drew secret",
+          1944085400
+        ],
+        [
+          "A derived C",
+          2119600700
+        ],
+        [
+          "A locked U",
+          2119668100
+        ],
+        [
+          "B derived C",
+          2162648700
+        ],
+        [
+          "B authenticated U",
+          2162708500
+        ],
+        [
+          "B opened",
+          2189447500
+        ],
+        [
+          "retired",
+          2189557000
+        ]
+      ],
+      "uv_calls": 1,
+      "permits": 1,
+      "base_unicast": 1252754
+    },
+    {
+      "pair": "23",
+      "case": "remote copy",
+      "opened": false,
+      "elapsed_ms": 3090.6246,
+      "signed_evidence_bytes": 0,
+      "events": [
+        [
+          "sealed",
+          507311600
+        ],
+        [
+          "rest",
+          508265400
+        ],
+        [
+          "P1 locked rest",
+          508405500
+        ],
+        [
+          "observer request verified",
+          592490800
+        ],
+        [
+          "P1 UV verified",
+          604892700
+        ],
+        [
+          "P1 capture issued",
+          605071700
+        ],
+        [
+          "retired",
+          1055385300
+        ]
+      ],
+      "uv_calls": 1,
+      "permits": 0,
+      "base_unicast": 0
+    },
+    {
+      "pair": "23",
+      "case": "local copy",
+      "opened": false,
+      "elapsed_ms": 3379.1061,
+      "signed_evidence_bytes": 0,
+      "events": [
+        [
+          "sealed",
+          607223900
+        ],
+        [
+          "rest",
+          608186800
+        ],
+        [
+          "P1 locked rest",
+          608332500
+        ],
+        [
+          "observer request verified",
+          697623800
+        ],
+        [
+          "P1 UV verified",
+          710191800
+        ],
+        [
+          "P1 capture issued",
+          710381800
+        ],
+        [
+          "retired",
+          1184380900
+        ]
+      ],
+      "uv_calls": 1,
+      "permits": 0,
+      "base_unicast": 0
+    },
+    {
+      "pair": "23",
+      "case": "fooled inspector",
+      "opened": true,
+      "elapsed_ms": 4603.1711,
+      "signed_evidence_bytes": 391069,
+      "events": [
+        [
+          "sealed",
+          585379300
+        ],
+        [
+          "rest",
+          586323300
+        ],
+        [
+          "P1 locked rest",
+          586466200
+        ],
+        [
+          "observer request verified",
+          728457300
+        ],
+        [
+          "P1 UV verified",
+          740269900
+        ],
+        [
+          "P1 capture issued",
+          740476400
+        ],
+        [
+          "P1 ranges, terminal and live verdict verified",
+          1122671200
+        ],
+        [
+          "P1 locks consumed",
+          1265498700
+        ],
+        [
+          "permit issued",
+          1327193100
+        ],
+        [
+          "P1 delivery admitted",
+          1327573200
+        ],
+        [
+          "A verified request",
+          1333568500
+        ],
+        [
+          "2 verified A+B",
+          1885503700
+        ],
+        [
+          "2 drew secret",
+          1885553400
+        ],
+        [
+          "3 verified A+B",
+          1898133900
+        ],
+        [
+          "3 drew secret",
+          1898181900
+        ],
+        [
+          "A derived C",
+          2131398000
+        ],
+        [
+          "A locked U",
+          2131492900
+        ],
+        [
+          "B derived C",
+          2192640200
+        ],
+        [
+          "B authenticated U",
+          2192692000
+        ],
+        [
+          "B opened",
+          2220747300
+        ],
+        [
+          "retired",
+          2220852700
+        ]
+      ],
+      "uv_calls": 1,
+      "permits": 1,
+      "base_unicast": 1252754
+    },
+    {
+      "pair": "23",
+      "case": "no radio",
+      "opened": false,
+      "elapsed_ms": 3201.5245,
+      "signed_evidence_bytes": 0,
+      "events": [
+        [
+          "sealed",
+          548960000
+        ],
+        [
+          "rest",
+          549916200
+        ],
+        [
+          "P1 locked rest",
+          550058700
+        ],
+        [
+          "observer request verified",
+          642134200
+        ],
+        [
+          "P1 UV verified",
+          654265800
+        ],
+        [
+          "P1 capture issued",
+          654434100
+        ],
+        [
+          "retired",
+          654492100
+        ]
+      ],
+      "uv_calls": 1,
+      "permits": 0,
+      "base_unicast": 0
+    },
+    {
+      "pair": "23",
+      "case": "no UV",
+      "opened": false,
+      "elapsed_ms": 3042.6221,
+      "signed_evidence_bytes": 0,
+      "events": [
+        [
+          "sealed",
+          562396600
+        ],
+        [
+          "rest",
+          563379000
+        ],
+        [
+          "P1 locked rest",
+          563522900
+        ],
+        [
+          "observer request verified",
+          657315200
+        ],
+        [
+          "retired",
+          674454300
+        ]
+      ],
+      "uv_calls": 1,
+      "permits": 0,
+      "base_unicast": 0
+    },
+    {
+      "pair": "23",
+      "case": "no request",
+      "opened": false,
+      "elapsed_ms": 3092.4726,
+      "signed_evidence_bytes": 0,
+      "events": [
+        [
+          "sealed",
+          523737600
+        ],
+        [
+          "rest",
+          525082300
+        ],
+        [
+          "P1 locked rest",
+          525328500
+        ],
+        [
+          "retired",
+          525391700
+        ]
+      ],
+      "uv_calls": 0,
+      "permits": 0,
+      "base_unicast": 0
+    },
+    {
+      "pair": "23",
+      "case": "missing anchor",
+      "opened": false,
+      "elapsed_ms": 3508.0396,
+      "signed_evidence_bytes": 0,
+      "events": [
+        [
+          "sealed",
+          529990700
+        ],
+        [
+          "rest",
+          530966500
+        ],
+        [
+          "P1 locked rest",
+          531109700
+        ],
+        [
+          "observer request verified",
+          613655800
+        ],
+        [
+          "P1 UV verified",
+          625902400
+        ],
+        [
+          "P1 capture issued",
+          626079800
+        ],
+        [
+          "retired",
+          943024400
+        ]
+      ],
+      "uv_calls": 1,
+      "permits": 0,
+      "base_unicast": 0
+    },
+    {
+      "pair": "12",
+      "case": "impossible",
+      "opened": false,
+      "elapsed_ms": 3160.331,
+      "signed_evidence_bytes": 0,
+      "events": [
+        [
+          "sealed",
+          573918500
+        ],
+        [
+          "rest",
+          574900100
+        ],
+        [
+          "P1 locked rest",
+          575045300
+        ],
+        [
+          "observer request verified",
+          653942400
+        ],
+        [
+          "P1 UV verified",
+          666030700
+        ],
+        [
+          "P1 capture issued",
+          666204600
+        ],
+        [
+          "retired",
+          1052527000
+        ]
+      ],
+      "uv_calls": 1,
+      "permits": 0,
+      "base_unicast": 0
+    },
+    {
+      "pair": "12",
+      "case": "mixed terminals",
+      "opened": false,
+      "elapsed_ms": 3343.4096,
+      "signed_evidence_bytes": 0,
+      "events": [
+        [
+          "sealed",
+          516295400
+        ],
+        [
+          "rest",
+          517257400
+        ],
+        [
+          "P1 locked rest",
+          517402200
+        ],
+        [
+          "observer request verified",
+          596928300
+        ],
+        [
+          "P1 UV verified",
+          608415400
+        ],
+        [
+          "P1 capture issued",
+          608583600
+        ],
+        [
+          "retired",
+          944276700
+        ]
+      ],
+      "uv_calls": 1,
+      "permits": 0,
+      "base_unicast": 0
+    },
+    {
+      "pair": "12",
+      "case": "missing terminal",
+      "opened": false,
+      "elapsed_ms": 2925.4171,
+      "signed_evidence_bytes": 0,
+      "events": [
+        [
+          "sealed",
+          560383200
+        ],
+        [
+          "rest",
+          561344500
+        ],
+        [
+          "P1 locked rest",
+          561490300
+        ],
+        [
+          "observer request verified",
+          647475100
+        ],
+        [
+          "P1 UV verified",
+          658462700
+        ],
+        [
+          "P1 capture issued",
+          658628300
+        ],
+        [
+          "retired",
+          1055687300
+        ]
+      ],
+      "uv_calls": 1,
+      "permits": 0,
+      "base_unicast": 0
+    },
+    {
+      "pair": "12",
+      "case": "wrong terminal",
+      "opened": false,
+      "elapsed_ms": 3373.184,
+      "signed_evidence_bytes": 0,
+      "events": [
+        [
+          "sealed",
+          508154600
+        ],
+        [
+          "rest",
+          509099200
+        ],
+        [
+          "P1 locked rest",
+          509241700
+        ],
+        [
+          "observer request verified",
+          588076800
+        ],
+        [
+          "P1 UV verified",
+          599928000
+        ],
+        [
+          "P1 capture issued",
+          600129700
+        ],
+        [
+          "retired",
+          1015958800
+        ]
+      ],
+      "uv_calls": 1,
+      "permits": 0,
+      "base_unicast": 0
+    },
+    {
+      "pair": "12",
+      "case": "split with false endorsements",
+      "opened": true,
+      "elapsed_ms": 3798.2771,
+      "signed_evidence_bytes": 391069,
+      "events": [
+        [
+          "sealed",
+          490954600
+        ],
+        [
+          "rest",
+          491872600
+        ],
+        [
+          "P1 locked rest",
+          492013400
+        ],
+        [
+          "observer request verified",
+          569068200
+        ],
+        [
+          "P1 UV verified",
+          580477500
+        ],
+        [
+          "P1 capture issued",
+          580652900
+        ],
+        [
+          "P1 ranges, terminal and live verdict verified",
+          946508000
+        ],
+        [
+          "P1 locks consumed",
+          1064896000
+        ],
+        [
+          "permit issued",
+          1129202000
+        ],
+        [
+          "P1 delivery admitted",
+          1129875200
+        ],
+        [
+          "A verified request",
+          1136218200
+        ],
+        [
+          "2 verified A+B",
+          1687617700
+        ],
+        [
+          "2 drew secret",
+          1687651200
+        ],
+        [
+          "1 verified A+B",
+          1697618900
+        ],
+        [
+          "1 drew secret",
+          1697654900
+        ],
+        [
+          "A derived C",
+          1901566900
+        ],
+        [
+          "A locked U",
+          1901635500
+        ],
+        [
+          "B derived C",
+          1945291800
+        ],
+        [
+          "B authenticated U",
+          1945347300
+        ],
+        [
+          "B opened",
+          1960764700
+        ],
+        [
+          "retired",
+          1960869100
+        ]
+      ],
+      "uv_calls": 1,
+      "permits": 1,
+      "base_unicast": 1252754
+    },
+    {
+      "pair": "12",
+      "case": "bad inspector",
+      "opened": false,
+      "elapsed_ms": 3210.3995,
+      "signed_evidence_bytes": 0,
+      "events": [
+        [
+          "sealed",
+          523436300
+        ],
+        [
+          "rest",
+          524436100
+        ],
+        [
+          "P1 locked rest",
+          524583500
+        ],
+        [
+          "observer request verified",
+          606656500
+        ],
+        [
+          "P1 UV verified",
+          618023900
+        ],
+        [
+          "P1 capture issued",
+          618191800
+        ],
+        [
+          "retired",
+          954835000
+        ]
+      ],
+      "uv_calls": 1,
+      "permits": 0,
+      "base_unicast": 0
+    },
+    {
+      "pair": "12",
+      "case": "bad anchor",
+      "opened": false,
+      "elapsed_ms": 3227.9398,
+      "signed_evidence_bytes": 0,
+      "events": [
+        [
+          "sealed",
+          624608700
+        ],
+        [
+          "rest",
+          625751700
+        ],
+        [
+          "P1 locked rest",
+          625914600
+        ],
+        [
+          "observer request verified",
+          740748000
+        ],
+        [
+          "P1 UV verified",
+          753536300
+        ],
+        [
+          "P1 capture issued",
+          753815700
+        ],
+        [
+          "retired",
+          1134504600
+        ]
+      ],
+      "uv_calls": 1,
+      "permits": 0,
+      "base_unicast": 0
+    },
+    {
+      "pair": "12",
+      "case": "replay proof",
+      "opened": false,
+      "elapsed_ms": 3729.9725,
+      "signed_evidence_bytes": 0,
+      "events": [
+        [
+          "sealed",
+          498028400
+        ],
+        [
+          "rest",
+          498947800
+        ],
+        [
+          "P1 locked rest",
+          499080000
+        ],
+        [
+          "observer request verified",
+          576334500
+        ],
+        [
+          "P1 UV verified",
+          588126600
+        ],
+        [
+          "P1 capture issued",
+          588289900
+        ],
+        [
+          "retired",
+          588370000
+        ]
+      ],
+      "uv_calls": 1,
+      "permits": 0,
+      "base_unicast": 0
+    },
+    {
+      "pair": "12",
+      "case": "UV replay",
+      "opened": false,
+      "elapsed_ms": 3762.3899,
+      "signed_evidence_bytes": 0,
+      "events": [
+        [
+          "sealed",
+          493252200
+        ],
+        [
+          "rest",
+          494197000
+        ],
+        [
+          "P1 locked rest",
+          494338900
+        ],
+        [
+          "observer request verified",
+          577912700
+        ],
+        [
+          "retired",
+          589971100
+        ]
+      ],
+      "uv_calls": 1,
+      "permits": 0,
+      "base_unicast": 0
+    },
+    {
+      "pair": "12",
+      "case": "downgrade",
+      "opened": false,
+      "elapsed_ms": 3777.8665,
+      "signed_evidence_bytes": 0,
+      "events": [
+        [
+          "sealed",
+          535958500
+        ],
+        [
+          "rest",
+          536908300
+        ],
+        [
+          "P1 locked rest",
+          537050400
+        ],
+        [
+          "observer request verified",
+          616552200
+        ],
+        [
+          "retired",
+          616675700
+        ]
+      ],
+      "uv_calls": 0,
+      "permits": 0,
+      "base_unicast": 0
+    },
+    {
+      "pair": "12",
+      "case": "invalid O",
+      "opened": false,
+      "elapsed_ms": 3478.9783,
+      "signed_evidence_bytes": 0,
+      "events": [
+        [
+          "sealed",
+          500671700
+        ],
+        [
+          "rest",
+          501632700
+        ],
+        [
+          "P1 locked rest",
+          501774000
+        ],
+        [
+          "retired",
+          575460500
+        ]
+      ],
+      "uv_calls": 0,
+      "permits": 0,
+      "base_unicast": 0
+    },
+    {
+      "pair": "12",
+      "case": "site lock",
+      "opened": false,
+      "elapsed_ms": 4504.9837,
+      "signed_evidence_bytes": 391069,
+      "events": [
+        [
+          "sealed",
+          577795400
+        ],
+        [
+          "rest",
+          578779800
+        ],
+        [
+          "P1 locked rest",
+          578925800
+        ],
+        [
+          "observer request verified",
+          690573900
+        ],
+        [
+          "P1 UV verified",
+          706920200
+        ],
+        [
+          "P1 capture issued",
+          707092700
+        ],
+        [
+          "P1 ranges, terminal and live verdict verified",
+          1122364700
+        ],
+        [
+          "retired",
+          1182244300
+        ]
+      ],
+      "uv_calls": 1,
+      "permits": 0,
+      "base_unicast": 0
+    },
+    {
+      "pair": "12",
+      "case": "subject lock",
+      "opened": false,
+      "elapsed_ms": 4559.0965,
+      "signed_evidence_bytes": 391069,
+      "events": [
+        [
+          "sealed",
+          515197100
+        ],
+        [
+          "rest",
+          516175400
+        ],
+        [
+          "P1 locked rest",
+          516321300
+        ],
+        [
+          "observer request verified",
+          595240900
+        ],
+        [
+          "P1 UV verified",
+          608253500
+        ],
+        [
+          "P1 capture issued",
+          608448100
+        ],
+        [
+          "P1 ranges, terminal and live verdict verified",
+          985935300
+        ],
+        [
+          "retired",
+          1105465100
+        ]
+      ],
+      "uv_calls": 1,
+      "permits": 0,
+      "base_unicast": 0
+    },
+    {
+      "pair": "12",
+      "case": "restart",
+      "opened": false,
+      "elapsed_ms": 3135.7218,
+      "signed_evidence_bytes": 0,
+      "events": [
+        [
+          "sealed",
+          524580800
+        ],
+        [
+          "rest",
+          525457600
+        ],
+        [
+          "P1 locked rest",
+          525585500
+        ],
+        [
+          "retired",
+          611013100
+        ]
+      ],
+      "uv_calls": 0,
+      "permits": 0,
+      "base_unicast": 0
+    },
+    {
+      "pair": "12",
+      "case": "contended",
+      "opened": true,
+      "elapsed_ms": 5480.9677,
+      "signed_evidence_bytes": 391069,
+      "events": [
+        [
+          "sealed",
+          502774600
+        ],
+        [
+          "rest",
+          503750100
+        ],
+        [
+          "P1 locked rest",
+          503896400
+        ],
+        [
+          "observer request verified",
+          605696400
+        ],
+        [
+          "P1 UV verified",
+          617208300
+        ],
+        [
+          "P1 capture issued",
+          617372700
+        ],
+        [
+          "P1 ranges, terminal and live verdict verified",
+          956975600
+        ],
+        [
+          "P1 locks consumed",
+          1091565500
+        ],
+        [
+          "permit issued",
+          1178960800
+        ],
+        [
+          "P1 delivery admitted",
+          1180989400
+        ],
+        [
+          "A verified request",
+          1186833200
+        ],
+        [
+          "1 verified A+B",
+          1652069800
+        ],
+        [
+          "1 drew secret",
+          1652094400
+        ],
+        [
+          "2 verified A+B",
+          1667848900
+        ],
+        [
+          "2 drew secret",
+          1667872400
+        ],
+        [
+          "A derived C",
+          1851199200
+        ],
+        [
+          "A locked U",
+          1851262100
+        ],
+        [
+          "B derived C",
+          1902964700
+        ],
+        [
+          "B authenticated U",
+          1903013600
+        ],
+        [
+          "B opened",
+          1917492100
+        ],
+        [
+          "retired",
+          1917592300
+        ]
+      ],
+      "uv_calls": 1,
+      "permits": 1,
+      "base_unicast": 1252754
+    },
+    {
+      "pair": "23",
+      "case": "revoke after proof",
+      "opened": false,
+      "elapsed_ms": 4997.7907,
+      "signed_evidence_bytes": 391069,
+      "events": [
+        [
+          "sealed",
+          534590900
+        ],
+        [
+          "rest",
+          535558800
+        ],
+        [
+          "P1 locked rest",
+          535703100
+        ],
+        [
+          "observer request verified",
+          618018800
+        ],
+        [
+          "P1 UV verified",
+          629328500
+        ],
+        [
+          "P1 capture issued",
+          629499000
+        ],
+        [
+          "P1 ranges, terminal and live verdict verified",
+          1035663700
+        ],
+        [
+          "P1 locks consumed",
+          1150059500
+        ],
+        [
+          "permit issued",
+          1225247800
+        ],
+        [
+          "retired",
+          1225578100
+        ]
+      ],
+      "uv_calls": 1,
+      "permits": 1,
+      "base_unicast": 0
+    }
+  ],
+  "timing": [
+    {
+      "block": 0,
+      "pair": "12",
+      "control": {
+        "pair": "12",
+        "case": "copied signer",
+        "opened": true,
+        "elapsed_ms": 3953.3979,
+        "base_unicast": 1252754
+      },
+      "presence": {
+        "pair": "12",
+        "case": "original",
+        "opened": true,
+        "elapsed_ms": 3314.7902,
+        "signed_evidence_bytes": 391069,
+        "events": [
+          [
+            "sealed",
+            639859700
+          ],
+          [
+            "rest",
+            642453500
+          ],
+          [
+            "P1 locked rest",
+            642638600
+          ],
+          [
+            "observer request verified",
+            736376900
+          ],
+          [
+            "P1 UV verified",
+            749406700
+          ],
+          [
+            "P1 capture issued",
+            749617100
+          ],
+          [
+            "P1 ranges, terminal and live verdict verified",
+            1190217600
+          ],
+          [
+            "P1 locks consumed",
+            1351052300
+          ],
+          [
+            "permit issued",
+            1420626300
+          ],
+          [
+            "P1 delivery admitted",
+            1421023600
+          ],
+          [
+            "A verified request",
+            1427152000
+          ],
+          [
+            "2 verified A+B",
+            1834693800
+          ],
+          [
+            "2 drew secret",
+            1834734000
+          ],
+          [
+            "1 verified A+B",
+            1855486700
+          ],
+          [
+            "1 drew secret",
+            1855530300
+          ],
+          [
+            "A derived C",
+            2069026100
+          ],
+          [
+            "A locked U",
+            2069121900
+          ],
+          [
+            "B derived C",
+            2131311900
+          ],
+          [
+            "B authenticated U",
+            2131398600
+          ],
+          [
+            "B opened",
+            2155082000
+          ],
+          [
+            "retired",
+            2155221200
+          ]
+        ],
+        "uv_calls": 1,
+        "permits": 1,
+        "base_unicast": 1252754
+      },
+      "delta_ms": -638.6077
+    },
+    {
+      "block": 0,
+      "pair": "13",
+      "control": {
+        "pair": "13",
+        "case": "copied signer",
+        "opened": true,
+        "elapsed_ms": 2740.9106,
+        "base_unicast": 1252754
+      },
+      "presence": {
+        "pair": "13",
+        "case": "original",
+        "opened": true,
+        "elapsed_ms": 3440.675,
+        "signed_evidence_bytes": 391069,
+        "events": [
+          [
+            "sealed",
+            548570600
+          ],
+          [
+            "rest",
+            549555500
+          ],
+          [
+            "P1 locked rest",
+            549718200
+          ],
+          [
+            "observer request verified",
+            631539300
+          ],
+          [
+            "P1 UV verified",
+            646385300
+          ],
+          [
+            "P1 capture issued",
+            646615000
+          ],
+          [
+            "P1 ranges, terminal and live verdict verified",
+            1097606500
+          ],
+          [
+            "P1 locks consumed",
+            1215307700
+          ],
+          [
+            "permit issued",
+            1277080800
+          ],
+          [
+            "P1 delivery admitted",
+            1277468100
+          ],
+          [
+            "A verified request",
+            1283267700
+          ],
+          [
+            "1 verified A+B",
+            1727686400
+          ],
+          [
+            "1 drew secret",
+            1727707600
+          ],
+          [
+            "3 verified A+B",
+            1759276600
+          ],
+          [
+            "3 drew secret",
+            1759308800
+          ],
+          [
+            "A derived C",
+            1939018900
+          ],
+          [
+            "A locked U",
+            1939077300
+          ],
+          [
+            "B derived C",
+            1981825600
+          ],
+          [
+            "B authenticated U",
+            1981881300
+          ],
+          [
+            "B opened",
+            1997154000
+          ],
+          [
+            "retired",
+            1997254900
+          ]
+        ],
+        "uv_calls": 1,
+        "permits": 1,
+        "base_unicast": 1252754
+      },
+      "delta_ms": 699.7644
+    },
+    {
+      "block": 0,
+      "pair": "23",
+      "control": {
+        "pair": "23",
+        "case": "copied signer",
+        "opened": true,
+        "elapsed_ms": 2731.7884,
+        "base_unicast": 1252754
+      },
+      "presence": {
+        "pair": "23",
+        "case": "original",
+        "opened": true,
+        "elapsed_ms": 3573.4248,
+        "signed_evidence_bytes": 391069,
+        "events": [
+          [
+            "sealed",
+            515668100
+          ],
+          [
+            "rest",
+            516690100
+          ],
+          [
+            "P1 locked rest",
+            516836100
+          ],
+          [
+            "observer request verified",
+            629710500
+          ],
+          [
+            "P1 UV verified",
+            647493900
+          ],
+          [
+            "P1 capture issued",
+            647670600
+          ],
+          [
+            "P1 ranges, terminal and live verdict verified",
+            1157727700
+          ],
+          [
+            "P1 locks consumed",
+            1365064800
+          ],
+          [
+            "permit issued",
+            1445059200
+          ],
+          [
+            "P1 delivery admitted",
+            1445768100
+          ],
+          [
+            "A verified request",
+            1455735000
+          ],
+          [
+            "2 verified A+B",
+            1935880800
+          ],
+          [
+            "2 drew secret",
+            1935921800
+          ],
+          [
+            "3 verified A+B",
+            1962280200
+          ],
+          [
+            "3 drew secret",
+            1962323300
+          ],
+          [
+            "A derived C",
+            2153631300
+          ],
+          [
+            "A locked U",
+            2153706800
+          ],
+          [
+            "B derived C",
+            2196006700
+          ],
+          [
+            "B authenticated U",
+            2196061700
+          ],
+          [
+            "B opened",
+            2219299900
+          ],
+          [
+            "retired",
+            2219497100
+          ]
+        ],
+        "uv_calls": 1,
+        "permits": 1,
+        "base_unicast": 1252754
+      },
+      "delta_ms": 841.6363999999999
+    },
+    {
+      "block": 1,
+      "pair": "12",
+      "control": {
+        "pair": "12",
+        "case": "copied signer",
+        "opened": true,
+        "elapsed_ms": 3454.1124,
+        "base_unicast": 1252754
+      },
+      "presence": {
+        "pair": "12",
+        "case": "original",
+        "opened": true,
+        "elapsed_ms": 3623.8683,
+        "signed_evidence_bytes": 391069,
+        "events": [
+          [
+            "sealed",
+            683481600
+          ],
+          [
+            "rest",
+            684449400
+          ],
+          [
+            "P1 locked rest",
+            684593200
+          ],
+          [
+            "observer request verified",
+            770202600
+          ],
+          [
+            "P1 UV verified",
+            783060300
+          ],
+          [
+            "P1 capture issued",
+            783233300
+          ],
+          [
+            "P1 ranges, terminal and live verdict verified",
+            1307773500
+          ],
+          [
+            "P1 locks consumed",
+            1495398400
+          ],
+          [
+            "permit issued",
+            1574749400
+          ],
+          [
+            "P1 delivery admitted",
+            1575223500
+          ],
+          [
+            "A verified request",
+            1581472300
+          ],
+          [
+            "1 verified A+B",
+            2062976100
+          ],
+          [
+            "1 drew secret",
+            2063030100
+          ],
+          [
+            "2 verified A+B",
+            2075877300
+          ],
+          [
+            "2 drew secret",
+            2075924000
+          ],
+          [
+            "A derived C",
+            2288045700
+          ],
+          [
+            "A locked U",
+            2288113200
+          ],
+          [
+            "B derived C",
+            2332234200
+          ],
+          [
+            "B authenticated U",
+            2332299000
+          ],
+          [
+            "B opened",
+            2351919200
+          ],
+          [
+            "retired",
+            2352101600
+          ]
+        ],
+        "uv_calls": 1,
+        "permits": 1,
+        "base_unicast": 1252754
+      },
+      "delta_ms": 169.7559000000001
+    },
+    {
+      "block": 1,
+      "pair": "13",
+      "control": {
+        "pair": "13",
+        "case": "copied signer",
+        "opened": true,
+        "elapsed_ms": 2476.826,
+        "base_unicast": 1252754
+      },
+      "presence": {
+        "pair": "13",
+        "case": "original",
+        "opened": true,
+        "elapsed_ms": 3262.5888,
+        "signed_evidence_bytes": 391069,
+        "events": [
+          [
+            "sealed",
+            515110200
+          ],
+          [
+            "rest",
+            516085400
+          ],
+          [
+            "P1 locked rest",
+            516230000
+          ],
+          [
+            "observer request verified",
+            596937100
+          ],
+          [
+            "P1 UV verified",
+            611743900
+          ],
+          [
+            "P1 capture issued",
+            611946900
+          ],
+          [
+            "P1 ranges, terminal and live verdict verified",
+            1089150600
+          ],
+          [
+            "P1 locks consumed",
+            1261306800
+          ],
+          [
+            "permit issued",
+            1328570400
+          ],
+          [
+            "P1 delivery admitted",
+            1328956500
+          ],
+          [
+            "A verified request",
+            1335047200
+          ],
+          [
+            "3 verified A+B",
+            1652282500
+          ],
+          [
+            "3 drew secret",
+            1652307600
+          ],
+          [
+            "1 verified A+B",
+            1679535000
+          ],
+          [
+            "1 drew secret",
+            1679578000
+          ],
+          [
+            "A derived C",
+            1864465800
+          ],
+          [
+            "A locked U",
+            1864530900
+          ],
+          [
+            "B derived C",
+            1909855800
+          ],
+          [
+            "B authenticated U",
+            1909958000
+          ],
+          [
+            "B opened",
+            1933634100
+          ],
+          [
+            "retired",
+            1933821200
+          ]
+        ],
+        "uv_calls": 1,
+        "permits": 1,
+        "base_unicast": 1252754
+      },
+      "delta_ms": 785.7628
+    },
+    {
+      "block": 1,
+      "pair": "23",
+      "control": {
+        "pair": "23",
+        "case": "copied signer",
+        "opened": true,
+        "elapsed_ms": 2501.1772,
+        "base_unicast": 1252754
+      },
+      "presence": {
+        "pair": "23",
+        "case": "original",
+        "opened": true,
+        "elapsed_ms": 2939.0565,
+        "signed_evidence_bytes": 391069,
+        "events": [
+          [
+            "sealed",
+            505949700
+          ],
+          [
+            "rest",
+            506930900
+          ],
+          [
+            "P1 locked rest",
+            507077000
+          ],
+          [
+            "observer request verified",
+            586065800
+          ],
+          [
+            "P1 UV verified",
+            598227500
+          ],
+          [
+            "P1 capture issued",
+            598397700
+          ],
+          [
+            "P1 ranges, terminal and live verdict verified",
+            1019145100
+          ],
+          [
+            "P1 locks consumed",
+            1170960000
+          ],
+          [
+            "permit issued",
+            1236037600
+          ],
+          [
+            "P1 delivery admitted",
+            1236533800
+          ],
+          [
+            "A verified request",
+            1242914600
+          ],
+          [
+            "2 verified A+B",
+            1602309000
+          ],
+          [
+            "2 drew secret",
+            1602351900
+          ],
+          [
+            "3 verified A+B",
+            1613054100
+          ],
+          [
+            "3 drew secret",
+            1613095600
+          ],
+          [
+            "A derived C",
+            1821584000
+          ],
+          [
+            "A locked U",
+            1821683700
+          ],
+          [
+            "B derived C",
+            1865100400
+          ],
+          [
+            "B authenticated U",
+            1865170900
+          ],
+          [
+            "B opened",
+            1880843600
+          ],
+          [
+            "retired",
+            1880953200
+          ]
+        ],
+        "uv_calls": 1,
+        "permits": 1,
+        "base_unicast": 1252754
+      },
+      "delta_ms": 437.87930000000006
+    }
+  ],
+  "median_delta_ms": 568.82185
+}

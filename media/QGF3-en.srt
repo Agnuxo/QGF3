@@ -1,0 +1,80 @@
+1
+00:00:00,312 --> 00:00:02,977
+Can software tell who gave consent?
+
+2
+00:00:03,185 --> 00:00:08,793
+Francisco Angulo de Lafuente studied two questions in
+Q G F three.
+
+3
+00:00:10,438 --> 00:00:13,848
+First, when does the release key come into existence?
+
+4
+00:00:14,057 --> 00:00:22,054
+The earlier system split the key before consent. The
+new one waits for approval before two witnesses draw
+fresh values.
+
+5
+00:00:23,146 --> 00:00:26,791
+The amended deadline stopped all six late openings.
+
+6
+00:00:27,000 --> 00:00:31,648
+Yet a signature still passed when the sampler chose a
+value in advance.
+
+7
+00:00:32,604 --> 00:00:37,572
+The comparison used twelve paired blocks in each of
+two local series.
+
+8
+00:00:37,781 --> 00:00:42,856
+The extra time was about four tenths of a second,
+mostly during release.
+
+9
+00:00:44,312 --> 00:00:50,198
+Now consider identity. A simulated remote substitute
+failed in each test.
+
+10
+00:00:50,406 --> 00:00:55,545
+A local substitute succeeded whenever the inspector
+certified it incorrectly.
+
+11
+00:00:56,479 --> 00:01:04,007
+All forty thousand exterior samples failed. With two
+faults and delay, one of twenty eight separate cases
+passed.
+
+12
+00:01:04,216 --> 00:01:10,378
+Inside the outer shell, the same model rejected nearly
+forty percent of honest samples.
+
+13
+00:01:11,979 --> 00:01:17,694
+Four exchanges added a median of six point seven
+seconds in a small pilot.
+
+14
+00:01:17,902 --> 00:01:22,614
+A locally equivalent substitute could still continue
+the conversation.
+
+15
+00:01:23,562 --> 00:01:29,832
+Finally, an ideal projection onto a Bell state detects
+some changes to a quantum pair.
+
+16
+00:01:30,040 --> 00:01:37,995
+Handing over an intact pair leaves the prediction
+unchanged. Identity needs evidence that distinguishes
+people.
+

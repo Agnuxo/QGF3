@@ -1,0 +1,32 @@
+{
+  "strict": false,
+  "rows": [
+    {
+      "pair": "12",
+      "matched_callback_count": 1,
+      "foreign_callback_count": 0,
+      "expired_A_opened": true,
+      "expired_B_opened": true,
+      "preselected_1_opened": true,
+      "preselected_2_opened": true
+    },
+    {
+      "pair": "13",
+      "matched_callback_count": 1,
+      "foreign_callback_count": 0,
+      "expired_A_opened": true,
+      "expired_B_opened": true,
+      "preselected_1_opened": true,
+      "preselected_3_opened": true
+    },
+    {
+      "pair": "23",
+      "matched_callback_count": 1,
+      "foreign_callback_count": 0,
+      "expired_A_opened": true,
+      "expired_B_opened": true,
+      "preselected_2_opened": true,
+      "preselected_3_opened": true
+    }
+  ]
+}

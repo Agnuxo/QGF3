@@ -1,0 +1,83 @@
+1
+00:00:00,312 --> 00:00:04,385
+¿Puede un programa identificar a la persona que dio su
+consentimiento?
+
+2
+00:00:04,593 --> 00:00:09,497
+Francisco Angulo de Lafuente estudió dos cuestiones en
+el proyecto Q G F tres.
+
+3
+00:00:10,438 --> 00:00:13,528
+En primer lugar, ¿cuándo se crea la clave de apertura?
+
+4
+00:00:13,737 --> 00:00:22,225
+El sistema anterior dividía la clave antes del
+consentimiento. En el nuevo, dos testigos generan
+valores aleatorios después de la autorización.
+
+5
+00:00:23,146 --> 00:00:26,941
+El nuevo límite de tiempo impidió las seis aperturas
+tardías.
+
+6
+00:00:27,149 --> 00:00:31,434
+Sin embargo, la firma seguía siendo válida si se
+elegía el valor de antemano.
+
+7
+00:00:32,604 --> 00:00:37,807
+La comparación utilizó doce bloques emparejados en
+cada una de las dos series locales.
+
+8
+00:00:38,015 --> 00:00:43,368
+El tiempo adicional fue de unas cuatro décimas de
+segundo, principalmente durante la apertura.
+
+9
+00:00:44,312 --> 00:00:49,131
+Pasemos a la identidad. El sustituto remoto simulado
+falló en todas las pruebas.
+
+10
+00:00:49,340 --> 00:00:53,646
+El sustituto local tuvo éxito cuando el inspector lo
+certificó por error.
+
+11
+00:00:56,479 --> 00:01:03,623
+Se rechazaron las cuarenta mil muestras exteriores.
+Con dos fallos y demora pasó uno de veintiocho casos
+adicionales.
+
+12
+00:01:03,832 --> 00:01:11,040
+En la franja interior de uno a tres metros, el mismo
+modelo rechazó casi el cuarenta por ciento de las
+muestras legítimas.
+
+13
+00:01:11,979 --> 00:01:17,843
+En un pequeño estudio piloto, cuatro intercambios
+añadieron una mediana de seis coma siete segundos.
+
+14
+00:01:18,052 --> 00:01:22,252
+Un sustituto local equivalente aún podía continuar la
+conversación.
+
+15
+00:01:23,562 --> 00:01:29,405
+Por último, una proyección ideal sobre un estado de
+Bell detecta algunos cambios en un par cuántico.
+
+16
+00:01:29,614 --> 00:01:37,312
+Al cambiar de manos, el par intacto da el mismo
+resultado. Para verificar la identidad hacen falta
+pruebas que distingan a las personas.
+

@@ -1,0 +1,202 @@
+{
+  "bell": {
+    "models": {
+      "intact": {
+        "marginal_error": 1.1102230246251565e-16,
+        "bell_probability": 0.9999999999999998
+      },
+      "transferred": {
+        "marginal_error": 1.1102230246251565e-16,
+        "bell_probability": 0.9999999999999998
+      },
+      "measured_no_result": {
+        "marginal_error": 1.1102230246251565e-16,
+        "bell_probability": 0.4999999999999999
+      },
+      "independent_replacement": {
+        "marginal_error": 1.1102230246251565e-16,
+        "bell_probability": 0.24999999999999994
+      },
+      "phase_flip": {
+        "marginal_error": 1.1102230246251565e-16,
+        "bell_probability": 0.0
+      },
+      "hadamard": {
+        "marginal_error": 1.6653345369377348e-16,
+        "bell_probability": 0.0
+      },
+      "visibility_0.0": {
+        "marginal_error": 0.0,
+        "bell_probability": 0.25
+      },
+      "visibility_0.5": {
+        "marginal_error": 5.551115123125783e-17,
+        "bell_probability": 0.6249999999999999
+      },
+      "visibility_0.9": {
+        "marginal_error": 1.1102230246251565e-16,
+        "bell_probability": 0.9249999999999998
+      },
+      "visibility_0.99": {
+        "marginal_error": 1.1102230246251565e-16,
+        "bell_probability": 0.9924999999999997
+      }
+    },
+    "overlap": 0.7071067811865475,
+    "cloned_overlap": 0.4999999999999999,
+    "physical": false
+  },
+  "chsh": {
+    "strategies_by_wins": [
+      0,
+      8,
+      0,
+      8,
+      0
+    ],
+    "rounds": 4096,
+    "threshold": 3277,
+    "ideal": 0.8535533905932737,
+    "local_tail": 2.0295636379612905e-14,
+    "ideal_iid_failure": 7.794505321876397e-21,
+    "loss": [
+      {
+        "efficiency": 1.0,
+        "win": 0.8535533905932737,
+        "pass_iid": 0.9999999999999825
+      },
+      {
+        "efficiency": 0.98,
+        "win": 0.83965267632578,
+        "pass_iid": 0.9999999999911098
+      },
+      {
+        "efficiency": 0.9,
+        "win": 0.7888782463805517,
+        "pass_iid": 0.040906070466987236
+      },
+      {
+        "efficiency": 0.8,
+        "win": 0.7362741699796953,
+        "pass_iid": 8.94897070257959e-22
+      },
+      {
+        "efficiency": 0.5,
+        "win": 0.6508883476483185,
+        "pass_iid": 1.105592817823071e-97
+      }
+    ],
+    "bell_tokens": [
+      {
+        "visibility": 1.0,
+        "efficiency": 1.0,
+        "per_pair": 1.0,
+        "pass_220_of_256": 1.0
+      },
+      {
+        "visibility": 0.99,
+        "efficiency": 1.0,
+        "per_pair": 0.9924999999999999,
+        "pass_220_of_256": 1.0
+      },
+      {
+        "visibility": 0.9,
+        "efficiency": 1.0,
+        "per_pair": 0.925,
+        "pass_220_of_256": 0.9998987509276372
+      },
+      {
+        "visibility": 0.9,
+        "efficiency": 0.9,
+        "per_pair": 0.8325,
+        "pass_220_of_256": 0.14204682122270293
+      },
+      {
+        "visibility": 0.9,
+        "efficiency": 0.75,
+        "per_pair": 0.6937500000000001,
+        "pass_220_of_256": 5.795477754977904e-10
+      },
+      {
+        "visibility": 0.5,
+        "efficiency": 1.0,
+        "per_pair": 0.625,
+        "pass_220_of_256": 7.918017718034061e-17
+      },
+      {
+        "visibility": 0.0,
+        "efficiency": 1.0,
+        "per_pair": 0.25,
+        "pass_220_of_256": 1.1950825127276453e-93
+      }
+    ],
+    "independent_replacement": 1.1950825127276453e-93,
+    "iid_separable_upper": 1.0404279969870647e-33,
+    "delft_control_196_of_245": 0.03907767138965754
+  },
+  "paper_main": {
+    "cuts": 100000,
+    "quantum": [
+      78.89531698910001,
+      10277.990883739647,
+      1169456.1447349577
+    ],
+    "classical_union": [
+      273.9953169891,
+      41332.39705292522,
+      5289725.1455259705
+    ],
+    "ratios": [
+      3.472897092573372,
+      4.02144714083327,
+      4.52323515451263
+    ],
+    "ideal_length_ratio": 2.472897092573372,
+    "length_with_double_count": 4.472897092573373
+  },
+  "paper_swapped": {
+    "cuts": 100000,
+    "quantum": [
+      78.89531698910001,
+      10277.991079422913,
+      1169456.145282254
+    ],
+    "classical_union": [
+      273.9953169891,
+      41466.21499222983,
+      5329869.515729036
+    ],
+    "ratios": [
+      3.472897092573372,
+      4.034466917883146,
+      4.5575625364238395
+    ],
+    "ideal_length_ratio": 2.472897092573372,
+    "length_with_double_count": 4.472897092573373
+  },
+  "coarser": {
+    "cuts": 50000,
+    "quantum": [
+      78.89531698910001,
+      10277.990127520072,
+      1169456.1425123678
+    ],
+    "classical_union": [
+      273.9953169891,
+      41332.39779363148,
+      5289725.1458565565
+    ],
+    "ratios": [
+      3.472897092573372,
+      4.021447508784909,
+      4.52323516339187
+    ],
+    "ideal_length_ratio": 2.472897092573372,
+    "length_with_double_count": 4.472897092573373
+  },
+  "reported": [
+    4.48,
+    4.02,
+    4.53
+  ]
+}

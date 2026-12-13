@@ -1,0 +1,684 @@
+{
+  "paths": [
+    {
+      "pair": "12",
+      "mode": "silent",
+      "opened": false,
+      "events_ns": [
+        [
+          "sealed",
+          521742900
+        ],
+        [
+          "rest",
+          523399100
+        ],
+        [
+          "retired",
+          523470200
+        ]
+      ]
+    },
+    {
+      "pair": "12",
+      "mode": "decline",
+      "opened": false,
+      "events_ns": [
+        [
+          "sealed",
+          712279400
+        ],
+        [
+          "rest",
+          713238300
+        ],
+        [
+          "declined",
+          727457600
+        ],
+        [
+          "retired",
+          727501100
+        ]
+      ]
+    },
+    {
+      "pair": "12",
+      "mode": "allow",
+      "opened": true,
+      "events_ns": [
+        [
+          "sealed",
+          599536200
+        ],
+        [
+          "rest",
+          600497700
+        ],
+        [
+          "observer request verified",
+          682173700
+        ],
+        [
+          "permit issued",
+          747261900
+        ],
+        [
+          "A verified request",
+          753116800
+        ],
+        [
+          "1 verified A+B",
+          1243369900
+        ],
+        [
+          "1 drew secret",
+          1243395700
+        ],
+        [
+          "2 verified A+B",
+          1270149600
+        ],
+        [
+          "2 drew secret",
+          1270183500
+        ],
+        [
+          "A derived C",
+          1462085000
+        ],
+        [
+          "A locked U",
+          1462172700
+        ],
+        [
+          "B derived C",
+          1534547600
+        ],
+        [
+          "B authenticated U",
+          1534603800
+        ],
+        [
+          "B opened",
+          1555805100
+        ],
+        [
+          "retired",
+          1555983900
+        ]
+      ]
+    },
+    {
+      "pair": "12",
+      "mode": "clone",
+      "opened": true,
+      "events_ns": [
+        [
+          "sealed",
+          565601300
+        ],
+        [
+          "rest",
+          566544400
+        ],
+        [
+          "observer request verified",
+          645814300
+        ],
+        [
+          "permit issued",
+          723502700
+        ],
+        [
+          "A verified request",
+          729611100
+        ],
+        [
+          "2 verified A+B",
+          1279127100
+        ],
+        [
+          "2 drew secret",
+          1279166200
+        ],
+        [
+          "1 verified A+B",
+          1289787300
+        ],
+        [
+          "1 drew secret",
+          1289823100
+        ],
+        [
+          "A derived C",
+          1501327200
+        ],
+        [
+          "A locked U",
+          1501401400
+        ],
+        [
+          "B derived C",
+          1565029600
+        ],
+        [
+          "B authenticated U",
+          1565118600
+        ],
+        [
+          "B opened",
+          1591346900
+        ],
+        [
+          "retired",
+          1591459300
+        ]
+      ]
+    },
+    {
+      "pair": "12",
+      "mode": "changed",
+      "opened": false,
+      "events_ns": [
+        [
+          "sealed",
+          523960200
+        ],
+        [
+          "rest",
+          524902400
+        ],
+        [
+          "retired",
+          598466000
+        ]
+      ]
+    },
+    {
+      "pair": "13",
+      "mode": "silent",
+      "opened": false,
+      "events_ns": [
+        [
+          "sealed",
+          532685500
+        ],
+        [
+          "rest",
+          533643600
+        ],
+        [
+          "retired",
+          533683700
+        ]
+      ]
+    },
+    {
+      "pair": "13",
+      "mode": "decline",
+      "opened": false,
+      "events_ns": [
+        [
+          "sealed",
+          517567700
+        ],
+        [
+          "rest",
+          518523300
+        ],
+        [
+          "declined",
+          530098500
+        ],
+        [
+          "retired",
+          530135800
+        ]
+      ]
+    },
+    {
+      "pair": "13",
+      "mode": "allow",
+      "opened": true,
+      "events_ns": [
+        [
+          "sealed",
+          575732900
+        ],
+        [
+          "rest",
+          576677200
+        ],
+        [
+          "observer request verified",
+          677859200
+        ],
+        [
+          "permit issued",
+          770374200
+        ],
+        [
+          "A verified request",
+          781602000
+        ],
+        [
+          "1 verified A+B",
+          1409483000
+        ],
+        [
+          "1 drew secret",
+          1409514100
+        ],
+        [
+          "3 verified A+B",
+          1430126700
+        ],
+        [
+          "3 drew secret",
+          1430156100
+        ],
+        [
+          "A derived C",
+          1596116900
+        ],
+        [
+          "A locked U",
+          1596167600
+        ],
+        [
+          "B derived C",
+          1639481100
+        ],
+        [
+          "B authenticated U",
+          1639530400
+        ],
+        [
+          "B opened",
+          1667608800
+        ],
+        [
+          "retired",
+          1667765600
+        ]
+      ]
+    },
+    {
+      "pair": "13",
+      "mode": "clone",
+      "opened": true,
+      "events_ns": [
+        [
+          "sealed",
+          493731000
+        ],
+        [
+          "rest",
+          494646600
+        ],
+        [
+          "observer request verified",
+          573405400
+        ],
+        [
+          "permit issued",
+          645377700
+        ],
+        [
+          "A verified request",
+          651347700
+        ],
+        [
+          "3 verified A+B",
+          1206490800
+        ],
+        [
+          "3 drew secret",
+          1206515600
+        ],
+        [
+          "1 verified A+B",
+          1221230500
+        ],
+        [
+          "1 drew secret",
+          1221254300
+        ],
+        [
+          "A derived C",
+          1440164400
+        ],
+        [
+          "A locked U",
+          1440232000
+        ],
+        [
+          "B derived C",
+          1487911100
+        ],
+        [
+          "B authenticated U",
+          1487967700
+        ],
+        [
+          "B opened",
+          1503429500
+        ],
+        [
+          "retired",
+          1503531200
+        ]
+      ]
+    },
+    {
+      "pair": "13",
+      "mode": "changed",
+      "opened": false,
+      "events_ns": [
+        [
+          "sealed",
+          537923000
+        ],
+        [
+          "rest",
+          538893900
+        ],
+        [
+          "retired",
+          644002800
+        ]
+      ]
+    },
+    {
+      "pair": "23",
+      "mode": "silent",
+      "opened": false,
+      "events_ns": [
+        [
+          "sealed",
+          496933400
+        ],
+        [
+          "rest",
+          498086400
+        ],
+        [
+          "retired",
+          498133000
+        ]
+      ]
+    },
+    {
+      "pair": "23",
+      "mode": "decline",
+      "opened": false,
+      "events_ns": [
+        [
+          "sealed",
+          526172800
+        ],
+        [
+          "rest",
+          527103100
+        ],
+        [
+          "declined",
+          538065300
+        ],
+        [
+          "retired",
+          538097800
+        ]
+      ]
+    },
+    {
+      "pair": "23",
+      "mode": "allow",
+      "opened": true,
+      "events_ns": [
+        [
+          "sealed",
+          522293100
+        ],
+        [
+          "rest",
+          524043700
+        ],
+        [
+          "observer request verified",
+          625440700
+        ],
+        [
+          "permit issued",
+          686822000
+        ],
+        [
+          "A verified request",
+          692624300
+        ],
+        [
+          "3 verified A+B",
+          1343093700
+        ],
+        [
+          "3 drew secret",
+          1343115900
+        ],
+        [
+          "2 verified A+B",
+          1368976600
+        ],
+        [
+          "2 drew secret",
+          1369001200
+        ],
+        [
+          "A derived C",
+          1547870400
+        ],
+        [
+          "A locked U",
+          1547926500
+        ],
+        [
+          "B derived C",
+          1589805100
+        ],
+        [
+          "B authenticated U",
+          1589847300
+        ],
+        [
+          "B opened",
+          1605840300
+        ],
+        [
+          "retired",
+          1605939900
+        ]
+      ]
+    },
+    {
+      "pair": "23",
+      "mode": "clone",
+      "opened": true,
+      "events_ns": [
+        [
+          "sealed",
+          565017200
+        ],
+        [
+          "rest",
+          566524200
+        ],
+        [
+          "observer request verified",
+          648067900
+        ],
+        [
+          "permit issued",
+          710064300
+        ],
+        [
+          "A verified request",
+          716138800
+        ],
+        [
+          "2 verified A+B",
+          1257484800
+        ],
+        [
+          "2 drew secret",
+          1257505700
+        ],
+        [
+          "3 verified A+B",
+          1283404100
+        ],
+        [
+          "3 drew secret",
+          1283427200
+        ],
+        [
+          "A derived C",
+          1469493700
+        ],
+        [
+          "A locked U",
+          1469559600
+        ],
+        [
+          "B derived C",
+          1515832000
+        ],
+        [
+          "B authenticated U",
+          1515876300
+        ],
+        [
+          "B opened",
+          1531052500
+        ],
+        [
+          "retired",
+          1531154300
+        ]
+      ]
+    },
+    {
+      "pair": "23",
+      "mode": "changed",
+      "opened": false,
+      "events_ns": [
+        [
+          "sealed",
+          543684300
+        ],
+        [
+          "rest",
+          544702900
+        ],
+        [
+          "retired",
+          618375200
+        ]
+      ]
+    }
+  ],
+  "prior": [
+    {
+      "pair": "12",
+      "static_recovered": true,
+      "requests": 0,
+      "distinct_keys": true,
+      "locked_openings": 2,
+      "cross_key_blocked": true,
+      "missing_draws_blocked": 2
+    },
+    {
+      "pair": "13",
+      "static_recovered": true,
+      "requests": 0,
+      "distinct_keys": true,
+      "locked_openings": 2,
+      "cross_key_blocked": true,
+      "missing_draws_blocked": 2
+    },
+    {
+      "pair": "23",
+      "static_recovered": true,
+      "requests": 0,
+      "distinct_keys": true,
+      "locked_openings": 2,
+      "cross_key_blocked": true,
+      "missing_draws_blocked": 2
+    }
+  ],
+  "interventions": [
+    {
+      "pair": "12",
+      "changed": "1",
+      "agreed_before_change": true,
+      "tag_failure": true,
+      "correct_key_authenticates": true
+    },
+    {
+      "pair": "12",
+      "changed": "2",
+      "agreed_before_change": true,
+      "tag_failure": true,
+      "correct_key_authenticates": true
+    },
+    {
+      "pair": "13",
+      "changed": "1",
+      "agreed_before_change": true,
+      "tag_failure": true,
+      "correct_key_authenticates": true
+    },
+    {
+      "pair": "13",
+      "changed": "3",
+      "agreed_before_change": true,
+      "tag_failure": true,
+      "correct_key_authenticates": true
+    },
+    {
+      "pair": "23",
+      "changed": "2",
+      "agreed_before_change": true,
+      "tag_failure": true,
+      "correct_key_authenticates": true
+    },
+    {
+      "pair": "23",
+      "changed": "3",
+      "agreed_before_change": true,
+      "tag_failure": true,
+      "correct_key_authenticates": true
+    }
+  ],
+  "denied": [
+    "sign object",
+    "sign continuation",
+    "sign manifest",
+    "sign challenge",
+    "sign tickets",
+    "sign selection",
+    "sign return key",
+    "sign decision",
+    "change observer",
+    "change recipient",
+    "change origin",
+    "forked return channel",
+    "stale signed request",
+    "exclusive request deadline",
+    "no lease on restart",
+    "ended A lease",
+    "A retired after grants",
+    "simultaneous authorization",
+    "repeat authorization",
+    "repeat delivery"
+  ]
+}

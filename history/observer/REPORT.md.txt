@@ -1,0 +1,98 @@
+# When does the third contribution exist?
+
+**Quantum Ghost Live · QGF3 · 13 December 2026**
+
+Francisco Angulo de Lafuente · [ORCID 0009-0001-1634-7063](https://orcid.org/0009-0001-1634-7063) · [MIT](../LICENSE)
+
+**The release key C is generated after A's authenticated request in the honest protocol.** Both selected witnesses contribute fresh secrets. B needs the resulting C to recover A's wrapped factor. In six interventions per run, changing a single bit in either witness input after signature verification caused AES-GCM authentication to fail. The same bytes authenticated with the unmodified key.
+
+**The physical exclusivity claim fails in the copyable software model.** A complete copy of the enrolled observer's two signing keys obtained three openings with the laboratory's ordinary policy. A separate experiment recovered the fixed object from pre-request custody alone. These results set the boundary for the word “original”.
+
+[Protocol](CONTRACT.md) · [Plan](PLAN.md) · [Review amendment](AMENDMENT.md) · [Run instructions](README.md) · [Measurements](results) · [Fresh installation](replication)
+
+## The change from QGF2
+
+The [unchanged control](observer_order.py) intercepted the actual split and join operations using disposable data. QGF2 formed C = G XOR U XOR V before consent in all six trials. Denial blocked three transfers. Approval reconstructed the initial value three times. The control preserved only ordering and equality outcomes.
+
+QGF3 seals G independently into three fixed encrypted slots for the admissible pairs. Opening one requires U, V and the two corresponding witness factors. None is a share of the later C. There is no split or join of a precomputed release key. The stable relation still exists.
+
+1. **Seal.** B provides a setup encryption address. A binds a fixed padded envelope to the enrollment, seven confirmed channels, factor wraps and three slots. All witnesses deposit commitments. A retains the wrapped U inside its custody boundary.
+2. **Rest.** B's setup messages cannot authorize release. Neither endpoint has the two new return key pairs yet. No honest witness has sampled its release input.
+3. **Request.** A proposes a continuation with fresh hybrid public keys. The observer signs the exact context. The policy issues a signed deadline. A and B approve, with B committing to its own fresh return keys.
+4. **Materialize.** Each selected witness verifies the observation and both votes before sampling its 32-byte input. It encrypts the input separately to A and B, gives B its wrapped persistent factor and signs a receipt binding both ciphertexts. A and B derive C from both inputs, both receipts and the authenticated context.
+5. **Use and retire.** A locks the indispensable wrapped U under C. B authenticates it, checks the selected slot and opens the unchanged envelope. Every completed or failed transaction discards live state. One-use enforcement is local to honest custodians and their non-rolled-back journals.
+
+The key is a classical session secret. Neither a quantum state, physical location nor a special clock is inferred from it. Its role is to protect the release of a necessary factor. If that factor has already been copied, the extra protection can be bypassed.
+
+## What was observed
+
+Counts below apply separately to the primary series and a repeat on the same host with fresh local dependencies. Cases overlap in purpose. Adding them into a single success rate would obscure which assumptions were tested.
+
+| Test | Result per run | Evidence |
+|---|---|---|
+| All three pairs across seven assignments of Python and JavaScript roles | 21 exact deliveries | [Mixed roles](results/interop.json) |
+| Adverse input, cancellation, retry and abort paths | 258 expected results, 129 per engine | [Refusal stages](results/interop.json) |
+| Valid outer records with missing or corrupted inner signatures | 30 rejections | [Peer cases](results/peer.json) |
+| State and framing | 33 rejections, plus 17 regression refusals and 2 offline-third-witness successes | [Boundaries](results/boundaries.json), [regressions](results/regressions.txt) |
+| Enrollment, permit, replay, stream and retirement | 57 denials, exact 9,201-byte stream in 3 transactions | [Policy](results/controls.json) |
+| Request order, absence, decline, altered request and clone | 15 instrumented paths, plus 20 boundary refusals | [Nanosecond offsets](results/causal.json) |
+| Correct signatures followed by altered C input | 6 of 6 failed the inner tag. Unmodified C authenticated each same packet | [Interventions](results/causal.json) |
+| Device policy | 3 virtual approvals, 18 assertion controls. A copied observer key pair with no virtual UV obtained 0 of 3 permits | [Assertion cases](results/user_gate.json), [paired policy](results/custody.json) |
+| Expiry after both grants | 6 of 6 denied at the exclusive cutoff across A and B | [Amended check](results/edge.json), [initial openings](initial/edge.json) |
+
+The two engines consumed both attachment and release known answers. The Node adapter delegates HQC to the same pqcrypto implementation. Mixed wire tests use synthetic signers. Enrollment and the independently checked operator policy are Python host experiments. Wire agreement cannot establish independent correctness of the shared HQC backend.
+
+## Recoverability and the full-copy limit
+
+Let S contain the complete classical state after sealing, including all retained decryption capabilities, software credentials, journal state and any release policy under the modeled operator. Let F(S,R) be an authorized continuation using future random coins R. If an honest continuation recovers a fixed plaintext with probability p, an actor with a faithful copy of S, the same capability to authorize and access to fresh coins can run F(S,R′) with the same success distribution. It need not predict the actual future coins. An external non-copyable input or non-forkable service changes this premise. A future random nonce alone cannot do so.
+
+There is a stronger direct counterexample for this construction. The [snapshot test](controls.py) decapsulates B's object key, uses A's retained wu, obtains two wi from retained witness ticket keys and B's tickets, opens the selected slot and authenticates the unchanged object. All three pairs recovered the original bytes with zero observer requests. No signing key or new C was required for this recovery. The gate-level counterfactual used two different late keys on the same fixed relation, recovered the same data and rejected a crossed key.
+
+The 32-subset test gave the tester the object exchange secrets and independently substituted zero for missing **raw factors**. Four combinations recovered G and the plaintext, AB12, AB13, AB23 and AB123. The other 28 failed all slot attempts. Raw-factor substitutions do not prove security against arbitrary leakage. In particular, possession of a wrap plus its exchange secret reveals that factor. Sixteen additional family-loss experiments recovered the tested object and record only with all three exchange inputs. The tested signatures verified only with both genuine signing families. These are concrete tests of this implementation, with known substitutions. They establish no general hybrid security reduction.
+
+## Observations and corrections
+
+- **Timing of randomness.** Honest traces place both draws after request verification. A witness that deliberately selected its own input before the request still produced a valid release in all six position tests. A signature authenticates the value and context. It does not attest the instant of generation. Two honest fresh draws require two honest samplers. With only one honest member, freshness rests on that member and the computational assumptions.
+- **Copyable identity.** A valid software clone succeeded once for each pair. The separate operator enforced a WebAuthn assertion for the exact permit. A virtual CTAP2 authenticator with user verification disabled was rejected even with the copied observer keys. Enabling simulated verification permitted the same three pairs. This measures a software path. The [host check](results/platform.json) found no available platform UV authenticator and could not open the Windows platform crypto provider. No physical device key was created, enrolled or attested. No real human presence was tested.
+- **Fork and rollback.** A copy at rest could start a different continuation. The original signed request failed there before approval. The matched positive probe invoked the callback exactly once, the changed branch zero times. A test exception alone could have been masked by the fail-closed wrapper, so the final instrument counts calls externally. The normal ledger blocked a second spend. Copying both the previous database and an active lease bypassed this check. This demonstrates duplicate ledger consumption under rollback, without claiming a second full delivery from that branch.
+- **Deadlines.** The QGF2 distinction between countersigning and delivery initially permitted late delivery while the session was live. Review exposed this in all six endpoint tests. The amended enrolled host checks the signed cutoff as well as the lease throughout release. The [initial controls and timing rows](initial) are preserved. An early clock test also detected its own simulated rollback. It now reopens the journal before the next enrollment. Delayed retirement before a role receives the notice remains outside the local guarantee.
+- **Exposure.** A sees the original at sealing. An authorized B can retain a copy. Process isolation, memory erasure, independent operators, hardware attestation, resistance to sustained compromise, constant-time behavior and production readiness remain unverified. Restart aborts a pending transaction. Repositories, archival storage and offline recovery need a separate design.
+
+## Symbolic checks
+
+[ProVerif 2.05 model](release.pv) · [Results and controls](results/proof.json)
+
+For one fixed pair and one transaction, the model confirmed four injective correspondences and secrecy of the test message. An authorized opening was reachable. Removing the request made success unreachable. Disclosing a single prior witness with A and B, or both witnesses without A, preserved the modeled secrecy. Five weakened controls falsified their target queries, covering a missing second verification with the first signing key exposed, either forged witness return, bypass of A's gate and full static custody.
+
+The public adversary can solicit a request in the model. The observer's request event represents the trusted authorization step. Ideal protected returns stand for the hybrid letters, votes and channels. The model fixes a public context and abstracts the slot and gate by perfect constructors. It omits wire parsing, the real clock, rollback, sampling quality, the complete multi-session state machine and implementation-level leakage.
+
+## Paired cost
+
+| Series and clock, milliseconds | QGF2 median | QGF3 median | Paired difference | 95% resampling interval |
+|---|---:|---:|---:|---:|
+| Primary, full handshake to opening | 864.40 | 1,243.45 | +400.51 | 331.93 to 453.01 |
+| Repeat, full handshake to opening | 869.74 | 1,278.54 | +406.99 | 377.75 to 459.12 |
+| Primary, release only | 357.52 | 753.21 | +397.11 | 347.21 to 423.97 |
+| Repeat, release only | 363.64 | 764.59 | +397.28 | 366.45 to 432.34 |
+| Primary, including enrollment | 1,576.67 | 1,998.22 | +436.20 | 278.85 to 518.44 |
+| Repeat, including enrollment | 1,711.75 | 2,079.71 | +320.91 | 259.82 to 426.21 |
+
+The two pre-amendment series used the earlier expiry rule. Their QGF2 and QGF3 total medians were 861.78 and 1,237.32 ms, then 839.46 and 1,186.24 ms. They remain separate from the amended comparison.
+
+The matched experiment used an alternating order within 12 blocks per series and one discarded warm-up per arm. The point estimate is the median of within-block differences. The interval spans the 250th and 9,750th ordered medians from 10,000 resampled blocks, seed 7313. It describes this host and schedule. Component medians need not sum to the total median. Timing starts at the first handshake and ends at authenticated return. Release-only timing starts at the QGF2 consent callback or the QGF3 proposal. Enrollment-inclusive timing begins before constructing the enrolled operation. Neither process launch, network latency, human delay, virtual browser checks nor a deliberate rest interval enters the benchmark.
+
+| Protocol bytes per object | QGF2 | QGF3 | Change |
+|---|---:|---:|---:|
+| All generated records plus unique attachments | 529,453 | 768,397 | +45.13% |
+| Forwarded records plus one copy of each attachment | 528,877 | 744,869 | +40.84% |
+| Forwarded records plus one copy per recipient | 958,816 | 1,252,754 | +30.66% |
+| Signed enrollment, counted separately | 59,060 | 61,060 | +2,000 bytes |
+| Signed operator permit, counted separately | 39,087 | 39,087 | unchanged |
+
+The new protocol generates 56 frames, forwards 54 and uses eight attachments. Traffic includes the four new hybrid return ciphertexts. Storage operations, system headers, retried transmissions, host API calls, provisioning and independent authority distribution are outside the counts. The raw [primary](results/paired.json) and [repeat](replication/paired.json) files list every frame and its forwarding flag.
+
+## Sources and provenance
+
+The original hypothesis and architecture are by Francisco Angulo de Lafuente. The historical control uses [research.5 at commit 1d4e4d0](https://gitlab.com/lareliquia.angulo/quantum-ghost-live/-/tree/1d4e4d0061ab5dd15f9691211abc556937ad7ee7). This separate research snapshot preserves 386 historical files. The [plan](PLAN.md) SHA-256 is `41bcb37d9e40841b5d7a2152c7e85265ffc14291c8806c5fa66c21ae8c22e136`. It is a local pre-measurement record, without a third-party timestamp.
+
+The fixed components refer to [FIPS 203](https://csrc.nist.gov/pubs/fips/203/final), [FIPS 204](https://csrc.nist.gov/pubs/fips/204/final), [FIPS 205](https://csrc.nist.gov/pubs/fips/205/final), [RFC 7748](https://www.rfc-editor.org/rfc/rfc7748.html), [RFC 5869](https://www.rfc-editor.org/rfc/rfc5869.html) and [SP 800-38D](https://csrc.nist.gov/pubs/sp/800/38/d/final). [NIST's selection of HQC](https://csrc.nist.gov/News/2025/hqc-announced-as-a-4th-round-selection) does not certify the pinned provider. [RFC 9180](https://www.rfc-editor.org/rfc/rfc9180.html) supplies the KEM, KDF and AEAD design precedent. This custom three-exchange format does not claim HPKE conformance. The user-verification controls follow the [WebAuthn verification model](https://www.w3.org/TR/webauthn-3/) and the [Windows platform capability query](https://learn.microsoft.com/en-us/windows/win32/api/webauthn/nf-webauthn-webauthnisuserverifyingplatformauthenticatoravailable). The complete composition has no external certification.

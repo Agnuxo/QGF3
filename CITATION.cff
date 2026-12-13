@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: Please cite the research preprint and identify the edition used.
+title: QGF3 research edition and reproducibility materials
+authors:
+- family-names: Angulo de Lafuente
+  given-names: Francisco
+  orcid: https://orcid.org/0009-0001-1634-7063
+version: 1.0.0
+date-released: '2026-12-13'
+repository-code: https://gitlab.com/lareliquia.angulo/qgf3
+keywords:
+- conditional release
+- threshold authorization
+- transcript indistinguishability
+- distance bounding
+- Bell states
+preferred-citation:
+  type: unpublished
+  authors:
+  - family-names: Angulo de Lafuente
+    given-names: Francisco
+    orcid: https://orcid.org/0009-0001-1634-7063
+  title: 'QGF3: Request-Gated Release and the Limits of Original-Observer Authentication'
+  year: 2026
+  url: https://gitlab.com/lareliquia.angulo/qgf3/-/blob/main/paper/QGF3.pdf
+  notes: Research preprint, version 1.0.

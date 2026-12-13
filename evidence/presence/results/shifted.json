@@ -1,0 +1,158 @@
+[
+  {
+    "seed": 830701,
+    "rows": [
+      {
+        "stratum": "inner",
+        "n": 10000,
+        "accepted": {
+          "honest": [
+            9116,
+            9993
+          ],
+          "shortest": [
+            9211,
+            9863
+          ],
+          "substitution": [
+            8634,
+            9273
+          ]
+        }
+      },
+      {
+        "stratum": "shell",
+        "n": 10000,
+        "accepted": {
+          "honest": [
+            204,
+            1727
+          ],
+          "shortest": [
+            374,
+            1287
+          ],
+          "substitution": [
+            153,
+            906
+          ]
+        }
+      },
+      {
+        "stratum": "near",
+        "n": 10000,
+        "accepted": {
+          "honest": [
+            0,
+            0
+          ],
+          "shortest": [
+            0,
+            0
+          ],
+          "substitution": [
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "stratum": "far",
+        "n": 10000,
+        "accepted": {
+          "honest": [
+            0,
+            0
+          ],
+          "shortest": [
+            0,
+            0
+          ],
+          "substitution": [
+            0,
+            0
+          ]
+        }
+      }
+    ],
+    "shell_gain_pp": 15.23
+  },
+  {
+    "seed": 830702,
+    "rows": [
+      {
+        "stratum": "inner",
+        "n": 10000,
+        "accepted": {
+          "honest": [
+            9193,
+            9997
+          ],
+          "shortest": [
+            9296,
+            9878
+          ],
+          "substitution": [
+            8708,
+            9288
+          ]
+        }
+      },
+      {
+        "stratum": "shell",
+        "n": 10000,
+        "accepted": {
+          "honest": [
+            256,
+            1734
+          ],
+          "shortest": [
+            435,
+            1306
+          ],
+          "substitution": [
+            189,
+            925
+          ]
+        }
+      },
+      {
+        "stratum": "near",
+        "n": 10000,
+        "accepted": {
+          "honest": [
+            0,
+            0
+          ],
+          "shortest": [
+            0,
+            0
+          ],
+          "substitution": [
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "stratum": "far",
+        "n": 10000,
+        "accepted": {
+          "honest": [
+            0,
+            0
+          ],
+          "shortest": [
+            0,
+            0
+          ],
+          "substitution": [
+            0,
+            0
+          ]
+        }
+      }
+    ],
+    "shell_gain_pp": 14.78
+  }
+]

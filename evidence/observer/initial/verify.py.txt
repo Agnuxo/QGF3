@@ -1,0 +1,415 @@
+"""Audit raw QGF3 results with the Python standard library. No network or key material.
+Francisco Angulo de Lafuente · https://orcid.org/0009-0001-1634-7063 · MIT
+"""
+
+from pathlib import Path
+import sys, json, hashlib, itertools, subprocess
+from benchmark import ARMS, summary, payload
+
+HERE = Path(__file__).resolve().parent
+PAIRS = ("12", "13", "23")
+PLAN = "41bcb37d9e40841b5d7a2152c7e85265ffc14291c8806c5fa66c21ae8c22e136"
+
+
+def check(b, reason):
+    if not b:
+        raise ValueError(reason)
+
+
+def sha(f):
+    return hashlib.sha256(f.read_bytes()).hexdigest()
+
+
+def digest(n):
+    return hashlib.sha256(payload(n)).hexdigest()
+
+
+def validate_size(r):
+    new = r["arm"] == "QGF3"
+    frames = r["frames"]
+    att = r["attachments"]
+    selected = r["pair"]
+    check(selected in PAIRS and (r["n"] in (1, 1063, 4092)), "stratum")
+    sizes = (
+        [5911, 10231, 101, 101] * 7
+        + [5845, 14641 if new else 14461]
+        + [239] * 3
+        + [115, 235] * 3
+        + [213]
+    )
+    sizes += (
+        [11655]
+        + [11753] * 3
+        + [11775] * 3
+        + [10305, 39056] * 2
+        + [10397, 39056] * 2
+        + [171]
+        if new
+        else [223] + [261] * 3 + [315] * 3 + [39148] * 2
+    )
+    unused = "123".index(next(k for k in "123" if k not in selected))
+    check(
+        frames
+        == [[s, i not in (41 + unused, 44 + unused)] for i, s in enumerate(sizes)],
+        "wire order and forwarding",
+    )
+    check(
+        [x[1:] for x in att]
+        == [
+            [39165, 4],
+            [39117, 3],
+            [39021, 1],
+            *[[39069, 2]] * 3,
+            [77974 if new else 39001, 3],
+            [39001, 2],
+        ],
+        "fanout",
+    )
+    count = sum(n for n, flag in frames if flag)
+    stored = sum(n for _, n, _ in att)
+    values = [
+        sum(sizes) + stored,
+        count + stored,
+        count + sum(n * c for _, n, c in att),
+    ]
+    check(
+        values
+        == [r[k] for k in ("generated", "routed", "unicast")]
+        == ([768397, 744869, 1252754] if new else [529453, 528877, 958816]),
+        "traffic",
+    )
+    check(r["digest"] == digest(r["n"]) and r["consent_count"] == 4, "delivery")
+    check(
+        (r["enrollment"], r["permit"]) == (61060 if new else 59060, 39087),
+        "authority sizes",
+    )
+    check(
+        r["including_enrollment_ms"] >= r["elapsed_ms"] >= r["release_ms"] > 0
+        and r["elapsed_ms"] >= r["handshake_ms"] > 0,
+        "duration",
+    )
+
+
+def audit(folder):
+    def load(name):
+        return json.loads((folder / (name + ".json")).read_bytes())
+
+    b = load("paired")
+    check(sha(HERE / "PLAN.md") == b["plan_sha256"] == PLAN, "frozen plan")
+    check(
+        len(b["warmup"]) == 2
+        and len(b["blocks"]) == 12
+        and b["environment"]["workers"] == 4,
+        "paired blocks",
+    )
+    signer = set()
+    seen = set()
+    for i, block in enumerate(b["blocks"]):
+        check(list(block) == list(ARMS[:: 1 if i % 2 == 0 else -1]), "alternation")
+        for arm, r in block.items():
+            check(
+                (r["arm"], r["pair"], r["n"])
+                == (arm, PAIRS[i % 3], (1, 1063, 4092)[(i + i // 3) % 3]),
+                "paired schedule",
+            )
+            check(len(r["scope"]) == 64 and r["scope"] not in seen, "scope")
+            seen.add(r["scope"])
+            signer.add(r["signer"])
+            validate_size(r)
+    for arm, r in zip(ARMS, b["warmup"]):
+        check(r["arm"] == arm and r["pair"] == "12" and r["n"] == 1063, "warmup")
+        validate_size(r)
+    check(
+        len(signer) == 1 and summary(b["blocks"]) == b["summary"], "paired statistics"
+    )
+    old = load("order2")
+    check(
+        len(old) == 6
+        and [r["pair"] for r in old] == [i for i in PAIRS for _ in range(2)],
+        "old pairs",
+    )
+    for j, r in enumerate(old):
+        expect = ["A split C"] + (
+            ["consent allowed", "B reconstructed matching C", "payload verified"]
+            if j % 2
+            else ["consent denied", "operation refused"]
+        )
+        check(
+            r["events"] == expect and r["approval_count"] == 4 * (j % 2),
+            "historical chronology",
+        )
+    c = load("causal")
+    check(
+        len(c["paths"]) == 15
+        and {(r["pair"], r["mode"]) for r in c["paths"]}
+        == set(
+            itertools.product(PAIRS, ("silent", "decline", "allow", "clone", "changed"))
+        ),
+        "path matrix",
+    )
+    for row in c["paths"]:
+        names, times = zip(*row["events_ns"])
+        check(
+            tuple(sorted(times)) == times
+            and min(times) >= 0
+            and names[:2] == ("sealed", "rest")
+            and names[-1] == "retired",
+            "time order",
+        )
+        opened = row["mode"] in ("allow", "clone")
+        check(row["opened"] == opened, "observed path")
+        if opened:
+            for i in row["pair"]:
+                chain = [
+                    "rest",
+                    "observer request verified",
+                    "permit issued",
+                    "A verified request",
+                    i + " verified A+B",
+                    i + " drew secret",
+                    "A derived C",
+                    "A locked U",
+                    "B derived C",
+                    "B authenticated U",
+                    "B opened",
+                    "retired",
+                ]
+                ix = [names.index(x) for x in chain]
+                check(
+                    ix == sorted(ix) and len(names) == 15 and len(set(names)) == 15,
+                    "release causality",
+                )
+        else:
+            check(
+                names[2:-1] == (("declined",) if row["mode"] == "decline" else ()),
+                "release on refusal",
+            )
+    check(
+        len(c["prior"]) == 3
+        and {r["pair"] for r in c["prior"]} == set(PAIRS)
+        and all(
+            r["requests"] == 0
+            and r["static_recovered"]
+            and r["distinct_keys"]
+            and r["cross_key_blocked"]
+            and r["locked_openings"] == r["missing_draws_blocked"] == 2
+            for r in c["prior"]
+        ),
+        "counterexamples",
+    )
+    check(
+        {(t["pair"], t["changed"]) for t in c["interventions"]}
+        == {(p, i) for p in PAIRS for i in p}
+        and len(c["interventions"]) == 6
+        and all(
+            t["tag_failure"]
+            and t["agreed_before_change"]
+            and t["correct_key_authenticates"]
+            for t in c["interventions"]
+        ),
+        "causal substitution",
+    )
+    check(
+        len(set(c["denied"])) == 20
+        and {
+            "change recipient",
+            "sign object",
+            "change observer",
+            "ended A lease",
+            "simultaneous authorization",
+            "no lease on restart",
+            "A retired after grants",
+        }
+        <= set(c["denied"]),
+        "observer denials",
+    )
+    cp = load("custody")
+    check(
+        len(cp["forks"]) == 3
+        and {x["pair"] for x in cp["forks"]} == set(PAIRS)
+        and all(
+            all(
+                x[k]
+                for k in (
+                    "same_prior",
+                    "fork_rejected",
+                    "original_opened",
+                    "duplicate_spend_rejected",
+                    "reopened_lease_rejected",
+                    "rolled_back_ledger_accepted",
+                )
+            )
+            for x in cp["forks"]
+        ),
+        "fork experiment",
+    )
+    check(
+        len(cp["policy"]) == 6
+        and {(r["pair"], r["virtual_uv"]) for r in cp["policy"]}
+        == set(itertools.product(PAIRS, (False, True)))
+        and all(
+            r["cloned_observer"]
+            and r["opened"] == r["virtual_uv"]
+            and r["permits"] == int(r["opened"])
+            for r in cp["policy"]
+        ),
+        "policy with clone",
+    )
+    ctrl = load("controls")
+    check(
+        set(ctrl["coalitions"])
+        == {
+            "".join(a for i, a in enumerate("AB123") if j >> i & 1) or "none"
+            for j in range(32)
+        },
+        "32 subsets",
+    )
+    for s, hits in ctrl["coalitions"].items():
+        check(hits == [p for p in PAIRS if set("AB" + p) <= set(s)], "static threshold")
+    check(
+        len(ctrl["loss"]) == len({r["loss"] for r in ctrl["loss"]}) == 16, "loss cases"
+    )
+    for t in ctrl["loss"]:
+        s = set(t["loss"])
+        check(
+            t["record"] == t["object"] == (set("LHX") <= s)
+            and t["dual_signature"] == (set("LS") <= s),
+            "primitive loss",
+        )
+    check(
+        len(ctrl["denied"]) == 57
+        and all(ctrl["denied"].values())
+        and [r["n"] for r in ctrl["stream"]] == [4092, 4092, 1017],
+        "lifecycle",
+    )
+    mixed = load("interop")
+    pos, neg = mixed["positive"], mixed["negative"]
+    check(
+        len(pos) == 21
+        and {(r["js_roles"], r["witnesses"]) for r in pos}
+        == set(itertools.product(("", "A", "B", "123", "A13", "B2", "AB123"), PAIRS)),
+        "interop positives",
+    )
+    check(
+        all(
+            r["bytes"] == 768397
+            and r["payload"] == (1, 1063, 4092)[PAIRS.index(r["witnesses"])]
+            and r["sha256"] == digest(r["payload"])
+            for r in pos
+        ),
+        "mixed payloads",
+    )
+    sets = [{r["case"] for r in neg if r["js"] == flag} for flag in (True, False)]
+    check(
+        len(neg) == 258
+        and len(sets[0]) == 129
+        and sets[0] == sets[1]
+        and all(x["expected"] == x["observed"] for x in neg),
+        "mixed refusals",
+    )
+    check(
+        {
+            "observer-primary",
+            "observer-counter",
+            "no-request",
+            "no-request-13",
+            "no-request-23",
+            "stale-request",
+            "oneB",
+            "none",
+            "one",
+            "gate",
+            "downgrade1",
+            "downgrade2",
+            "twice",
+            "duplicate",
+        }
+        <= sets[0],
+        "missing control",
+    )
+    check(
+        len(load("peer")) == 30
+        and {(r["source"], r["change"], r["js"]) for r in load("peer")}
+        == set(
+            itertools.product("AB123", ("omit", "primary", "counter"), (True, False))
+        ),
+        "valid outer, bad inner",
+    )
+    check(len(set(load("boundaries"))) == 33, "boundaries")
+    txt = (folder / "regressions.txt").read_text()
+    check(txt.count("Blocked ") == 17 and txt.count("Passed ") == 2, "regressions")
+    proof = load("proof")
+    check(
+        proof["model_sha256"] == sha(HERE / "release.pv")
+        and len(proof["baseline"]) == 6
+        and all(
+            a.endswith("is false." if i == 5 else "is true.")
+            for i, a in enumerate(proof["baseline"])
+        ),
+        "symbolic queries",
+    )
+    check(
+        len(proof["controls"]) == 8
+        and all(
+            v.endswith(
+                "is true."
+                if k in ("veto", "only_one_prior_witness", "both_W_without_A")
+                else "is false."
+            )
+            for k, v in proof["controls"].items()
+        ),
+        "symbolic controls",
+    )
+    uv = load("user_gate")
+    check(
+        not uv["physical"]
+        and [t["pair"] for t in uv["rows"]] == list(PAIRS)
+        and all(t["verified"] and len(set(t["blocked"])) == 6 for t in uv["rows"]),
+        "virtual device",
+    )
+    check(not load("platform")["physical_custody_verified"], "device evidence")
+    for name in ("node-vector", "python-vector", "node-release", "python-release"):
+        check(
+            (folder / (name + ".txt")).read_text().startswith("PASS"), "vector receipt"
+        )
+    if (folder / "code.json").exists():
+        hashes = load("code")
+        check(
+            len(hashes) == 32
+            and all(
+                Path(name).name == name and sha(HERE / name) == d
+                for name, d in hashes.items()
+            ),
+            "clean code identity",
+        )
+    print(
+        "PASS",
+        folder.name,
+        "21 approved, 258 adverse cases, 6 live-key interventions, paired medians",
+        *[round(b["summary"]["elapsed_ms"][k], 3) for k in ARMS],
+    )
+
+
+if __name__ == "__main__":
+    if len(sys.argv) > 1:
+        audit(Path(sys.argv[1]))
+    else:
+        for folder in ("results", "replication"):
+            audit(HERE / folder)
+        lines = (HERE / "research5.sha256").read_text().splitlines()
+        for line in lines:
+            hash_, key = line.split("  ", 1)
+            check(sha(HERE.parent / key) == hash_, "historical change " + key)
+        check(len(lines) == 386, "historical inventory")
+        subprocess.run(
+            [
+                sys.executable,
+                "-B",
+                "-c",
+                "import sys;from pathlib import Path;from verify import audit;audit(Path(sys.argv[1]))",
+                str(HERE / "baseline"),
+            ],
+            cwd=HERE.parent / "performance",
+            check=True,
+        )
+        print("PASS historical 386 files and fresh QGF2 replay")

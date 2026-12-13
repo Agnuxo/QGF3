@@ -1,0 +1,212 @@
+{
+  "project": "Quantum Ghost Live",
+  "profile": "QGF3",
+  "version": "3.0.0-research.1",
+  "author": "Francisco Angulo de Lafuente",
+  "orcid": "https://orcid.org/0009-0001-1634-7063",
+  "license": "MIT",
+  "created_utc": "2026-12-13T11:49:03.850578+00:00",
+  "status": "Private research snapshot verified locally. No public release or external certification.",
+  "git": {
+    "branch": "research/qgf3-observer-20261213",
+    "commit": "4be65d37f85fe0048c6499e833ff451889f54492",
+    "parent": "1d4e4d0061ab5dd15f9691211abc556937ad7ee7",
+    "clean": true
+  },
+  "file_sha256": {
+    "Quantum-Ghost-Live-QGF3.zip": "f9e1be51130c4a854a9889769dfebef51649b1d560b4ec81ef93cc319945902f",
+    "QGF3-Research-Brief.pdf": "3d0a45591e47d663bbd75fae570453e2a3bf37c0d23b8448a3c05d3b4cb9f847"
+  },
+  "archive_bytes": 92035407,
+  "manifest_sha256": "61cfc426a9347c61cba46ce6756a63ded70b7db291590c53edbb96e7ce3ed949",
+  "unsigned_manifest_entries": 496,
+  "archive_files": 497,
+  "unchanged_historical_entries": 386,
+  "plan_sha256": "41bcb37d9e40841b5d7a2152c7e85265ffc14291c8806c5fa66c21ae8c22e136",
+  "amendment_sha256": "0c45975de86492fc99005083b3df32e7556e5dc60ad14d1277840edd23740367",
+  "primary": {
+    "mixed": 21,
+    "adverse": 258,
+    "test_cases_per_engine": 129,
+    "pairs": 12,
+    "latency_ms": {
+      "elapsed_ms": {
+        "QGF2": 864.4031,
+        "QGF3": 1243.45085,
+        "paired_difference": 400.5105,
+        "interval": [
+          331.93240000000003,
+          453.00905
+        ]
+      },
+      "release_ms": {
+        "QGF2": 357.51890000000003,
+        "QGF3": 753.21045,
+        "paired_difference": 397.10544999999996,
+        "interval": [
+          347.2053,
+          423.97024999999996
+        ]
+      },
+      "including_enrollment_ms": {
+        "QGF2": 1576.6741,
+        "QGF3": 1998.2211499999999,
+        "paired_difference": 436.19955000000004,
+        "interval": [
+          278.85429999999997,
+          518.4370500000001
+        ]
+      },
+      "handshake_ms": {
+        "QGF2": 485.767,
+        "QGF3": 484.38675,
+        "paired_difference": 0.45249999999998636,
+        "interval": [
+          -18.067049999999995,
+          23.748400000000032
+        ]
+      }
+    },
+    "closure_checks": 6,
+    "tag_controls": 6,
+    "environment": {
+      "os": "Windows",
+      "machine": "AMD64",
+      "python": "3.13.7",
+      "crypto": "51.0.1",
+      "pqcrypto": "1.0.0",
+      "node": "v22.18.0",
+      "provider_sha256": "7234b6794f4bbe737737377885adcc25c87b0c3b437b8cad99eabf2272c54d02",
+      "workers": 4
+    }
+  },
+  "replication": {
+    "mixed": 21,
+    "adverse": 258,
+    "test_cases_per_engine": 129,
+    "pairs": 12,
+    "latency_ms": {
+      "elapsed_ms": {
+        "QGF2": 869.7449,
+        "QGF3": 1278.5437,
+        "paired_difference": 406.98929999999996,
+        "interval": [
+          377.75059999999996,
+          459.1196
+        ]
+      },
+      "release_ms": {
+        "QGF2": 363.6402,
+        "QGF3": 764.5918999999999,
+        "paired_difference": 397.28075,
+        "interval": [
+          366.44624999999996,
+          432.34215
+        ]
+      },
+      "including_enrollment_ms": {
+        "QGF2": 1711.7516999999998,
+        "QGF3": 2079.7129999999997,
+        "paired_difference": 320.91234999999995,
+        "interval": [
+          259.8237499999999,
+          426.21439999999996
+        ]
+      },
+      "handshake_ms": {
+        "QGF2": 482.56965,
+        "QGF3": 499.53655000000003,
+        "paired_difference": 20.370950000000022,
+        "interval": [
+          1.7427999999999884,
+          34.09394999999998
+        ]
+      }
+    },
+    "closure_checks": 6,
+    "tag_controls": 6,
+    "environment": {
+      "os": "Windows",
+      "machine": "AMD64",
+      "python": "3.13.7",
+      "crypto": "51.0.1",
+      "pqcrypto": "1.0.0",
+      "node": "v22.18.0",
+      "provider_sha256": "7234b6794f4bbe737737377885adcc25c87b0c3b437b8cad99eabf2272c54d02",
+      "workers": 4
+    }
+  },
+  "extracted_checks": {
+    "root": {
+      "exit_code": 0,
+      "output_sha256": "652efb6adf25ccedd9047d295891233edad3c2e56713761a44a828a2936a3108"
+    },
+    "observer": {
+      "exit_code": 0,
+      "output_sha256": "062c5ceb579368c77887e4b01364c911f65b64eae8920df232ddd4877061e84c"
+    },
+    "historical": {
+      "exit_code": 0,
+      "output_sha256": "e0bea8f9765dc494ac7f8f84c6e707996dade40498a9387277a85374bcbb73e1"
+    },
+    "py-attachment": {
+      "exit_code": 0,
+      "output_sha256": "0577daebc6339312891f43a7caecf0eae4177e4c35dad27a3957e6e6006dda05"
+    },
+    "node-attachment": {
+      "exit_code": 0,
+      "output_sha256": "4eed97af8403597f0358c1f63e2440f229f7d228dbbed6a54713ca7847642bee"
+    },
+    "py-late": {
+      "exit_code": 0,
+      "output_sha256": "ccc7e9dd8bcd3739ae10687fa49692ecc5173598e64754a5b69be5958b6aa2d9"
+    },
+    "node-late": {
+      "exit_code": 0,
+      "output_sha256": "0852d27b08f437d6de38b166dd7c9f40aab9d4bbee2522911dc050f7d1a8b035"
+    },
+    "proof": {
+      "exit_code": 0,
+      "output_sha256": "460cac1d61a6e1945e4e141d8d7690b74cc6f1e3ba35259d2211b641b7a4dcb0"
+    },
+    "matrix-smoke": {
+      "exit_code": 0,
+      "output_sha256": "3b90b304d9c0134cff28cc55ec96f93ace06dafd8e3dff5bb470c5bcf88aaa01"
+    },
+    "edge": {
+      "exit_code": 0,
+      "output_sha256": "850b7be1e4c098fc05e5e3845052f89e993ca9f2bf9ff09864dcb558358e13d2"
+    },
+    "custody": {
+      "exit_code": 0,
+      "output_sha256": "2c184eb8447d6f58808cc9d4c193c0a37cd4eb104cf9ca8941853639f8517105"
+    },
+    "causal": {
+      "exit_code": 0,
+      "output_sha256": "15a543d47ee16f331711afb831ad330e21542009fdff8310428efcc3949aed64"
+    }
+  },
+  "assumptions": [
+    "Trusted software authorities, protected clock and non-rollback journal, honest sampling for each claimed fresh input.",
+    "The three KEM families and two signature families are required. No security reduction for the composition."
+  ],
+  "negative_results": [
+    "Full prior custody recovers the object without a request.",
+    "A copied software observer identity works with ordinary laboratory policy.",
+    "Rollback plus a copied live lease defeats ledger uniqueness.",
+    "A malicious witness can preselect its own input.",
+    "Virtual CTAP2 is not evidence of physical custody."
+  ],
+  "physical": {
+    "platform": "win32",
+    "enrolled_actual_user": false,
+    "created_device_key": false,
+    "physical_custody_verified": false,
+    "platform_uv_available": false,
+    "webauthn_api": 2,
+    "platform_provider_opened": false,
+    "tpm_version_code": null
+  },
+  "shared_hqc": true,
+  "external_messages_sent": 0
+}

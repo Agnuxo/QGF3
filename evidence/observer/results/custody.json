@@ -1,0 +1,78 @@
+{
+  "forks": [
+    {
+      "pair": "12",
+      "same_prior": true,
+      "fork_rejected": true,
+      "approval_calls": 0,
+      "original_opened": true,
+      "duplicate_spend_rejected": true,
+      "reopened_lease_rejected": true,
+      "rolled_back_ledger_accepted": true
+    },
+    {
+      "pair": "13",
+      "same_prior": true,
+      "fork_rejected": true,
+      "approval_calls": 0,
+      "original_opened": true,
+      "duplicate_spend_rejected": true,
+      "reopened_lease_rejected": true,
+      "rolled_back_ledger_accepted": true
+    },
+    {
+      "pair": "23",
+      "same_prior": true,
+      "fork_rejected": true,
+      "approval_calls": 0,
+      "original_opened": true,
+      "duplicate_spend_rejected": true,
+      "reopened_lease_rejected": true,
+      "rolled_back_ledger_accepted": true
+    }
+  ],
+  "policy": [
+    {
+      "pair": "12",
+      "cloned_observer": true,
+      "virtual_uv": false,
+      "permits": 0,
+      "opened": false
+    },
+    {
+      "pair": "12",
+      "cloned_observer": true,
+      "virtual_uv": true,
+      "permits": 1,
+      "opened": true
+    },
+    {
+      "pair": "13",
+      "cloned_observer": true,
+      "virtual_uv": false,
+      "permits": 0,
+      "opened": false
+    },
+    {
+      "pair": "13",
+      "cloned_observer": true,
+      "virtual_uv": true,
+      "permits": 1,
+      "opened": true
+    },
+    {
+      "pair": "23",
+      "cloned_observer": true,
+      "virtual_uv": false,
+      "permits": 0,
+      "opened": false
+    },
+    {
+      "pair": "23",
+      "cloned_observer": true,
+      "virtual_uv": true,
+      "permits": 1,
+      "opened": true
+    }
+  ]
+}

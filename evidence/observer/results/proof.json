@@ -1,0 +1,21 @@
+{
+  "model_sha256": "bb6b2dc3632a16eedbb9433b147310e686dcdc8dee151d096dea53ac2003924a",
+  "baseline": [
+    "RESULT inj-event(opened(z_3,l_1,r_1)) ==> inj-event(request(z_3)) is true.",
+    "RESULT inj-event(materialized(z_3,l_1,r_1)) ==> inj-event(left(z_3,l_1)) is true.",
+    "RESULT inj-event(materialized(z_3,l_1,r_1)) ==> inj-event(right(z_3,r_1)) is true.",
+    "RESULT inj-event(opened(z_3,l_1,r_1)) ==> inj-event(materialized(z_3,l_1,r_1)) is true.",
+    "RESULT not attacker(message[]) is true.",
+    "RESULT not event(success) is false."
+  ],
+  "controls": {
+    "veto": "RESULT not event(success) is true.",
+    "ignore_second_with_first_exposed": "RESULT inj-event(opened(z_3,l_1,r_1)) ==> inj-event(request(z_3)) is false.",
+    "forged_left_return": "RESULT inj-event(materialized(z_3,l_1,r_1)) ==> inj-event(left(z_3,l_1)) is false.",
+    "forged_right_return": "RESULT inj-event(materialized(z_3,l_1,r_1)) ==> inj-event(right(z_3,r_1)) is false.",
+    "bypass_A_gate": "RESULT inj-event(opened(z_3,l_1,r_1)) ==> inj-event(materialized(z_3,l_1,r_1)) is false.",
+    "static_quorum": "RESULT not attacker(message[]) is false.",
+    "only_one_prior_witness": "RESULT not attacker(message[]) is true.",
+    "both_W_without_A": "RESULT not attacker(message[]) is true."
+  }
+}

@@ -1,0 +1,1331 @@
+{
+  "two_faults": [
+    {
+      "bad": [
+        0,
+        1
+      ],
+      "delayed": false,
+      "failed_pairs": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "upper_mm": [
+        17533,
+        17533,
+        17809,
+        17809,
+        17809,
+        17809,
+        15110,
+        15110
+      ],
+      "max_rule": true,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        0,
+        2
+      ],
+      "delayed": false,
+      "failed_pairs": [
+        [
+          0,
+          7
+        ]
+      ],
+      "upper_mm": [
+        17533,
+        20145,
+        17533,
+        17809,
+        17809,
+        17809,
+        15110,
+        15110
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        0,
+        3
+      ],
+      "delayed": false,
+      "failed_pairs": [
+        [
+          0,
+          7
+        ]
+      ],
+      "upper_mm": [
+        17533,
+        20145,
+        17809,
+        17533,
+        17809,
+        17809,
+        15110,
+        15110
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        0,
+        4
+      ],
+      "delayed": false,
+      "failed_pairs": [
+        [
+          0,
+          7
+        ]
+      ],
+      "upper_mm": [
+        17533,
+        20145,
+        17809,
+        17809,
+        17533,
+        17809,
+        15110,
+        15110
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        0,
+        5
+      ],
+      "delayed": false,
+      "failed_pairs": [
+        [
+          0,
+          7
+        ]
+      ],
+      "upper_mm": [
+        17533,
+        20145,
+        17809,
+        17809,
+        17809,
+        17533,
+        15110,
+        15110
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        0,
+        6
+      ],
+      "delayed": false,
+      "failed_pairs": [
+        [
+          0,
+          7
+        ]
+      ],
+      "upper_mm": [
+        17533,
+        20145,
+        17809,
+        17809,
+        17809,
+        17809,
+        17533,
+        15110
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        0,
+        7
+      ],
+      "delayed": false,
+      "failed_pairs": [],
+      "upper_mm": [
+        17533,
+        20145,
+        17809,
+        17809,
+        17809,
+        17809,
+        15110,
+        17533
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        1,
+        2
+      ],
+      "delayed": false,
+      "failed_pairs": [
+        [
+          1,
+          6
+        ]
+      ],
+      "upper_mm": [
+        20145,
+        17533,
+        17533,
+        17809,
+        17809,
+        17809,
+        15110,
+        15110
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        1,
+        3
+      ],
+      "delayed": false,
+      "failed_pairs": [
+        [
+          1,
+          6
+        ]
+      ],
+      "upper_mm": [
+        20145,
+        17533,
+        17809,
+        17533,
+        17809,
+        17809,
+        15110,
+        15110
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        1,
+        4
+      ],
+      "delayed": false,
+      "failed_pairs": [
+        [
+          1,
+          6
+        ]
+      ],
+      "upper_mm": [
+        20145,
+        17533,
+        17809,
+        17809,
+        17533,
+        17809,
+        15110,
+        15110
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        1,
+        5
+      ],
+      "delayed": false,
+      "failed_pairs": [
+        [
+          1,
+          6
+        ]
+      ],
+      "upper_mm": [
+        20145,
+        17533,
+        17809,
+        17809,
+        17809,
+        17533,
+        15110,
+        15110
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        1,
+        6
+      ],
+      "delayed": false,
+      "failed_pairs": [],
+      "upper_mm": [
+        20145,
+        17533,
+        17809,
+        17809,
+        17809,
+        17809,
+        17533,
+        15110
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        1,
+        7
+      ],
+      "delayed": false,
+      "failed_pairs": [
+        [
+          1,
+          6
+        ]
+      ],
+      "upper_mm": [
+        20145,
+        17533,
+        17809,
+        17809,
+        17809,
+        17809,
+        15110,
+        17533
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        2,
+        3
+      ],
+      "delayed": false,
+      "failed_pairs": [],
+      "upper_mm": [
+        20145,
+        20145,
+        17533,
+        17533,
+        17809,
+        17809,
+        15110,
+        15110
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        2,
+        4
+      ],
+      "delayed": false,
+      "failed_pairs": [],
+      "upper_mm": [
+        20145,
+        20145,
+        17533,
+        17809,
+        17533,
+        17809,
+        15110,
+        15110
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        2,
+        5
+      ],
+      "delayed": false,
+      "failed_pairs": [],
+      "upper_mm": [
+        20145,
+        20145,
+        17533,
+        17809,
+        17809,
+        17533,
+        15110,
+        15110
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        2,
+        6
+      ],
+      "delayed": false,
+      "failed_pairs": [],
+      "upper_mm": [
+        20145,
+        20145,
+        17533,
+        17809,
+        17809,
+        17809,
+        17533,
+        15110
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        2,
+        7
+      ],
+      "delayed": false,
+      "failed_pairs": [],
+      "upper_mm": [
+        20145,
+        20145,
+        17533,
+        17809,
+        17809,
+        17809,
+        15110,
+        17533
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        3,
+        4
+      ],
+      "delayed": false,
+      "failed_pairs": [],
+      "upper_mm": [
+        20145,
+        20145,
+        17809,
+        17533,
+        17533,
+        17809,
+        15110,
+        15110
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        3,
+        5
+      ],
+      "delayed": false,
+      "failed_pairs": [],
+      "upper_mm": [
+        20145,
+        20145,
+        17809,
+        17533,
+        17809,
+        17533,
+        15110,
+        15110
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        3,
+        6
+      ],
+      "delayed": false,
+      "failed_pairs": [],
+      "upper_mm": [
+        20145,
+        20145,
+        17809,
+        17533,
+        17809,
+        17809,
+        17533,
+        15110
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        3,
+        7
+      ],
+      "delayed": false,
+      "failed_pairs": [],
+      "upper_mm": [
+        20145,
+        20145,
+        17809,
+        17533,
+        17809,
+        17809,
+        15110,
+        17533
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        4,
+        5
+      ],
+      "delayed": false,
+      "failed_pairs": [],
+      "upper_mm": [
+        20145,
+        20145,
+        17809,
+        17809,
+        17533,
+        17533,
+        15110,
+        15110
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        4,
+        6
+      ],
+      "delayed": false,
+      "failed_pairs": [],
+      "upper_mm": [
+        20145,
+        20145,
+        17809,
+        17809,
+        17533,
+        17809,
+        17533,
+        15110
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        4,
+        7
+      ],
+      "delayed": false,
+      "failed_pairs": [],
+      "upper_mm": [
+        20145,
+        20145,
+        17809,
+        17809,
+        17533,
+        17809,
+        15110,
+        17533
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        5,
+        6
+      ],
+      "delayed": false,
+      "failed_pairs": [],
+      "upper_mm": [
+        20145,
+        20145,
+        17809,
+        17809,
+        17809,
+        17533,
+        17533,
+        15110
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        5,
+        7
+      ],
+      "delayed": false,
+      "failed_pairs": [],
+      "upper_mm": [
+        20145,
+        20145,
+        17809,
+        17809,
+        17809,
+        17533,
+        15110,
+        17533
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        6,
+        7
+      ],
+      "delayed": false,
+      "failed_pairs": [],
+      "upper_mm": [
+        20145,
+        20145,
+        17809,
+        17809,
+        17809,
+        17809,
+        17533,
+        17533
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        0,
+        1
+      ],
+      "delayed": true,
+      "failed_pairs": [],
+      "upper_mm": [
+        17533,
+        17533,
+        17809,
+        17809,
+        17809,
+        17809,
+        17533,
+        17533
+      ],
+      "max_rule": true,
+      "v1": true,
+      "v2": true
+    },
+    {
+      "bad": [
+        0,
+        2
+      ],
+      "delayed": true,
+      "failed_pairs": [],
+      "upper_mm": [
+        17533,
+        20145,
+        17533,
+        17809,
+        17809,
+        17809,
+        17533,
+        17533
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        0,
+        3
+      ],
+      "delayed": true,
+      "failed_pairs": [],
+      "upper_mm": [
+        17533,
+        20145,
+        17809,
+        17533,
+        17809,
+        17809,
+        17533,
+        17533
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        0,
+        4
+      ],
+      "delayed": true,
+      "failed_pairs": [],
+      "upper_mm": [
+        17533,
+        20145,
+        17809,
+        17809,
+        17533,
+        17809,
+        17533,
+        17533
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        0,
+        5
+      ],
+      "delayed": true,
+      "failed_pairs": [],
+      "upper_mm": [
+        17533,
+        20145,
+        17809,
+        17809,
+        17809,
+        17533,
+        17533,
+        17533
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        0,
+        6
+      ],
+      "delayed": true,
+      "failed_pairs": [],
+      "upper_mm": [
+        17533,
+        20145,
+        17809,
+        17809,
+        17809,
+        17809,
+        17533,
+        17533
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        0,
+        7
+      ],
+      "delayed": true,
+      "failed_pairs": [],
+      "upper_mm": [
+        17533,
+        20145,
+        17809,
+        17809,
+        17809,
+        17809,
+        17533,
+        17533
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        1,
+        2
+      ],
+      "delayed": true,
+      "failed_pairs": [],
+      "upper_mm": [
+        20145,
+        17533,
+        17533,
+        17809,
+        17809,
+        17809,
+        17533,
+        17533
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        1,
+        3
+      ],
+      "delayed": true,
+      "failed_pairs": [],
+      "upper_mm": [
+        20145,
+        17533,
+        17809,
+        17533,
+        17809,
+        17809,
+        17533,
+        17533
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        1,
+        4
+      ],
+      "delayed": true,
+      "failed_pairs": [],
+      "upper_mm": [
+        20145,
+        17533,
+        17809,
+        17809,
+        17533,
+        17809,
+        17533,
+        17533
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        1,
+        5
+      ],
+      "delayed": true,
+      "failed_pairs": [],
+      "upper_mm": [
+        20145,
+        17533,
+        17809,
+        17809,
+        17809,
+        17533,
+        17533,
+        17533
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        1,
+        6
+      ],
+      "delayed": true,
+      "failed_pairs": [],
+      "upper_mm": [
+        20145,
+        17533,
+        17809,
+        17809,
+        17809,
+        17809,
+        17533,
+        17533
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        1,
+        7
+      ],
+      "delayed": true,
+      "failed_pairs": [],
+      "upper_mm": [
+        20145,
+        17533,
+        17809,
+        17809,
+        17809,
+        17809,
+        17533,
+        17533
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        2,
+        3
+      ],
+      "delayed": true,
+      "failed_pairs": [],
+      "upper_mm": [
+        20145,
+        20145,
+        17533,
+        17533,
+        17809,
+        17809,
+        17533,
+        17533
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        2,
+        4
+      ],
+      "delayed": true,
+      "failed_pairs": [],
+      "upper_mm": [
+        20145,
+        20145,
+        17533,
+        17809,
+        17533,
+        17809,
+        17533,
+        17533
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        2,
+        5
+      ],
+      "delayed": true,
+      "failed_pairs": [],
+      "upper_mm": [
+        20145,
+        20145,
+        17533,
+        17809,
+        17809,
+        17533,
+        17533,
+        17533
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        2,
+        6
+      ],
+      "delayed": true,
+      "failed_pairs": [],
+      "upper_mm": [
+        20145,
+        20145,
+        17533,
+        17809,
+        17809,
+        17809,
+        17533,
+        17533
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        2,
+        7
+      ],
+      "delayed": true,
+      "failed_pairs": [],
+      "upper_mm": [
+        20145,
+        20145,
+        17533,
+        17809,
+        17809,
+        17809,
+        17533,
+        17533
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        3,
+        4
+      ],
+      "delayed": true,
+      "failed_pairs": [],
+      "upper_mm": [
+        20145,
+        20145,
+        17809,
+        17533,
+        17533,
+        17809,
+        17533,
+        17533
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        3,
+        5
+      ],
+      "delayed": true,
+      "failed_pairs": [],
+      "upper_mm": [
+        20145,
+        20145,
+        17809,
+        17533,
+        17809,
+        17533,
+        17533,
+        17533
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        3,
+        6
+      ],
+      "delayed": true,
+      "failed_pairs": [],
+      "upper_mm": [
+        20145,
+        20145,
+        17809,
+        17533,
+        17809,
+        17809,
+        17533,
+        17533
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        3,
+        7
+      ],
+      "delayed": true,
+      "failed_pairs": [],
+      "upper_mm": [
+        20145,
+        20145,
+        17809,
+        17533,
+        17809,
+        17809,
+        17533,
+        17533
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        4,
+        5
+      ],
+      "delayed": true,
+      "failed_pairs": [],
+      "upper_mm": [
+        20145,
+        20145,
+        17809,
+        17809,
+        17533,
+        17533,
+        17533,
+        17533
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        4,
+        6
+      ],
+      "delayed": true,
+      "failed_pairs": [],
+      "upper_mm": [
+        20145,
+        20145,
+        17809,
+        17809,
+        17533,
+        17809,
+        17533,
+        17533
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        4,
+        7
+      ],
+      "delayed": true,
+      "failed_pairs": [],
+      "upper_mm": [
+        20145,
+        20145,
+        17809,
+        17809,
+        17533,
+        17809,
+        17533,
+        17533
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        5,
+        6
+      ],
+      "delayed": true,
+      "failed_pairs": [],
+      "upper_mm": [
+        20145,
+        20145,
+        17809,
+        17809,
+        17809,
+        17533,
+        17533,
+        17533
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        5,
+        7
+      ],
+      "delayed": true,
+      "failed_pairs": [],
+      "upper_mm": [
+        20145,
+        20145,
+        17809,
+        17809,
+        17809,
+        17533,
+        17533,
+        17533
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    },
+    {
+      "bad": [
+        6,
+        7
+      ],
+      "delayed": true,
+      "failed_pairs": [],
+      "upper_mm": [
+        20145,
+        20145,
+        17809,
+        17809,
+        17809,
+        17809,
+        17533,
+        17533
+      ],
+      "max_rule": false,
+      "v1": false,
+      "v2": false
+    }
+  ],
+  "utc_boundary": [
+    {
+      "role": 0,
+      "from_issue_ns": 3000000,
+      "accepted": true
+    },
+    {
+      "role": 0,
+      "from_issue_ns": 3000001,
+      "accepted": false
+    },
+    {
+      "role": 1,
+      "from_issue_ns": 3000000,
+      "accepted": true
+    },
+    {
+      "role": 1,
+      "from_issue_ns": 3000001,
+      "accepted": false
+    },
+    {
+      "role": 2,
+      "from_issue_ns": 3000000,
+      "accepted": true
+    },
+    {
+      "role": 2,
+      "from_issue_ns": 3000001,
+      "accepted": false
+    },
+    {
+      "role": 3,
+      "from_issue_ns": 3000000,
+      "accepted": true
+    },
+    {
+      "role": 3,
+      "from_issue_ns": 3000001,
+      "accepted": false
+    },
+    {
+      "role": 4,
+      "from_issue_ns": 3000000,
+      "accepted": true
+    },
+    {
+      "role": 4,
+      "from_issue_ns": 3000001,
+      "accepted": false
+    },
+    {
+      "role": 5,
+      "from_issue_ns": 3000000,
+      "accepted": true
+    },
+    {
+      "role": 5,
+      "from_issue_ns": 3000001,
+      "accepted": false
+    },
+    {
+      "role": 6,
+      "from_issue_ns": 3000000,
+      "accepted": true
+    },
+    {
+      "role": 6,
+      "from_issue_ns": 3000001,
+      "accepted": false
+    },
+    {
+      "role": 7,
+      "from_issue_ns": 3000000,
+      "accepted": true
+    },
+    {
+      "role": 7,
+      "from_issue_ns": 3000001,
+      "accepted": false
+    },
+    {
+      "role": 8,
+      "from_issue_ns": 3000000,
+      "accepted": true
+    },
+    {
+      "role": 8,
+      "from_issue_ns": 3000001,
+      "accepted": false
+    }
+  ]
+}

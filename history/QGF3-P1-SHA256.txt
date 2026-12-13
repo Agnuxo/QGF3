@@ -1,0 +1,3 @@
+b6d7afe3e0d7ba120a406bac7590e945b031e7660c4e4b0dc07207d953b943c9  Quantum-Ghost-QGF3-P1.zip
+96d8f2b4a8ba41049631c2751dcb8a7724cec774b9ecbaecd04b989254511f4d  QGF3-P1-Research.pdf
+6ea456e2908028fa8d28f78a63dd3107cb77f5fba5db065ec0bd34c046cce8de  QGF3-P1-Verification.json

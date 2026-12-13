@@ -1,0 +1,90 @@
+{
+  "scope": "Read-only reconciliation of synthetic research records and new analytical arithmetic. No new protocol, device or security trials were run.",
+  "public_qgf2_commit": "1d4e4d0061ab5dd15f9691211abc556937ad7ee7",
+  "qgf3": {
+    "commit": "4be65d37f85fe0048c6499e833ff451889f54492",
+    "zip_sha256_verified": "f9e1be51130c4a854a9889769dfebef51649b1d560b4ec81ef93cc319945902f",
+    "primary": [
+      864.4031,
+      1243.45085,
+      400.5105,
+      [
+        331.9324,
+        453.00905
+      ]
+    ],
+    "repeat": [
+      869.7449,
+      1278.5437,
+      406.9893,
+      [
+        377.7506,
+        459.1196
+      ]
+    ],
+    "blocks_each": 12,
+    "mixed_deliveries_each": 21,
+    "expected_adverse_outcomes_each": 258,
+    "receipt": "QGF3-Verification.json"
+  },
+  "p1_v2": {
+    "commit": "da0b33255b53adb10cb3c6f05cb7b73420ebe374",
+    "zip_sha256_verified": "b6d7afe3e0d7ba120a406bac7590e945b031e7660c4e4b0dc07207d953b943c9",
+    "receipt": "QGF3-P1-Verification.json",
+    "remote_openings": [
+      0,
+      6
+    ],
+    "equivalent_local_openings": [
+      6,
+      6
+    ],
+    "exterior_samples": [
+      0,
+      40000
+    ],
+    "physical_trials": false
+  },
+  "s1_pilot": {
+    "paired_sha256": "b55029e8c826d38b9b081885684f5ba93bd0d6208b562cb23dfc73a11373ad85",
+    "scenarios_sha256": "5836e40f93495d0683512b19d5ed77fd29bed52a55d379185274093ba4f1b747",
+    "pairs": [
+      "12",
+      "13",
+      "23",
+      "12",
+      "13",
+      "23"
+    ],
+    "scenario_paths": 24,
+    "elapsed_differences_ms": [
+      5792.4554,
+      6557.229,
+      8504.1755,
+      7652.1049,
+      6749.6375,
+      6690.9847
+    ],
+    "release_differences_ms": [
+      709.9983,
+      721.5843,
+      1191.2189,
+      776.5191,
+      749.8619,
+      814.1841
+    ],
+    "elapsed_median_ms": 6720.3111,
+    "release_median_ms": 763.1904999999999,
+    "replication": "not available in inspected folder"
+  },
+  "analytic_recalculation": {
+    "bell_projector_expectations": [
+      "1",
+      "1",
+      "1/2",
+      "1/4"
+    ],
+    "zero_admission_upper_95pct_fraction_for_10000_iid": 0.00029952835977664627,
+    "loopback_half_roundtrip_m_at_83_65_microseconds": 12538.81955585
+  }
+}

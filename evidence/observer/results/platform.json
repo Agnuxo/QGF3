@@ -1,0 +1,10 @@
+{
+  "platform": "win32",
+  "enrolled_actual_user": false,
+  "created_device_key": false,
+  "physical_custody_verified": false,
+  "platform_uv_available": false,
+  "webauthn_api": 2,
+  "platform_provider_opened": false,
+  "tpm_version_code": null
+}

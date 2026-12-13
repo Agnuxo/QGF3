@@ -1,0 +1,29 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "QGF3 research edition and reproducibility materials",
+  "author": [
+    {
+      "@type": "Person",
+      "familyName": "Angulo de Lafuente",
+      "givenName": "Francisco",
+      "@id": "https://orcid.org/0009-0001-1634-7063"
+    }
+  ],
+  "description": "Offline reanalysis of archived QGF3 release events and latency, numerical spatial models and ideal quantum controls.",
+  "codeRepository": "https://gitlab.com/lareliquia.angulo/qgf3",
+  "version": "1.0.0",
+  "datePublished": "2026-12-13",
+  "license": "https://spdx.org/licenses/MIT",
+  "programmingLanguage": [
+    "Python"
+  ],
+  "keywords": [
+    "conditional release",
+    "threshold authorization",
+    "transcript indistinguishability",
+    "distance bounding",
+    "Bell states"
+  ],
+  "runtimePlatform": "CPython 3.13"
+}

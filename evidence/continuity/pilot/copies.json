@@ -1,0 +1,2246 @@
+{
+  "profile": "QGF3-S1/v1/MODEL",
+  "physical": false,
+  "trials": [
+    {
+      "case": "remote",
+      "pair": "12",
+      "cut": 2,
+      "expected": "blocked",
+      "at_b_opened": false,
+      "accepted_after_cut": 0,
+      "inventory": {
+        "link_count": 4,
+        "traffic_keys": 8,
+        "role_fields": 22,
+        "link_fields": 80,
+        "peer_fields": 6,
+        "service_fields": 6,
+        "journal_tables": 3,
+        "journal_verified": true,
+        "observer_both": true,
+        "local_approval_both": true
+      },
+      "reader": {},
+      "evidence": [
+        {
+          "event": "genesis",
+          "index": 1,
+          "offset_ns": 1343769200,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 2,
+          "offset_ns": 4687391200,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 3,
+          "offset_ns": 5852683900,
+          "encoded_bytes": 962443
+        }
+      ],
+      "events": [
+        [
+          "sealed",
+          487488400
+        ],
+        [
+          "rest",
+          488417000
+        ],
+        [
+          "S1 locked rest",
+          488578000
+        ],
+        [
+          "S1 turn committed",
+          1648501500
+        ],
+        [
+          "S1 turn committed",
+          2890458200
+        ],
+        [
+          "retired",
+          3970339400
+        ]
+      ]
+    },
+    {
+      "case": "negative inspection",
+      "pair": "12",
+      "cut": 2,
+      "expected": "blocked",
+      "at_b_opened": false,
+      "accepted_after_cut": 0,
+      "inventory": {
+        "link_count": 4,
+        "traffic_keys": 8,
+        "role_fields": 22,
+        "link_fields": 80,
+        "peer_fields": 6,
+        "service_fields": 6,
+        "journal_tables": 3,
+        "journal_verified": true,
+        "observer_both": true,
+        "local_approval_both": true
+      },
+      "reader": {},
+      "evidence": [
+        {
+          "event": "genesis",
+          "index": 1,
+          "offset_ns": 339245800,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 2,
+          "offset_ns": 3112517300,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 3,
+          "offset_ns": 4372009600,
+          "encoded_bytes": 962443
+        }
+      ],
+      "events": [
+        [
+          "sealed",
+          520276600
+        ],
+        [
+          "rest",
+          521264100
+        ],
+        [
+          "S1 locked rest",
+          521431300
+        ],
+        [
+          "S1 turn committed",
+          1778582700
+        ],
+        [
+          "S1 turn committed",
+          2969027000
+        ],
+        [
+          "retired",
+          4108573600
+        ]
+      ]
+    },
+    {
+      "case": "equivalent",
+      "pair": "12",
+      "cut": 2,
+      "expected": "copy won with fresh external approvals",
+      "at_b_opened": true,
+      "accepted_after_cut": 2,
+      "inventory": {
+        "link_count": 4,
+        "traffic_keys": 8,
+        "role_fields": 22,
+        "link_fields": 80,
+        "peer_fields": 6,
+        "service_fields": 6,
+        "journal_tables": 3,
+        "journal_verified": true,
+        "observer_both": true,
+        "local_approval_both": true
+      },
+      "reader": {},
+      "evidence": [
+        {
+          "event": "genesis",
+          "index": 1,
+          "offset_ns": 399724900,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 2,
+          "offset_ns": 3110307300,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 3,
+          "offset_ns": 4715750800,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 4,
+          "offset_ns": 6283506600,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 5,
+          "offset_ns": 7623472500,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "close",
+          "index": 5,
+          "offset_ns": 8902568200,
+          "encoded_bytes": 860260
+        }
+      ],
+      "events": [
+        [
+          "sealed",
+          573321100
+        ],
+        [
+          "rest",
+          574277400
+        ],
+        [
+          "S1 locked rest",
+          574435700
+        ],
+        [
+          "S1 turn committed",
+          2078142900
+        ],
+        [
+          "S1 turn committed",
+          3722317100
+        ],
+        [
+          "S1 turn committed",
+          5081789800
+        ],
+        [
+          "S1 turn committed",
+          6456616300
+        ],
+        [
+          "observer request verified",
+          6536518000
+        ],
+        [
+          "P1 UV verified",
+          6550308800
+        ],
+        [
+          "P1 capture issued",
+          6550501900
+        ],
+        [
+          "P1 ranges, terminal and live verdict verified",
+          7257371500
+        ],
+        [
+          "P1 locks consumed",
+          7390890900
+        ],
+        [
+          "S1 B lock consumed",
+          7820123400
+        ],
+        [
+          "permit issued",
+          7884192600
+        ],
+        [
+          "P1 delivery admitted",
+          7884464100
+        ],
+        [
+          "A verified request",
+          7890278900
+        ],
+        [
+          "1 verified A+B",
+          8108576400
+        ],
+        [
+          "1 drew secret",
+          8108608200
+        ],
+        [
+          "2 verified A+B",
+          8135800500
+        ],
+        [
+          "2 drew secret",
+          8135848600
+        ],
+        [
+          "A derived C",
+          8304817800
+        ],
+        [
+          "A locked U",
+          8304888300
+        ],
+        [
+          "B derived C",
+          8347759200
+        ],
+        [
+          "B authenticated U",
+          8347820700
+        ],
+        [
+          "B opened",
+          8362983000
+        ],
+        [
+          "retired",
+          8363088200
+        ]
+      ]
+    },
+    {
+      "case": "passive",
+      "pair": "12",
+      "cut": 2,
+      "expected": "passive check",
+      "at_b_opened": false,
+      "accepted_after_cut": 1,
+      "inventory": {
+        "link_count": 4,
+        "traffic_keys": 8,
+        "role_fields": 22,
+        "link_fields": 80,
+        "peer_fields": 6,
+        "service_fields": 6,
+        "journal_tables": 3,
+        "journal_verified": true,
+        "observer_both": true,
+        "local_approval_both": true
+      },
+      "reader": {
+        "cut": 2,
+        "deterministic_control": false,
+        "successful_masks": [
+          [
+            7
+          ],
+          [
+            7
+          ]
+        ],
+        "next_chain_cannot_replace_previous": true
+      },
+      "evidence": [
+        {
+          "event": "genesis",
+          "index": 1,
+          "offset_ns": 241489700,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 2,
+          "offset_ns": 3089778800,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 3,
+          "offset_ns": 4186315400,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 4,
+          "offset_ns": 5335313300,
+          "encoded_bytes": 962443
+        }
+      ],
+      "events": [
+        [
+          "sealed",
+          499615200
+        ],
+        [
+          "rest",
+          500670400
+        ],
+        [
+          "S1 locked rest",
+          500846500
+        ],
+        [
+          "S1 turn committed",
+          1617668000
+        ],
+        [
+          "S1 turn committed",
+          2755746700
+        ],
+        [
+          "S1 turn committed",
+          3863309500
+        ],
+        [
+          "retired",
+          4005886400
+        ]
+      ]
+    },
+    {
+      "case": "deterministic",
+      "pair": "12",
+      "cut": 2,
+      "expected": "weakened reader",
+      "at_b_opened": false,
+      "accepted_after_cut": 1,
+      "inventory": {
+        "link_count": 4,
+        "traffic_keys": 8,
+        "role_fields": 22,
+        "link_fields": 80,
+        "peer_fields": 6,
+        "service_fields": 6,
+        "journal_tables": 3,
+        "journal_verified": true,
+        "observer_both": true,
+        "local_approval_both": true
+      },
+      "reader": {
+        "cut": 2,
+        "deterministic_control": true,
+        "successful_masks": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "next_chain_cannot_replace_previous": true
+      },
+      "evidence": [
+        {
+          "event": "genesis",
+          "index": 1,
+          "offset_ns": 311298600,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 2,
+          "offset_ns": 2907786700,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 3,
+          "offset_ns": 4050556800,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 4,
+          "offset_ns": 5266308800,
+          "encoded_bytes": 962443
+        }
+      ],
+      "events": [
+        [
+          "sealed",
+          560380800
+        ],
+        [
+          "rest",
+          561343100
+        ],
+        [
+          "S1 locked rest",
+          561519600
+        ],
+        [
+          "S1 turn committed",
+          1705250300
+        ],
+        [
+          "S1 turn committed",
+          2908849000
+        ],
+        [
+          "S1 turn committed",
+          4068282400
+        ],
+        [
+          "retired",
+          4258029500
+        ]
+      ]
+    },
+    {
+      "case": "remote",
+      "pair": "13",
+      "cut": 2,
+      "expected": "blocked",
+      "at_b_opened": false,
+      "accepted_after_cut": 0,
+      "inventory": {
+        "link_count": 4,
+        "traffic_keys": 8,
+        "role_fields": 22,
+        "link_fields": 80,
+        "peer_fields": 6,
+        "service_fields": 6,
+        "journal_tables": 3,
+        "journal_verified": true,
+        "observer_both": true,
+        "local_approval_both": true
+      },
+      "reader": {},
+      "evidence": [
+        {
+          "event": "genesis",
+          "index": 1,
+          "offset_ns": 357308300,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 2,
+          "offset_ns": 3096207300,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 3,
+          "offset_ns": 4193617300,
+          "encoded_bytes": 962443
+        }
+      ],
+      "events": [
+        [
+          "sealed",
+          518615400
+        ],
+        [
+          "rest",
+          519584100
+        ],
+        [
+          "S1 locked rest",
+          519743900
+        ],
+        [
+          "S1 turn committed",
+          1620540500
+        ],
+        [
+          "S1 turn committed",
+          2728476400
+        ],
+        [
+          "retired",
+          3629800400
+        ]
+      ]
+    },
+    {
+      "case": "negative inspection",
+      "pair": "13",
+      "cut": 2,
+      "expected": "blocked",
+      "at_b_opened": false,
+      "accepted_after_cut": 0,
+      "inventory": {
+        "link_count": 4,
+        "traffic_keys": 8,
+        "role_fields": 22,
+        "link_fields": 80,
+        "peer_fields": 6,
+        "service_fields": 6,
+        "journal_tables": 3,
+        "journal_verified": true,
+        "observer_both": true,
+        "local_approval_both": true
+      },
+      "reader": {},
+      "evidence": [
+        {
+          "event": "genesis",
+          "index": 1,
+          "offset_ns": 296056800,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 2,
+          "offset_ns": 3163972900,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 3,
+          "offset_ns": 4378205100,
+          "encoded_bytes": 962443
+        }
+      ],
+      "events": [
+        [
+          "sealed",
+          482273100
+        ],
+        [
+          "rest",
+          483213200
+        ],
+        [
+          "S1 locked rest",
+          483367400
+        ],
+        [
+          "S1 turn committed",
+          1700127800
+        ],
+        [
+          "S1 turn committed",
+          2841064300
+        ],
+        [
+          "retired",
+          3849489000
+        ]
+      ]
+    },
+    {
+      "case": "equivalent",
+      "pair": "13",
+      "cut": 2,
+      "expected": "copy won with fresh external approvals",
+      "at_b_opened": true,
+      "accepted_after_cut": 2,
+      "inventory": {
+        "link_count": 4,
+        "traffic_keys": 8,
+        "role_fields": 22,
+        "link_fields": 80,
+        "peer_fields": 6,
+        "service_fields": 6,
+        "journal_tables": 3,
+        "journal_verified": true,
+        "observer_both": true,
+        "local_approval_both": true
+      },
+      "reader": {},
+      "evidence": [
+        {
+          "event": "genesis",
+          "index": 1,
+          "offset_ns": 340773100,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 2,
+          "offset_ns": 2989949200,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 3,
+          "offset_ns": 4151843700,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 4,
+          "offset_ns": 5221067000,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 5,
+          "offset_ns": 6327872300,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "close",
+          "index": 5,
+          "offset_ns": 7428638100,
+          "encoded_bytes": 860260
+        }
+      ],
+      "events": [
+        [
+          "sealed",
+          488093400
+        ],
+        [
+          "rest",
+          489040000
+        ],
+        [
+          "S1 locked rest",
+          489205500
+        ],
+        [
+          "S1 turn committed",
+          1641069600
+        ],
+        [
+          "S1 turn committed",
+          2699250700
+        ],
+        [
+          "S1 turn committed",
+          3807155400
+        ],
+        [
+          "S1 turn committed",
+          4994004300
+        ],
+        [
+          "observer request verified",
+          5073958900
+        ],
+        [
+          "P1 UV verified",
+          5087099000
+        ],
+        [
+          "P1 capture issued",
+          5087298600
+        ],
+        [
+          "P1 ranges, terminal and live verdict verified",
+          5773920100
+        ],
+        [
+          "P1 locks consumed",
+          5892295400
+        ],
+        [
+          "S1 B lock consumed",
+          6325403600
+        ],
+        [
+          "permit issued",
+          6387863600
+        ],
+        [
+          "P1 delivery admitted",
+          6388133800
+        ],
+        [
+          "A verified request",
+          6393619600
+        ],
+        [
+          "3 verified A+B",
+          6611312600
+        ],
+        [
+          "3 drew secret",
+          6611343600
+        ],
+        [
+          "1 verified A+B",
+          6621018700
+        ],
+        [
+          "1 drew secret",
+          6621044900
+        ],
+        [
+          "A derived C",
+          6806832200
+        ],
+        [
+          "A locked U",
+          6806890000
+        ],
+        [
+          "B derived C",
+          6847300200
+        ],
+        [
+          "B authenticated U",
+          6847347700
+        ],
+        [
+          "B opened",
+          6861923100
+        ],
+        [
+          "retired",
+          6862020000
+        ]
+      ]
+    },
+    {
+      "case": "passive",
+      "pair": "13",
+      "cut": 2,
+      "expected": "passive check",
+      "at_b_opened": false,
+      "accepted_after_cut": 1,
+      "inventory": {
+        "link_count": 4,
+        "traffic_keys": 8,
+        "role_fields": 22,
+        "link_fields": 80,
+        "peer_fields": 6,
+        "service_fields": 6,
+        "journal_tables": 3,
+        "journal_verified": true,
+        "observer_both": true,
+        "local_approval_both": true
+      },
+      "reader": {
+        "cut": 2,
+        "deterministic_control": false,
+        "successful_masks": [
+          [
+            7
+          ],
+          [
+            7
+          ]
+        ],
+        "next_chain_cannot_replace_previous": true
+      },
+      "evidence": [
+        {
+          "event": "genesis",
+          "index": 1,
+          "offset_ns": 282833600,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 2,
+          "offset_ns": 2890576900,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 3,
+          "offset_ns": 3974378700,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 4,
+          "offset_ns": 5165752200,
+          "encoded_bytes": 962443
+        }
+      ],
+      "events": [
+        [
+          "sealed",
+          495253600
+        ],
+        [
+          "rest",
+          496097700
+        ],
+        [
+          "S1 locked rest",
+          496238700
+        ],
+        [
+          "S1 turn committed",
+          1573346400
+        ],
+        [
+          "S1 turn committed",
+          2766611200
+        ],
+        [
+          "S1 turn committed",
+          3966313400
+        ],
+        [
+          "retired",
+          4073577300
+        ]
+      ]
+    },
+    {
+      "case": "deterministic",
+      "pair": "13",
+      "cut": 2,
+      "expected": "weakened reader",
+      "at_b_opened": false,
+      "accepted_after_cut": 1,
+      "inventory": {
+        "link_count": 4,
+        "traffic_keys": 8,
+        "role_fields": 22,
+        "link_fields": 80,
+        "peer_fields": 6,
+        "service_fields": 6,
+        "journal_tables": 3,
+        "journal_verified": true,
+        "observer_both": true,
+        "local_approval_both": true
+      },
+      "reader": {
+        "cut": 2,
+        "deterministic_control": true,
+        "successful_masks": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "next_chain_cannot_replace_previous": true
+      },
+      "evidence": [
+        {
+          "event": "genesis",
+          "index": 1,
+          "offset_ns": 284833300,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 2,
+          "offset_ns": 3142441900,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 3,
+          "offset_ns": 4275546200,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 4,
+          "offset_ns": 5480292400,
+          "encoded_bytes": 962443
+        }
+      ],
+      "events": [
+        [
+          "sealed",
+          545450800
+        ],
+        [
+          "rest",
+          546382900
+        ],
+        [
+          "S1 locked rest",
+          546542300
+        ],
+        [
+          "S1 turn committed",
+          1682115700
+        ],
+        [
+          "S1 turn committed",
+          2871940200
+        ],
+        [
+          "S1 turn committed",
+          4090259600
+        ],
+        [
+          "retired",
+          4256510600
+        ]
+      ]
+    },
+    {
+      "case": "remote",
+      "pair": "23",
+      "cut": 2,
+      "expected": "blocked",
+      "at_b_opened": false,
+      "accepted_after_cut": 0,
+      "inventory": {
+        "link_count": 4,
+        "traffic_keys": 8,
+        "role_fields": 22,
+        "link_fields": 80,
+        "peer_fields": 6,
+        "service_fields": 6,
+        "journal_tables": 3,
+        "journal_verified": true,
+        "observer_both": true,
+        "local_approval_both": true
+      },
+      "reader": {},
+      "evidence": [
+        {
+          "event": "genesis",
+          "index": 1,
+          "offset_ns": 272877800,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 2,
+          "offset_ns": 2778103200,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 3,
+          "offset_ns": 3944827200,
+          "encoded_bytes": 962443
+        }
+      ],
+      "events": [
+        [
+          "sealed",
+          543749200
+        ],
+        [
+          "rest",
+          544761900
+        ],
+        [
+          "S1 locked rest",
+          544927900
+        ],
+        [
+          "S1 turn committed",
+          1715579800
+        ],
+        [
+          "S1 turn committed",
+          2955531300
+        ],
+        [
+          "retired",
+          3813939200
+        ]
+      ]
+    },
+    {
+      "case": "negative inspection",
+      "pair": "23",
+      "cut": 2,
+      "expected": "blocked",
+      "at_b_opened": false,
+      "accepted_after_cut": 0,
+      "inventory": {
+        "link_count": 4,
+        "traffic_keys": 8,
+        "role_fields": 22,
+        "link_fields": 80,
+        "peer_fields": 6,
+        "service_fields": 6,
+        "journal_tables": 3,
+        "journal_verified": true,
+        "observer_both": true,
+        "local_approval_both": true
+      },
+      "reader": {},
+      "evidence": [
+        {
+          "event": "genesis",
+          "index": 1,
+          "offset_ns": 253293300,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 2,
+          "offset_ns": 3102772500,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 3,
+          "offset_ns": 4234516900,
+          "encoded_bytes": 962443
+        }
+      ],
+      "events": [
+        [
+          "sealed",
+          549361500
+        ],
+        [
+          "rest",
+          550305500
+        ],
+        [
+          "S1 locked rest",
+          550458000
+        ],
+        [
+          "S1 turn committed",
+          1689281500
+        ],
+        [
+          "S1 turn committed",
+          2789731000
+        ],
+        [
+          "retired",
+          3671741800
+        ]
+      ]
+    },
+    {
+      "case": "equivalent",
+      "pair": "23",
+      "cut": 2,
+      "expected": "copy won with fresh external approvals",
+      "at_b_opened": true,
+      "accepted_after_cut": 2,
+      "inventory": {
+        "link_count": 4,
+        "traffic_keys": 8,
+        "role_fields": 22,
+        "link_fields": 80,
+        "peer_fields": 6,
+        "service_fields": 6,
+        "journal_tables": 3,
+        "journal_verified": true,
+        "observer_both": true,
+        "local_approval_both": true
+      },
+      "reader": {},
+      "evidence": [
+        {
+          "event": "genesis",
+          "index": 1,
+          "offset_ns": 289676800,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 2,
+          "offset_ns": 3315912700,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 3,
+          "offset_ns": 4459205900,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 4,
+          "offset_ns": 5735124400,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 5,
+          "offset_ns": 7018685400,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "close",
+          "index": 5,
+          "offset_ns": 8128894900,
+          "encoded_bytes": 860260
+        }
+      ],
+      "events": [
+        [
+          "sealed",
+          518888900
+        ],
+        [
+          "rest",
+          520167900
+        ],
+        [
+          "S1 locked rest",
+          520375400
+        ],
+        [
+          "S1 turn committed",
+          1662452200
+        ],
+        [
+          "S1 turn committed",
+          2930224400
+        ],
+        [
+          "S1 turn committed",
+          4228107200
+        ],
+        [
+          "S1 turn committed",
+          5407614900
+        ],
+        [
+          "observer request verified",
+          5486288100
+        ],
+        [
+          "P1 UV verified",
+          5499292400
+        ],
+        [
+          "P1 capture issued",
+          5499465400
+        ],
+        [
+          "P1 ranges, terminal and live verdict verified",
+          6136726500
+        ],
+        [
+          "P1 locks consumed",
+          6258363600
+        ],
+        [
+          "S1 B lock consumed",
+          6675814500
+        ],
+        [
+          "permit issued",
+          6739501000
+        ],
+        [
+          "P1 delivery admitted",
+          6739763000
+        ],
+        [
+          "A verified request",
+          6745064400
+        ],
+        [
+          "2 verified A+B",
+          6947269200
+        ],
+        [
+          "2 drew secret",
+          6947297000
+        ],
+        [
+          "3 verified A+B",
+          6972622000
+        ],
+        [
+          "3 drew secret",
+          6972649500
+        ],
+        [
+          "A derived C",
+          7135950400
+        ],
+        [
+          "A locked U",
+          7136002100
+        ],
+        [
+          "B derived C",
+          7176576500
+        ],
+        [
+          "B authenticated U",
+          7176619800
+        ],
+        [
+          "B opened",
+          7191734700
+        ],
+        [
+          "retired",
+          7191844700
+        ]
+      ]
+    },
+    {
+      "case": "passive",
+      "pair": "23",
+      "cut": 2,
+      "expected": "passive check",
+      "at_b_opened": false,
+      "accepted_after_cut": 1,
+      "inventory": {
+        "link_count": 4,
+        "traffic_keys": 8,
+        "role_fields": 22,
+        "link_fields": 80,
+        "peer_fields": 6,
+        "service_fields": 6,
+        "journal_tables": 3,
+        "journal_verified": true,
+        "observer_both": true,
+        "local_approval_both": true
+      },
+      "reader": {
+        "cut": 2,
+        "deterministic_control": false,
+        "successful_masks": [
+          [
+            7
+          ],
+          [
+            7
+          ]
+        ],
+        "next_chain_cannot_replace_previous": true
+      },
+      "evidence": [
+        {
+          "event": "genesis",
+          "index": 1,
+          "offset_ns": 313972400,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 2,
+          "offset_ns": 2589104100,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 3,
+          "offset_ns": 3701426300,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 4,
+          "offset_ns": 4928572200,
+          "encoded_bytes": 962443
+        }
+      ],
+      "events": [
+        [
+          "sealed",
+          496995200
+        ],
+        [
+          "rest",
+          497904900
+        ],
+        [
+          "S1 locked rest",
+          498046500
+        ],
+        [
+          "S1 turn committed",
+          1602626800
+        ],
+        [
+          "S1 turn committed",
+          2827169600
+        ],
+        [
+          "S1 turn committed",
+          4011457700
+        ],
+        [
+          "retired",
+          4127292300
+        ]
+      ]
+    },
+    {
+      "case": "deterministic",
+      "pair": "23",
+      "cut": 2,
+      "expected": "weakened reader",
+      "at_b_opened": false,
+      "accepted_after_cut": 1,
+      "inventory": {
+        "link_count": 4,
+        "traffic_keys": 8,
+        "role_fields": 22,
+        "link_fields": 80,
+        "peer_fields": 6,
+        "service_fields": 6,
+        "journal_tables": 3,
+        "journal_verified": true,
+        "observer_both": true,
+        "local_approval_both": true
+      },
+      "reader": {
+        "cut": 2,
+        "deterministic_control": true,
+        "successful_masks": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "next_chain_cannot_replace_previous": true
+      },
+      "evidence": [
+        {
+          "event": "genesis",
+          "index": 1,
+          "offset_ns": 222857700,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 2,
+          "offset_ns": 2626434300,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 3,
+          "offset_ns": 3808861000,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 4,
+          "offset_ns": 4881704400,
+          "encoded_bytes": 962443
+        }
+      ],
+      "events": [
+        [
+          "sealed",
+          558731600
+        ],
+        [
+          "rest",
+          559685100
+        ],
+        [
+          "S1 locked rest",
+          559857700
+        ],
+        [
+          "S1 turn committed",
+          1746419000
+        ],
+        [
+          "S1 turn committed",
+          2812190300
+        ],
+        [
+          "S1 turn committed",
+          3954851900
+        ],
+        [
+          "retired",
+          4012177400
+        ]
+      ]
+    },
+    {
+      "case": "absent",
+      "pair": "12",
+      "cut": 2,
+      "expected": "blocked",
+      "at_b_opened": false,
+      "accepted_after_cut": 0,
+      "inventory": {
+        "link_count": 4,
+        "traffic_keys": 8,
+        "role_fields": 22,
+        "link_fields": 80,
+        "peer_fields": 6,
+        "service_fields": 6,
+        "journal_tables": 3,
+        "journal_verified": true,
+        "observer_both": true,
+        "local_approval_both": true
+      },
+      "reader": {},
+      "evidence": [
+        {
+          "event": "genesis",
+          "index": 1,
+          "offset_ns": 242601900,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 2,
+          "offset_ns": 2389768300,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 3,
+          "offset_ns": 3502018900,
+          "encoded_bytes": 962443
+        }
+      ],
+      "events": [
+        [
+          "sealed",
+          507340500
+        ],
+        [
+          "rest",
+          508340700
+        ],
+        [
+          "S1 locked rest",
+          508499700
+        ],
+        [
+          "S1 turn committed",
+          1616784300
+        ],
+        [
+          "S1 turn committed",
+          2709330100
+        ],
+        [
+          "retired",
+          3274863900
+        ]
+      ]
+    },
+    {
+      "case": "B remote",
+      "pair": "12",
+      "cut": 2,
+      "expected": "blocked",
+      "at_b_opened": false,
+      "accepted_after_cut": 0,
+      "inventory": {
+        "link_count": 4,
+        "traffic_keys": 8,
+        "role_fields": 22,
+        "link_fields": 80,
+        "peer_fields": 6,
+        "service_fields": 6,
+        "journal_tables": 3,
+        "journal_verified": true,
+        "observer_both": true,
+        "local_approval_both": true
+      },
+      "reader": {},
+      "evidence": [
+        {
+          "event": "genesis",
+          "index": 1,
+          "offset_ns": 266044300,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 2,
+          "offset_ns": 2895334600,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 3,
+          "offset_ns": 3987911300,
+          "encoded_bytes": 962443
+        }
+      ],
+      "events": [
+        [
+          "sealed",
+          501188300
+        ],
+        [
+          "rest",
+          502055700
+        ],
+        [
+          "S1 locked rest",
+          502198400
+        ],
+        [
+          "S1 turn committed",
+          1594637900
+        ],
+        [
+          "S1 turn committed",
+          2716650100
+        ],
+        [
+          "retired",
+          3699552000
+        ]
+      ]
+    },
+    {
+      "case": "jump",
+      "pair": "12",
+      "cut": 2,
+      "expected": "blocked",
+      "at_b_opened": false,
+      "accepted_after_cut": 0,
+      "inventory": {
+        "link_count": 4,
+        "traffic_keys": 8,
+        "role_fields": 22,
+        "link_fields": 80,
+        "peer_fields": 6,
+        "service_fields": 6,
+        "journal_tables": 3,
+        "journal_verified": true,
+        "observer_both": true,
+        "local_approval_both": true
+      },
+      "reader": {},
+      "evidence": [
+        {
+          "event": "genesis",
+          "index": 1,
+          "offset_ns": 317639000,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 2,
+          "offset_ns": 3289629100,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 3,
+          "offset_ns": 4542611500,
+          "encoded_bytes": 962443
+        }
+      ],
+      "events": [
+        [
+          "sealed",
+          559350200
+        ],
+        [
+          "rest",
+          560308000
+        ],
+        [
+          "S1 locked rest",
+          560465900
+        ],
+        [
+          "S1 turn committed",
+          1823830200
+        ],
+        [
+          "S1 turn committed",
+          2990438700
+        ],
+        [
+          "retired",
+          4014800400
+        ]
+      ]
+    },
+    {
+      "case": "B jump",
+      "pair": "12",
+      "cut": 2,
+      "expected": "blocked",
+      "at_b_opened": false,
+      "accepted_after_cut": 0,
+      "inventory": {
+        "link_count": 4,
+        "traffic_keys": 8,
+        "role_fields": 22,
+        "link_fields": 80,
+        "peer_fields": 6,
+        "service_fields": 6,
+        "journal_tables": 3,
+        "journal_verified": true,
+        "observer_both": true,
+        "local_approval_both": true
+      },
+      "reader": {},
+      "evidence": [
+        {
+          "event": "genesis",
+          "index": 1,
+          "offset_ns": 309779500,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 2,
+          "offset_ns": 3193927000,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 3,
+          "offset_ns": 4378321000,
+          "encoded_bytes": 962443
+        }
+      ],
+      "events": [
+        [
+          "sealed",
+          501789500
+        ],
+        [
+          "rest",
+          502781400
+        ],
+        [
+          "S1 locked rest",
+          502940600
+        ],
+        [
+          "S1 turn committed",
+          1701812100
+        ],
+        [
+          "S1 turn committed",
+          2789900500
+        ],
+        [
+          "retired",
+          3851109400
+        ]
+      ]
+    },
+    {
+      "case": "replay",
+      "pair": "12",
+      "cut": 2,
+      "expected": "blocked",
+      "at_b_opened": false,
+      "accepted_after_cut": 0,
+      "inventory": {
+        "link_count": 4,
+        "traffic_keys": 8,
+        "role_fields": 22,
+        "link_fields": 80,
+        "peer_fields": 6,
+        "service_fields": 6,
+        "journal_tables": 3,
+        "journal_verified": true,
+        "observer_both": true,
+        "local_approval_both": true
+      },
+      "reader": {},
+      "evidence": [
+        {
+          "event": "genesis",
+          "index": 1,
+          "offset_ns": 324870400,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 2,
+          "offset_ns": 2925299700,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 3,
+          "offset_ns": 4095575700,
+          "encoded_bytes": 962443
+        }
+      ],
+      "events": [
+        [
+          "sealed",
+          524771000
+        ],
+        [
+          "rest",
+          525704800
+        ],
+        [
+          "S1 locked rest",
+          525858200
+        ],
+        [
+          "S1 turn committed",
+          1690596700
+        ],
+        [
+          "S1 turn committed",
+          2808237300
+        ],
+        [
+          "retired",
+          3382506600
+        ]
+      ]
+    },
+    {
+      "case": "B altered",
+      "pair": "12",
+      "cut": 2,
+      "expected": "blocked",
+      "at_b_opened": false,
+      "accepted_after_cut": 0,
+      "inventory": {
+        "link_count": 4,
+        "traffic_keys": 8,
+        "role_fields": 22,
+        "link_fields": 80,
+        "peer_fields": 6,
+        "service_fields": 6,
+        "journal_tables": 3,
+        "journal_verified": true,
+        "observer_both": true,
+        "local_approval_both": true
+      },
+      "reader": {},
+      "evidence": [
+        {
+          "event": "genesis",
+          "index": 1,
+          "offset_ns": 335919800,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 2,
+          "offset_ns": 3059023400,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 3,
+          "offset_ns": 4112561700,
+          "encoded_bytes": 962443
+        }
+      ],
+      "events": [
+        [
+          "sealed",
+          506494600
+        ],
+        [
+          "rest",
+          507518300
+        ],
+        [
+          "S1 locked rest",
+          507677800
+        ],
+        [
+          "S1 turn committed",
+          1556872500
+        ],
+        [
+          "S1 turn committed",
+          2694299600
+        ],
+        [
+          "retired",
+          3833077300
+        ]
+      ]
+    },
+    {
+      "case": "honest first",
+      "pair": "12",
+      "cut": 2,
+      "expected": "blocked",
+      "at_b_opened": false,
+      "accepted_after_cut": 1,
+      "inventory": {
+        "link_count": 4,
+        "traffic_keys": 8,
+        "role_fields": 22,
+        "link_fields": 80,
+        "peer_fields": 6,
+        "service_fields": 6,
+        "journal_tables": 3,
+        "journal_verified": true,
+        "observer_both": true,
+        "local_approval_both": true
+      },
+      "reader": {},
+      "evidence": [
+        {
+          "event": "genesis",
+          "index": 1,
+          "offset_ns": 302223200,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 2,
+          "offset_ns": 3033589300,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 3,
+          "offset_ns": 4145228400,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 4,
+          "offset_ns": 5333150700,
+          "encoded_bytes": 962443
+        }
+      ],
+      "events": [
+        [
+          "sealed",
+          497355400
+        ],
+        [
+          "rest",
+          498196500
+        ],
+        [
+          "S1 locked rest",
+          498357200
+        ],
+        [
+          "S1 turn committed",
+          1604408100
+        ],
+        [
+          "S1 turn committed",
+          2787786700
+        ],
+        [
+          "S1 turn committed",
+          3861808500
+        ],
+        [
+          "retired",
+          3969379400
+        ]
+      ]
+    },
+    {
+      "case": "equivalent",
+      "pair": "12",
+      "cut": 1,
+      "expected": "copy won with fresh external approvals",
+      "at_b_opened": true,
+      "accepted_after_cut": 3,
+      "inventory": {
+        "link_count": 4,
+        "traffic_keys": 8,
+        "role_fields": 22,
+        "link_fields": 80,
+        "peer_fields": 6,
+        "service_fields": 6,
+        "journal_tables": 3,
+        "journal_verified": true,
+        "observer_both": true,
+        "local_approval_both": true
+      },
+      "reader": {},
+      "evidence": [
+        {
+          "event": "genesis",
+          "index": 1,
+          "offset_ns": 222077200,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 2,
+          "offset_ns": 2863633900,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 3,
+          "offset_ns": 3927550200,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 4,
+          "offset_ns": 5152104200,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 5,
+          "offset_ns": 6302617000,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "close",
+          "index": 5,
+          "offset_ns": 7416401700,
+          "encoded_bytes": 860260
+        }
+      ],
+      "events": [
+        [
+          "sealed",
+          535802500
+        ],
+        [
+          "rest",
+          536777700
+        ],
+        [
+          "S1 locked rest",
+          536937600
+        ],
+        [
+          "S1 turn committed",
+          1606066300
+        ],
+        [
+          "S1 turn committed",
+          2830285700
+        ],
+        [
+          "S1 turn committed",
+          3980829700
+        ],
+        [
+          "S1 turn committed",
+          5163588600
+        ],
+        [
+          "observer request verified",
+          5242205500
+        ],
+        [
+          "P1 UV verified",
+          5254647000
+        ],
+        [
+          "P1 capture issued",
+          5254849300
+        ],
+        [
+          "P1 ranges, terminal and live verdict verified",
+          5894409300
+        ],
+        [
+          "P1 locks consumed",
+          6012380800
+        ],
+        [
+          "S1 B lock consumed",
+          6331137400
+        ],
+        [
+          "permit issued",
+          6392920300
+        ],
+        [
+          "P1 delivery admitted",
+          6393152500
+        ],
+        [
+          "A verified request",
+          6398473300
+        ],
+        [
+          "1 verified A+B",
+          6610212800
+        ],
+        [
+          "1 drew secret",
+          6610241000
+        ],
+        [
+          "2 verified A+B",
+          6620569900
+        ],
+        [
+          "2 drew secret",
+          6620613800
+        ],
+        [
+          "A derived C",
+          6799604500
+        ],
+        [
+          "A locked U",
+          6799664000
+        ],
+        [
+          "B derived C",
+          6840016800
+        ],
+        [
+          "B authenticated U",
+          6840069000
+        ],
+        [
+          "B opened",
+          6854810300
+        ],
+        [
+          "retired",
+          6854929800
+        ]
+      ]
+    },
+    {
+      "case": "equivalent",
+      "pair": "12",
+      "cut": 3,
+      "expected": "copy won with fresh external approvals",
+      "at_b_opened": true,
+      "accepted_after_cut": 1,
+      "inventory": {
+        "link_count": 4,
+        "traffic_keys": 8,
+        "role_fields": 22,
+        "link_fields": 80,
+        "peer_fields": 6,
+        "service_fields": 6,
+        "journal_tables": 3,
+        "journal_verified": true,
+        "observer_both": true,
+        "local_approval_both": true
+      },
+      "reader": {},
+      "evidence": [
+        {
+          "event": "genesis",
+          "index": 1,
+          "offset_ns": 233206500,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 2,
+          "offset_ns": 3220740700,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 3,
+          "offset_ns": 4307968400,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 4,
+          "offset_ns": 5428996400,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "turn",
+          "index": 5,
+          "offset_ns": 6624266400,
+          "encoded_bytes": 962443
+        },
+        {
+          "event": "close",
+          "index": 5,
+          "offset_ns": 7684558700,
+          "encoded_bytes": 860260
+        }
+      ],
+      "events": [
+        [
+          "sealed",
+          540342500
+        ],
+        [
+          "rest",
+          541261900
+        ],
+        [
+          "S1 locked rest",
+          541417100
+        ],
+        [
+          "S1 turn committed",
+          1630874800
+        ],
+        [
+          "S1 turn committed",
+          2747750600
+        ],
+        [
+          "S1 turn committed",
+          3942497800
+        ],
+        [
+          "S1 turn committed",
+          5073974900
+        ],
+        [
+          "observer request verified",
+          5153572500
+        ],
+        [
+          "P1 UV verified",
+          5167187000
+        ],
+        [
+          "P1 capture issued",
+          5167370700
+        ],
+        [
+          "P1 ranges, terminal and live verdict verified",
+          5818717400
+        ],
+        [
+          "P1 locks consumed",
+          5939484700
+        ],
+        [
+          "S1 B lock consumed",
+          6332983400
+        ],
+        [
+          "permit issued",
+          6394778700
+        ],
+        [
+          "P1 delivery admitted",
+          6395049200
+        ],
+        [
+          "A verified request",
+          6401148500
+        ],
+        [
+          "1 verified A+B",
+          6619842900
+        ],
+        [
+          "1 drew secret",
+          6619877900
+        ],
+        [
+          "2 verified A+B",
+          6649952800
+        ],
+        [
+          "2 drew secret",
+          6650019000
+        ],
+        [
+          "A derived C",
+          6838486200
+        ],
+        [
+          "A locked U",
+          6838546300
+        ],
+        [
+          "B derived C",
+          6888506200
+        ],
+        [
+          "B authenticated U",
+          6888620100
+        ],
+        [
+          "B opened",
+          6904160600
+        ],
+        [
+          "retired",
+          6904274500
+        ]
+      ]
+    }
+  ]
+}

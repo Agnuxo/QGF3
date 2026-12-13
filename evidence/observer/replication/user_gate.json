@@ -1,0 +1,44 @@
+{
+  "engine": "159.0.4402.55",
+  "authenticator": "virtual CTAP2",
+  "fido2": "2.3.0",
+  "physical": false,
+  "rows": [
+    {
+      "pair": "12",
+      "verified": true,
+      "blocked": [
+        "spent",
+        "new challenge",
+        "changed request",
+        "missing UV",
+        "altered signature",
+        "wrong origin"
+      ]
+    },
+    {
+      "pair": "13",
+      "verified": true,
+      "blocked": [
+        "spent",
+        "new challenge",
+        "changed request",
+        "missing UV",
+        "altered signature",
+        "wrong origin"
+      ]
+    },
+    {
+      "pair": "23",
+      "verified": true,
+      "blocked": [
+        "spent",
+        "new challenge",
+        "changed request",
+        "missing UV",
+        "altered signature",
+        "wrong origin"
+      ]
+    }
+  ]
+}

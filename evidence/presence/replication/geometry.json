@@ -1,0 +1,284 @@
+{
+  "bounds": {
+    "max_ps": 122249,
+    "center_ps": 115550,
+    "slack_ps": 6699,
+    "max_theory_mm": 18537.55690891811,
+    "max_integer_mm": 18537,
+    "motion_mm": 12,
+    "mm_per_ns": 149.896229
+  },
+  "reflections": [
+    {
+      "anchors_m": [
+        [
+          -8.0,
+          0.0
+        ],
+        [
+          7.0,
+          0.0
+        ]
+      ],
+      "original_m": [
+        2.0,
+        5.0
+      ],
+      "mirror_m": [
+        2.0,
+        -5.0
+      ],
+      "range_m": [
+        11.180339887498949,
+        7.0710678118654755
+      ],
+      "separation_m": 10.0
+    },
+    {
+      "anchors_m": [
+        [
+          -8.0,
+          0.0,
+          0.0
+        ],
+        [
+          7.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          6.0,
+          0.0
+        ]
+      ],
+      "original_m": [
+        2.0,
+        5.0,
+        4.0
+      ],
+      "mirror_m": [
+        2.0,
+        5.0,
+        -4.0
+      ],
+      "range_m": [
+        11.874342087037917,
+        8.12403840463596,
+        4.58257569495584
+      ],
+      "separation_m": 8.0
+    }
+  ],
+  "navigation": {
+    "observations": 8,
+    "error_m": 1.6130980174698654e-09,
+    "clock_us": 20.999999999994934
+  },
+  "weakened": {
+    "undelayed_counts": [
+      0,
+      0,
+      0
+    ],
+    "two_bad_counts": [
+      0,
+      0,
+      1
+    ],
+    "total_cases": [
+      1,
+      8,
+      28
+    ],
+    "outside_radius_mm": 3100,
+    "excessive_early_ps": 20000,
+    "excessive_early_accepted": true,
+    "distributed_accepted": true,
+    "distributed_radius_mm": 34641.016151377546,
+    "local_clone_accepted": true,
+    "same_visible_data": true
+  },
+  "sweeps": [
+    {
+      "seed": 131226,
+      "rows": [
+        {
+          "stratum": "center",
+          "radius_mm": [
+            0,
+            0
+          ],
+          "n": 10000,
+          "accepted": {
+            "ideal": 10000,
+            "jitter": 10000,
+            "one_fault": 10000,
+            "worst_early": 10000
+          }
+        },
+        {
+          "stratum": "inner",
+          "radius_mm": [
+            0,
+            1000
+          ],
+          "n": 10000,
+          "accepted": {
+            "ideal": 10000,
+            "jitter": 9147,
+            "one_fault": 9973,
+            "worst_early": 10000
+          }
+        },
+        {
+          "stratum": "shell",
+          "radius_mm": [
+            1000,
+            3000
+          ],
+          "n": 10000,
+          "accepted": {
+            "ideal": 806,
+            "jitter": 241,
+            "one_fault": 1764,
+            "worst_early": 4053
+          }
+        },
+        {
+          "stratum": "boundary",
+          "radius_mm": [
+            3000,
+            3000
+          ],
+          "n": 10000,
+          "accepted": {
+            "ideal": 0,
+            "jitter": 0,
+            "one_fault": 0,
+            "worst_early": 0
+          }
+        },
+        {
+          "stratum": "just outside",
+          "radius_mm": [
+            3000.001,
+            3100
+          ],
+          "n": 10000,
+          "accepted": {
+            "ideal": 0,
+            "jitter": 0,
+            "one_fault": 0,
+            "worst_early": 0
+          }
+        },
+        {
+          "stratum": "outer",
+          "radius_mm": [
+            3100,
+            50000
+          ],
+          "n": 10000,
+          "accepted": {
+            "ideal": 0,
+            "jitter": 0,
+            "one_fault": 0,
+            "worst_early": 0
+          }
+        }
+      ],
+      "one_sided_95_if_zero": 0.00029952835977661195
+    },
+    {
+      "seed": 131227,
+      "rows": [
+        {
+          "stratum": "center",
+          "radius_mm": [
+            0,
+            0
+          ],
+          "n": 10000,
+          "accepted": {
+            "ideal": 10000,
+            "jitter": 10000,
+            "one_fault": 10000,
+            "worst_early": 10000
+          }
+        },
+        {
+          "stratum": "inner",
+          "radius_mm": [
+            0,
+            1000
+          ],
+          "n": 10000,
+          "accepted": {
+            "ideal": 10000,
+            "jitter": 9194,
+            "one_fault": 9975,
+            "worst_early": 10000
+          }
+        },
+        {
+          "stratum": "shell",
+          "radius_mm": [
+            1000,
+            3000
+          ],
+          "n": 10000,
+          "accepted": {
+            "ideal": 786,
+            "jitter": 240,
+            "one_fault": 1736,
+            "worst_early": 3967
+          }
+        },
+        {
+          "stratum": "boundary",
+          "radius_mm": [
+            3000,
+            3000
+          ],
+          "n": 10000,
+          "accepted": {
+            "ideal": 0,
+            "jitter": 0,
+            "one_fault": 0,
+            "worst_early": 0
+          }
+        },
+        {
+          "stratum": "just outside",
+          "radius_mm": [
+            3000.001,
+            3100
+          ],
+          "n": 10000,
+          "accepted": {
+            "ideal": 0,
+            "jitter": 0,
+            "one_fault": 0,
+            "worst_early": 0
+          }
+        },
+        {
+          "stratum": "outer",
+          "radius_mm": [
+            3100,
+            50000
+          ],
+          "n": 10000,
+          "accepted": {
+            "ideal": 0,
+            "jitter": 0,
+            "one_fault": 0,
+            "worst_early": 0
+          }
+        }
+      ],
+      "one_sided_95_if_zero": 0.00029952835977661195
+    }
+  ]
+}

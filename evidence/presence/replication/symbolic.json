@@ -1,0 +1,112 @@
+{
+  "complete": {
+    "digest": "5c08be0e97d02bef29efc5b76d82730a0853c5f8b0fbe3d055177aa013719254",
+    "answers": [
+      "RESULT inj-event(materialized(z_1)) ==> inj-event(site(z_1)) is true.",
+      "RESULT inj-event(materialized(z_1)) ==> inj-event(terminal(z_1)) is true.",
+      "RESULT inj-event(materialized(z_1)) ==> inj-event(supervisor(z_1)) is true.",
+      "RESULT inj-event(materialized(z_1)) ==> inj-event(permit(z_1)) is true.",
+      "RESULT not attacker(object[]) is true.",
+      "RESULT not event(success) is false."
+    ]
+  },
+  "no_site": {
+    "digest": "07a1956d3cf41aba66d20f29e068870716a0c1dbf6d1753c6fa8b31f4a1fdcf7",
+    "answers": [
+      "RESULT inj-event(materialized(z_1)) ==> inj-event(site(z_1)) is true.",
+      "RESULT inj-event(materialized(z_1)) ==> inj-event(terminal(z_1)) is true.",
+      "RESULT inj-event(materialized(z_1)) ==> inj-event(supervisor(z_1)) is true.",
+      "RESULT inj-event(materialized(z_1)) ==> inj-event(permit(z_1)) is true.",
+      "RESULT not attacker(object[]) is true.",
+      "RESULT not event(success) is true."
+    ]
+  },
+  "compromised_site": {
+    "digest": "56047ead3a6d6d4d1b32ef5e560c9566795b27a576fe09436c9a567144fb2b19",
+    "answers": [
+      "RESULT inj-event(materialized(z_1)) ==> inj-event(site(z_1)) is false.",
+      "RESULT inj-event(materialized(z_1)) ==> inj-event(terminal(z_1)) is true.",
+      "RESULT inj-event(materialized(z_1)) ==> inj-event(supervisor(z_1)) is true.",
+      "RESULT inj-event(materialized(z_1)) ==> inj-event(permit(z_1)) is true.",
+      "RESULT not attacker(object[]) is true.",
+      "RESULT not event(success) is false."
+    ]
+  },
+  "no_terminal": {
+    "digest": "add47387de84d5ffe723ba3c81a460f05a0834fb481ef917887b5d9398cbb92c",
+    "answers": [
+      "RESULT inj-event(materialized(z_1)) ==> inj-event(site(z_1)) is true.",
+      "RESULT inj-event(materialized(z_1)) ==> inj-event(terminal(z_1)) is true.",
+      "RESULT inj-event(materialized(z_1)) ==> inj-event(supervisor(z_1)) is true.",
+      "RESULT inj-event(materialized(z_1)) ==> inj-event(permit(z_1)) is true.",
+      "RESULT not attacker(object[]) is true.",
+      "RESULT not event(success) is true."
+    ]
+  },
+  "compromised_terminal": {
+    "digest": "12adc7ca178f45d9178addb489eaffe95958449cf8aa66b1dc16dbba0bfd1242",
+    "answers": [
+      "RESULT inj-event(materialized(z_1)) ==> inj-event(site(z_1)) is true.",
+      "RESULT inj-event(materialized(z_1)) ==> inj-event(terminal(z_1)) is false.",
+      "RESULT inj-event(materialized(z_1)) ==> inj-event(supervisor(z_1)) is true.",
+      "RESULT inj-event(materialized(z_1)) ==> inj-event(permit(z_1)) is true.",
+      "RESULT not attacker(object[]) is true.",
+      "RESULT not event(success) is false."
+    ]
+  },
+  "no_supervisor": {
+    "digest": "8345d3b59d09fdb284938667d477fe6067af475372152d80a973b536bfcc6c8f",
+    "answers": [
+      "RESULT inj-event(materialized(z_1)) ==> inj-event(site(z_1)) is true.",
+      "RESULT inj-event(materialized(z_1)) ==> inj-event(terminal(z_1)) is true.",
+      "RESULT inj-event(materialized(z_1)) ==> inj-event(supervisor(z_1)) is true.",
+      "RESULT inj-event(materialized(z_1)) ==> inj-event(permit(z_1)) is true.",
+      "RESULT not attacker(object[]) is true.",
+      "RESULT not event(success) is true."
+    ]
+  },
+  "compromised_supervisor": {
+    "digest": "73d75e8ee36fc22fa231ba8a502be270e2e28ffe31cff4b56e9ef71a62eaba01",
+    "answers": [
+      "RESULT inj-event(materialized(z_1)) ==> inj-event(site(z_1)) is true.",
+      "RESULT inj-event(materialized(z_1)) ==> inj-event(terminal(z_1)) is true.",
+      "RESULT inj-event(materialized(z_1)) ==> inj-event(supervisor(z_1)) is false.",
+      "RESULT inj-event(materialized(z_1)) ==> inj-event(permit(z_1)) is true.",
+      "RESULT not attacker(object[]) is true.",
+      "RESULT not event(success) is false."
+    ]
+  },
+  "escrow_k": {
+    "digest": "6ccf8ee29a3012b0b525b0275c31ce16eaf886a2ae0b74f0d4aba0ba86bae0c3",
+    "answers": [
+      "RESULT inj-event(materialized(z_1)) ==> inj-event(site(z_1)) is true.",
+      "RESULT inj-event(materialized(z_1)) ==> inj-event(terminal(z_1)) is true.",
+      "RESULT inj-event(materialized(z_1)) ==> inj-event(supervisor(z_1)) is true.",
+      "RESULT inj-event(materialized(z_1)) ==> inj-event(permit(z_1)) is true.",
+      "RESULT not attacker(object[]) is true.",
+      "RESULT not event(success) is false."
+    ]
+  },
+  "escrow_l": {
+    "digest": "e61a66ec57d7956ea7414008280c9d690535764f43f85e7efcfe3502f0092b25",
+    "answers": [
+      "RESULT inj-event(materialized(z_1)) ==> inj-event(site(z_1)) is true.",
+      "RESULT inj-event(materialized(z_1)) ==> inj-event(terminal(z_1)) is true.",
+      "RESULT inj-event(materialized(z_1)) ==> inj-event(supervisor(z_1)) is true.",
+      "RESULT inj-event(materialized(z_1)) ==> inj-event(permit(z_1)) is true.",
+      "RESULT not attacker(object[]) is true.",
+      "RESULT not event(success) is false."
+    ]
+  },
+  "escrow_k_l": {
+    "digest": "e20c622e4e7c6780a4af9f5448fdda9e0312a1750e350ae44fdd744fbb987e47",
+    "answers": [
+      "RESULT inj-event(materialized(z_1)) ==> inj-event(site(z_1)) is true.",
+      "RESULT inj-event(materialized(z_1)) ==> inj-event(terminal(z_1)) is true.",
+      "RESULT inj-event(materialized(z_1)) ==> inj-event(supervisor(z_1)) is true.",
+      "RESULT inj-event(materialized(z_1)) ==> inj-event(permit(z_1)) is true.",
+      "RESULT not attacker(object[]) is false.",
+      "RESULT not event(success) is false."
+    ]
+  }
+}
