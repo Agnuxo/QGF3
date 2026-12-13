@@ -22,5 +22,7 @@ preferred-citation:
     orcid: https://orcid.org/0009-0001-1634-7063
   title: 'QGF3: Request-Gated Release and the Limits of Original-Observer Authentication'
   year: 2026
-  url: https://gitlab.com/lareliquia.angulo/qgf3/-/blob/main/paper/QGF3.pdf
-  notes: Research preprint, version 1.0.
+  url: https://doi.org/10.5281/zenodo.25159289
+  publisher:
+    name: Zenodo
+  doi: 10.5281/zenodo.25159289

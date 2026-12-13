@@ -29,4 +29,4 @@ The first command replaces the GIF, PNG and vector PDF plates. It reads the chec
 3. Inspect the eight [still figures](../../figures/README.md) with motion disabled. Compare axes, intervals and labels to the tables.
 4. Read the limitations in §§5–9 before interpreting the results. A software repeat is distinct from an independent field experiment.
 
-The two MP4 explainers use the visual plates, a Hyperframes opening and synthetic narration. Each has a timed caption track and a separate SRT. The films are presentations of the evidence. They are unnecessary for reproduction.
+The two MP4 explainers use the visual plates, a Hyperframes opening and synthetic narration. Each film runs 1 min 44 s at 1920 × 1080 (24 fps) and has a timed caption track and a separate SRT. The films are presentations of the evidence. They are unnecessary for reproduction.

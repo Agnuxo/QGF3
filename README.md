@@ -5,9 +5,11 @@
 **Francisco Angulo de Lafuente** · Independent researcher, Madrid, Spain · [ORCID 0009-0001-1634-7063](https://orcid.org/0009-0001-1634-7063)  
 **Research preprint** · 13 December 2026 · Edition 1.0 · No external peer review or security certification
 
-[Read the paper (PDF)](paper/QGF3.pdf) · [Study record](docs/evidence.md) · [Verification guide](docs/review/index.md) · [Accessible stills](figures/README.md) · [Citation](CITATION.cff)
+[DOI 10.5281/zenodo.25159289](https://doi.org/10.5281/zenodo.25159289) · [Read the paper (PDF)](paper/QGF3.pdf) · [Study record](docs/evidence.md) · [Verification guide](docs/review/index.md) · [Accessible stills](figures/README.md) · [Citation](CITATION.cff)
 
 **Can a system wait for consent before generating a release key? Can it tell who consented?** The experiment supports the first claim for the measured path under honest sampling. A substitute that produces the same observations defeats the second claim. The study combines local software traces, a simulated positioning system, an exploratory conversation pilot and a separate mathematical quantum control.
+
+[Academia.edu](https://www.academia.edu/183929197/QGF3_Request_Gated_Release_and_the_Limits_of_Original_Observer_Authentication) · [Download the paired tables on Hugging Face](https://huggingface.co/datasets/Agnuxo/QGF3)
 
 [Watch in English](media/QGF3-en.mp4) · [English captions](media/QGF3-en.srt) · [Vídeo en español](media/QGF3-es.mp4) · [Subtítulos](media/QGF3-es.srt)
 
@@ -94,6 +96,6 @@ The first command verifies the 117 source checksums and recomputes the tables. T
 
 ## Citation, authorship and reuse
 
-Cite Francisco Angulo de Lafuente (2026), *QGF3: Request-Gated Release and the Limits of Original-Observer Authentication*, research preprint, version 1.0. [Bibliography and related work](paper/QGF3.pdf#page=10) · [Source inventory](evidence/sources.csv) · [Historical material](history/README.md) · [Provenance and rights](NOTICE.md).
+Cite Francisco Angulo de Lafuente (2026), *QGF3: Request-Gated Release and the Limits of Original-Observer Authentication*, research preprint, version 1.0. [DOI 10.5281/zenodo.25159289](https://doi.org/10.5281/zenodo.25159289). [Bibliography and related work](paper/QGF3.pdf#page=10) · [Source inventory](evidence/sources.csv) · [Historical material](history/README.md) · [Provenance and rights](NOTICE.md).
 
 OpenAI Codex assisted with drafting, literature retrieval, analysis checks and preparation of the graphics and videos. Narration uses synthetic voices. The author’s project supplied the research questions, designs and experimental records.

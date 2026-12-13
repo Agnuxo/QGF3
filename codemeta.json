@@ -25,5 +25,6 @@
     "distance bounding",
     "Bell states"
   ],
-  "runtimePlatform": "CPython 3.13"
+  "runtimePlatform": "CPython 3.13",
+  "referencePublication": "https://doi.org/10.5281/zenodo.25159289"
 }
